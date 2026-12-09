@@ -819,6 +819,60 @@ mod tests {
         assert!(fonts.m_lat.has('ˈ'));
     }
 
+    /// 所有会被渲染的文字，字体子集都必须覆盖到。
+    ///
+    /// 这曾经是个真实的翻车点：加了选必二之后忘了重跑 make_fonts.py，
+    /// 字体里没有「钉」「玻」「璃」「巾」，PDF 上「钉子」渲染成「子」、
+    /// 「（玻璃）罐子」渲染成「（）罐子」。用户看到的是缺字，但数据本身没错。
+    /// 现在只要词库里有字体画不出的字，这条测试就失败。
+    #[test]
+    fn font_covers_all_data() {
+        use crate::db::SEED;
+        use rusqlite::Connection;
+
+        let dir = std::env::temp_dir().join(format!("easywords-font-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        let p = dir.join("t.sqlite");
+        std::fs::write(&p, SEED).unwrap();
+        let con = Connection::open(&p).unwrap();
+
+        let m_zh = Metrics::new(ZH);
+        let m_lat = Metrics::new(LATIN);
+
+        // 拼成一次字符串再逐字判断，避免格式化字符串的稳定开销
+        let mut text = String::new();
+        for q in [
+            "SELECT meaning FROM entries",
+            "SELECT zh FROM senses",
+            "SELECT en FROM examples",
+        ] {
+            let mut st = con.prepare(q).unwrap();
+            let rows = st.query_map([], |r| r.get::<_, String>(0)).unwrap();
+            for r in rows {
+                text.push_str(&r.unwrap());
+            }
+        }
+
+        let mut missing: Vec<char> = text
+            .chars()
+            .filter(|c| !c.is_whitespace())
+            .filter(|c| !m_zh.has(*c) && !m_lat.has(*c))
+            .collect();
+        missing.sort_unstable();
+        missing.dedup();
+
+        let _ = std::fs::remove_dir_all(&dir);
+
+        assert!(
+            missing.is_empty(),
+            "字体子集缺 {} 个字，PDF 上会渲染成空白：{}\n\
+             修法：python3 scripts/make_fonts.py",
+            missing.len(),
+            missing.iter().collect::<String>()
+        );
+    }
+
     /// 提示必须用【】，这样释义自带（）时也不会嵌套。
     #[test]
     fn hint_never_nests_parentheses() {

@@ -712,6 +712,31 @@ mod tests {
         println!("句子 PDF {:?}  {} KB", t.elapsed(), pdf2.len() / 1024);
     }
 
+    /// 生成选必二的样例 PDF，用来肉眼核对字形（尤其新书里的生僻字）。
+    /// cargo test -- --ignored sample_sel2
+    #[test]
+    #[ignore]
+    fn sample_sel2() {
+        use crate::content::{Field, Mode, Spec};
+        let con = seed_conn("sel2sample");
+        let f = Filter {
+            book_ids: vec!["waiyanshe-selective-2".into()],
+            units: vec![2],
+            ..Default::default()
+        };
+        let entries = query(&con, &f, None).unwrap();
+        let spec = Spec {
+            mode: Mode::Columns,
+            fields: vec![Field::Word, Field::Phonetic, Field::Meaning, Field::Blank],
+            answer_key: false,
+            subtitle: Some("选必二 UNIT 2 字形核对".into()),
+            ..Default::default()
+        };
+        let bytes = crate::pdf::render(&entries, &spec).unwrap();
+        std::fs::create_dir_all("/tmp/sel2pdf").unwrap();
+        std::fs::write("/tmp/sel2pdf/u2.pdf", bytes).unwrap();
+    }
+
     #[test]
     fn catalog_has_books() {
         let con = seed_conn("catalog");
@@ -883,6 +908,96 @@ mod tests {
         );
 
         let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    /// 每本书的例句、词典释义覆盖率都要在合理区间。
+    ///
+    /// 选必二曾经因为加书后忘了跑 extract_examples.py / extract_senses.py，
+    /// 418 条里只有 2 条有例句。数据流水线是三步（build_db → extract_examples
+    /// → extract_senses → build_db），漏跑任何一步都不报错，只是内容变空。
+    #[test]
+    fn every_book_has_examples_and_senses() {
+        let con = seed_conn("coverage");
+        let books = catalog(&con).unwrap();
+        assert!(books.len() >= 5);
+        for b in &books {
+            let pct = b.with_examples as f64 / b.total as f64;
+            assert!(
+                pct >= 0.7,
+                "{} 只有 {:.0}% 的词条有例句（{} / {}），\
+                 多半是漏跑 scripts/extract_examples.py",
+                b.id,
+                pct * 100.0,
+                b.with_examples,
+                b.total
+            );
+        }
+    }
+
+    /// 同一本书同一单元里，同一个词不该既有教材词条又有扩充短语条目。
+    ///
+    /// 有的话查询层会把两条中文用「；」拼起来，显示成
+    /// 「（用开关）开，打开；关／开（电灯、机器等）」这种半对半错的内容。
+    #[test]
+    fn no_duplicate_textbook_and_extra() {
+        let con = seed_conn("dup");
+        let n: i64 = con
+            .query_row(
+                "SELECT COUNT(*) FROM entries a JOIN entries b
+                   ON a.book_id=b.book_id AND a.unit_no=b.unit_no
+                  AND a.word_lower=b.word_lower
+                  AND a.source_kind='textbook' AND b.source_kind='extra'",
+                [],
+                |r| r.get(0),
+            )
+            .unwrap();
+        assert_eq!(n, 0, "有 {n} 组教材词条与扩充短语重名");
+    }
+
+    /// 每个单元的页码范围不能离谱。
+    ///
+    /// 选必一曾经把 UNIT 5 标题之前的 19 条误记到 UNIT 5 名下，
+    /// 结果 UNIT 4 只有 4 页 12 词、UNIT 5 撑到 28 页 —— 而页码本身
+    /// 是单调递增的，光靠「页码不能回退」查不出来。页跨度才看得出来。
+    ///
+    /// ponytail: 阈值 8..20 是按现有五本书（实测 12-16 页）定的粗筛，
+    /// 不是教材规格。换了排版差别很大的书，应该按书的类型分组设阈值。
+    #[test]
+    fn unit_page_spans_are_plausible() {
+        let con = seed_conn("spans");
+        let books = catalog(&con).unwrap();
+        for b in &books {
+            let mut st = con
+                .prepare(
+                    "SELECT unit_no, MIN(page), MAX(page), COUNT(*) FROM entries
+                     WHERE book_id=?1 AND source_kind='textbook' AND page IS NOT NULL
+                     GROUP BY unit_no ORDER BY unit_no",
+                )
+                .unwrap();
+            let rows: Vec<(i64, i64, i64, i64)> = st
+                .query_map([&b.id], |r| Ok((r.get(0)?, r.get(1)?, r.get(2)?, r.get(3)?)))
+                .unwrap()
+                .map(|r| r.unwrap())
+                .collect();
+            assert!(!rows.is_empty(), "{} 没有带页码的词条", b.id);
+
+            let mut prev_max = 0i64;
+            for (unit, lo, hi, n) in rows {
+                let span = hi - lo + 1;
+                assert!(
+                    (8..=20).contains(&span),
+                    "{} UNIT {unit} 页跨度 {span}（第 {lo}-{hi} 页，{n} 词）不合理，\
+                     多半是单元分界划错了",
+                    b.id
+                );
+                assert!(
+                    lo >= prev_max,
+                    "{} UNIT {unit} 起始页 {lo} 早于上一单元最大页 {prev_max}",
+                    b.id
+                );
+                prev_max = prev_max.max(hi);
+            }
+        }
     }
 
     /// 教材印刷符号的事实：只有必修 1/2/3 有方框词，

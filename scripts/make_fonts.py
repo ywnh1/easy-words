@@ -36,9 +36,21 @@ ALWAYS = (
 
 
 def harvest() -> str:
-    """把词库、短语、例句里出现过的字符全部收进来。"""
+    """把会被渲染到 PDF 里的字符全部收进来。
+
+    包括：教材词表、扩充短语（含 zh 子目录里的释义）、词典释义、例句。
+    漏掉任何一类都会导致 PDF 上某些字变成空白 —— 之前只扫了前三类，
+    加书后又忘了重跑，结果「钉子」渲染成「子」、「（玻璃）罐子」渲染成「（）罐子」。
+    判定依据见 src-tauri/src/pdf.rs 的 font_covers_all_data 测试。
+    """
     chars = set(ALWAYS)
-    for pattern in ("data/books/*.tsv", "data/phrases/*.tsv", "data/examples/*.tsv"):
+    for pattern in (
+        "data/books/*.tsv",
+        "data/phrases/*.tsv",
+        "data/phrases/zh/*.tsv",
+        "data/senses/*.tsv",
+        "data/examples/*.tsv",
+    ):
         for p in sorted(ROOT.glob(pattern)):
             chars.update(p.read_text(encoding="utf-8"))
     for junk in "\n\r\t":

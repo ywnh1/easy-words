@@ -10,6 +10,12 @@ absorbed	oxford_high	adjective	被…吸引住；专心致志；全神贯注
 abstract	oxford_high	adjective	抽象的（与个别情况相对）；纯理论的
 abstract	oxford_high	adjective	抽象的（与具体经验相对）
 abstract	oxford_high	adjective	抽象（派）的
+access	oxford_high	noun	（使用或见到的）机会，权利
+access	oxford_high	noun	通道；通路；入径
+access	oxford_high	noun	访问，存取（计算机文件）
+accessible	oxford_high	adjective	可到达的；可接近的；可进入的；可使用的；可见到的
+accessible	oxford_high	adjective	行动不便者可到达（或可进入、可使用等）的
+accessible	oxford_high	adjective	容易理解的；易懂的
 accident	oxford_high	noun	（交通）事故；意外遭遇；不测事件
 accident	oxford_high	noun	意外；偶然的事
 accident	oxford_high	noun	隐患
@@ -43,6 +49,8 @@ actually	oxford_high	adverb	（礼貌地纠正他人）实际上，事实上
 adapt	oxford_high	verb	适应（新情况）
 adapt	oxford_high	verb	使适应，使适合（新用途、新情况）
 adapt	oxford_high	verb	改编；改写
+adaptation	oxford_high	noun	适应
+adaptation	oxford_high	noun	改编本；改写本
 addict	oxford_high	noun	吸毒成瘾的人；瘾君子
 addition	oxford_high	noun	增加物；添加物
 addition	oxford_high	noun	增加；添加
@@ -62,9 +70,13 @@ adopt	oxford_high	verb	正式通过，表决采纳（建议、政策等）
 adult	oxford_high	noun	（法律上指能为自己的行为负责的）成年人
 adult	oxford_high	noun	成年动物
 adult	oxford_high	noun	成年的；发育成熟的
+adulthood	oxford_high	noun	成年
 advance	oxford_high	noun	进步；进展
 advance	oxford_high	noun	（尤指武装部队的）前进，行进
 advance	oxford_high	noun	预付款
+advanced	oxford_high	adjective	先进的
+advanced	oxford_high	adjective	高级的；高等的
+advanced	oxford_high	adjective	（发展）晚期的，后期的
 adventure	oxford_high	noun	冒险；冒险经历；奇遇
 adventure	oxford_high	noun	冒险的刺激；大胆开拓
 advertise	oxford_high	verb	做广告；登广告
@@ -78,6 +90,9 @@ affect	oxford_high	verb	侵袭；使感染
 affect	oxford_high	verb	（感情上）深深打动；使悲伤（或怜悯等）
 after all	oxford_high		毕竟；终归
 after all	oxford_high		（解释或说明理由）别忘了，到底
+agency	oxford_high	noun	服务机构；（尤指）代理机构，经销机构
+agency	oxford_high	noun	（政府的）专门机构
+agency	oxford_high	noun	由于…的作用
 agony	oxford_high	noun	（精神或肉体的）极度痛苦
 agony	oxford_high	noun	使雪上加霜；伤口上撒盐
 agony aunt	oxford_high	noun	（报纸或杂志的）答问专栏作者
@@ -92,6 +107,7 @@ aim	oxford_high	verb	力求达到；力争做到
 aim	oxford_high	verb	目的是；旨在
 aim	oxford_high	verb	针对；对象是
 air conditioning	oxford_high	noun	空气调节系统
+airline	oxford_high	noun	航空公司
 airsick	oxford_high	adjective	晕机
 alarm	oxford_high	noun	警报
 alarm	oxford_high	noun	警报器
@@ -99,13 +115,23 @@ alarm	oxford_high	noun	（时钟或手机的）闹铃
 alcohol	oxford_high	noun	含酒精饮料；酒
 alcohol	oxford_high	noun	酒精；乙醇
 all of a sudden	oxford_high		突然；猛地
+alongside	oxford_high	adverb	在…旁边；沿着…的边
+alongside	oxford_high	adverb	与…一起；与…同时
+altitude	oxford_high	noun	海拔；海拔高度；高程
+altitude	oxford_high	noun	（海拔高的）高处，高地
+altogether	oxford_high	adverb	（用以强调）完全，全部
+altogether	oxford_high	adverb	（表示总数或总额）总共，一共
+altogether	oxford_high	adverb	总之；总而言之
 a.m.	oxford_high	abbreviation	午夜至正午，上午，午前（源自拉丁语 ante meridiem）
 amazing	oxford_high	adjective	令人大为惊奇的；（尤指）令人惊喜（或惊羡、惊叹）的
+ambulance	oxford_high	noun	救护车
 amid	oxford_high	preposition	在…过程中；在…中
 amid	oxford_high	preposition	在…中；四周是
 amount	oxford_high	noun	数量；数额
 amount	oxford_high	noun	金额
 amount	oxford_high	noun	大量
+amount to	oxford_high	phrasal verb	总计；共计
+amount to	oxford_high	phrasal verb	等于；相当于
 amusement	oxford_high	noun	可笑；愉悦；娱乐
 amusement	oxford_high	noun	娱乐活动；游戏；消遣活动
 amusement park	oxford_high	noun	游乐场；娱乐园
@@ -135,8 +161,11 @@ apart	oxford_high	adverb	成碎片
 apartment	oxford_high	noun	（通常指在同一楼层的）公寓套房
 apartment	oxford_high	noun	（度假用的）公寓套房
 apartment	oxford_high	noun	（尤指巨屋、名宅的）房间
+apparently	oxford_high	adverb	可见；看来；显然
 appealing	oxford_high	adjective	有吸引力的；有感染力的；令人感兴趣的
 appealing	oxford_high	adjective	恳求的；可怜的；希望同情的
+appetite	oxford_high	noun	食欲；胃口
+appetite	oxford_high	noun	强烈欲望
 applaud	oxford_high	verb	鼓掌
 applaud	oxford_high	verb	称赞；赞许；赞赏
 appliance	oxford_high	noun	（家用）电器，器具
@@ -144,14 +173,25 @@ applicant	oxford_high	noun	申请人（尤指求职、进高等学校等）
 apply	oxford_high	verb	（通常以书面形式）申请，请求
 apply	oxford_high	verb	有关；涉及
 apply	oxford_high	verb	使用；应用
+appreciate	oxford_high	verb	欣赏；赏识；重视
+appreciate	oxford_high	verb	感激；感谢；欢迎
+appreciate	oxford_high	verb	理解；意识到；领会
 appreciative	oxford_high	adjective	感激的；感谢的
 appreciative	oxford_high	adjective	欣赏的；赏识的
 approach	oxford_high	noun	（待人接物或思考问题的）方式，方法，态度
 approach	oxford_high	noun	（在距离或时间上的）靠近，接近
 approach	oxford_high	noun	接洽；建议；要求
+appropriate	oxford_high	adjective	合适的；恰当的
+appropriate	oxford_high	adjective	盗用；挪用；占用；侵吞
+appropriate	oxford_high	adjective	拨（专款等）
+approval	oxford_high	noun	赞成；同意
+approval	oxford_high	noun	批准，通过，认可（计划、要求等）
+approval	oxford_high	noun	（商品）试用，包退包换
 argue	oxford_high	verb	争论；争吵；争辩
 argue	oxford_high	verb	论证；说理；争辩
 argue	oxford_high	verb	证明；表明
+arithmetic	oxford_high	noun	算术
+arithmetic	oxford_high	noun	算术运算；四则运算
 arrangement	oxford_high	noun	安排；筹备
 arrangement	oxford_high	noun	安排方式；布置
 arrangement	oxford_high	noun	商定；约定
@@ -164,6 +204,9 @@ aspect	oxford_high	noun	朝向；方位
 assign	oxford_high	verb	分配（某物）；分派，布置（工作、任务等）
 assign	oxford_high	verb	指定；指派
 assign	oxford_high	verb	委派；派遣
+assist	oxford_high	verb	帮助；协助；援助
+assist	oxford_high	verb	促进
+assist	oxford_high	verb	（冰球、足球等运动中的）助攻
 assistance	oxford_high	noun	帮助；援助；支持
 association	oxford_high	noun	协会；社团；联盟
 association	oxford_high	noun	联合；合伙；关联；交往
@@ -176,6 +219,7 @@ assure	oxford_high	verb	弄清；查明
 assure	oxford_high	verb	确保；使确定
 asthma	oxford_high	noun	哮病；哮喘
 astonish	oxford_high	verb	使十分惊讶；使大为惊奇；使吃惊
+astronaut	oxford_high	noun	宇航员；航天员
 astronomer	oxford_high	noun	天文学家
 athlete	oxford_high	noun	运动员
 athlete	oxford_high	noun	田径运动员
@@ -271,6 +315,8 @@ battery	oxford_high	noun	排炮
 battle	oxford_high	noun	战役；战斗；搏斗
 battle	oxford_high	noun	较量；争论；斗争
 battle	oxford_high	noun	奋斗；斗争
+battlefield	oxford_high	noun	战场
+battlefield	oxford_high	noun	争论主题；斗争领域
 bbq	oxford_high	abbreviation	户外烧烤
 beak	oxford_high	noun	鸟喙
 beak	oxford_high	noun	鹰钩鼻；尖鼻；鼻子
@@ -283,6 +329,8 @@ beauty	oxford_high	noun	极好的榜样；典型的例子
 beaver	oxford_high	noun	河狸（生活在水边，会筑坝，是加拿大的象征）
 beaver	oxford_high	noun	河狸毛皮（用以制作衣帽）
 beaver	oxford_high	noun	女子阴部
+beehive	oxford_high	noun	蜂房；蜂箱
+beehive	oxford_high	noun	蜂窝状发型
 behave	oxford_high	verb	表现
 behave	oxford_high	verb	表现得体；有礼貌
 behave	oxford_high	verb	表现得…的
@@ -303,6 +351,11 @@ beyond	oxford_high	preposition	晚于；迟于
 billion	oxford_high	number	十亿
 billion	oxford_high	number	数以十亿计；大量
 billion	oxford_high	number	一万亿
+bin	oxford_high	noun	垃圾箱
+bin	oxford_high	noun	（有盖）大容器，箱，柜
+bin	oxford_high	noun	扔掉；丢弃
+biological	oxford_high	adjective	生物学的
+biological	oxford_high	adjective	生物的；与生命过程有关的
 biologist	oxford_high	noun	生物学家
 bite	oxford_high	verb	咬
 bite	oxford_high	verb	叮；蜇；咬
@@ -313,6 +366,8 @@ bitter	oxford_high	adjective	愤愤不平的
 bitterly	oxford_high	adverb	伤心地；愤怒地
 bitterly	oxford_high	adverb	极其；非常
 bitterly	oxford_high	adverb	非常寒冷；严寒
+bittersweet	oxford_high	adjective	甜中有苦的；既有欢乐又有悲伤的
+bittersweet	oxford_high	adjective	又苦又甜的
 black pudding	oxford_high	noun	黑香肠，血肠（用猪血、油脂以及谷粒制成）
 blame	oxford_high	verb	把…归咎于；责怪；指责
 blame	oxford_high	verb	对（坏事）负有责任
@@ -320,6 +375,9 @@ blame	oxford_high	verb	（劝阻别人时说）别怪我
 blanket	oxford_high	noun	毯子；毛毯
 blanket	oxford_high	noun	厚层；厚的覆盖层
 blanket	oxford_high	noun	包括所有情形（或人员）的；总括的；综合的
+blaze	oxford_high	verb	熊熊燃烧
+blaze	oxford_high	verb	闪耀；发亮光
+blaze	oxford_high	verb	怒视；（怒火）燃烧
 bleeding	oxford_high	adjective	（用以加强语气；很多人认为含冒犯意）
 bleeding	oxford_high	adjective	流血；失血
 blessing	oxford_high	noun	上帝的恩宠；祝福；祝颂
@@ -329,6 +387,12 @@ blizzard	oxford_high	noun	暴风雪；雪暴
 blizzard	oxford_high	noun	大批侵扰性的事物；大量的负担
 blog	oxford_high	noun	博客；网志
 blog	oxford_high	noun	写博客；写网志
+boa constrictor	oxford_high	noun	巨蚺（南美蟒，捕食时把猎物缢死）
+boarder	oxford_high	noun	在学校寄宿的学生；寄宿生
+boarder	oxford_high	noun	付费寄住者；寄膳宿者
+bond	oxford_high	noun	纽带；联系；关系；契合
+bond	oxford_high	noun	债券；公债
+bond	oxford_high	noun	保释金
 bone	oxford_high	noun	骨头；骨
 bone	oxford_high	noun	骨质
 bone	oxford_high	noun	有…样的骨头的
@@ -341,6 +405,8 @@ border	oxford_high	noun	（草坪边等的）狭长花坛
 bounce	oxford_high	verb	（使）弹起，弹跳；反射
 bounce	oxford_high	verb	（在…上）跳动，蹦
 bounce	oxford_high	verb	把（小孩）放在膝上颠着玩
+boundary	oxford_high	noun	边界；界限；分界线
+boundary	oxford_high	noun	使球越过边界线的击球（得加分）
 boxing	oxford_high	noun	拳击（运动）
 branch	oxford_high	noun	树枝
 branch	oxford_high	noun	分支；分部；分行；分店
@@ -362,12 +428,16 @@ breathe	oxford_high	verb	呼出
 breathe	oxford_high	verb	低声说
 breathtaking	oxford_high	adjective	激动人心的；令人赞叹的
 breathtaking	oxford_high	adjective	惊人的
+brick	oxford_high	noun	砖；砖块
+brick	oxford_high	noun	积木
+brick	oxford_high	noun	可靠的朋友
 brief	oxford_high	adjective	短时间的；短暂的
 brief	oxford_high	adjective	简洁的；简单的
 brief	oxford_high	adjective	过短的；暴露身体的
 brilliant	oxford_high	adjective	巧妙的；使人印象深的
 brilliant	oxford_high	adjective	很好的；杰出的
 brilliant	oxford_high	adjective	聪颖的；技艺高的
+bring forth	oxford_high	phrasal verb	生产；产出
 bring out	oxford_high	phrasal verb	使罢工
 bring out	oxford_high	phrasal verb	使显现；使表现出
 bring out	oxford_high	phrasal verb	使显出；阐明
@@ -387,6 +457,9 @@ bulb	oxford_high	noun	鳞茎状物（如温度计的球部）
 bump	oxford_high	verb	（无意地）碰，撞
 bump	oxford_high	verb	（尤指身体部位）碰上，撞上
 bump	oxford_high	verb	颠簸行进
+bunch	oxford_high	noun	串；束；扎
+bunch	oxford_high	noun	大量；大批
+bunch	oxford_high	noun	群体
 burn down	oxford_high	phrasal verb	（火势）减弱
 burn down	oxford_high	phrasal verb	（被）焚毁
 burn up	oxford_high	phrasal verb	被烧毁；被烧掉
@@ -413,6 +486,7 @@ by the way	oxford_high		顺便提一下；捎带说一声；附带问一句
 cable	oxford_high	noun	电缆；线缆
 cable	oxford_high	noun	（系船用的）缆绳；（支撑桥梁等用的）钢索
 cable	oxford_high	noun	有线电视
+cafeteria	oxford_high	noun	自助餐厅；自助食堂
 calligraphy	oxford_high	noun	书法；书法艺术
 calm	oxford_high	adjective	镇静的；沉着的
 calm	oxford_high	adjective	风平浪静的
@@ -437,6 +511,9 @@ canteen	oxford_high	noun	（装有一套刀、叉和勺的）餐具盒
 canyon	oxford_high	noun	（周围有悬崖峭壁的）峡谷
 capable	oxford_high	adjective	有能力；有才能
 capable	oxford_high	adjective	能力强的；足以胜任的
+capsule	oxford_high	noun	（装药物的）胶囊
+capsule	oxford_high	noun	（装物或装液体的）小塑料容器
+capsule	oxford_high	noun	太空舱；航天舱
 captain	oxford_high	noun	船长；机长
 captain	oxford_high	noun	（海军）上校；（陆军或美国空军的）上尉
 captain	oxford_high	noun	首领；领导者；（尤指运动队的）队长
@@ -462,9 +539,14 @@ carve	oxford_high	verb	把（熟肉）切成块
 cash	oxford_high	noun	现金
 cash	oxford_high	noun	（任何形式的）金钱，资金
 cash	oxford_high	noun	即付现款；即期付款
+cast	oxford_high	verb	向…投以（视线、笑容等）
+cast	oxford_high	verb	投射（光、影子等）
+cast	oxford_high	verb	使人怀疑；造谣中伤
 catch up	oxford_high	phrasal verb	赶上，追上（某人）
 catch up	oxford_high	phrasal verb	赶上，达到（某水平）
+category	oxford_high	noun	（人或事物的）类别，种类
 caterpillar	oxford_high	noun	蠋，毛虫（蝴蝶或蛾的幼虫）
+cave	oxford_high	noun	山洞；洞穴
 centimetre	oxford_high	noun	厘米
 certificate	oxford_high	noun	证明；证明书
 certificate	oxford_high	noun	文凭；结业证书；合格证书
@@ -481,6 +563,7 @@ champion	oxford_high	noun	为…而斗争；捍卫；声援
 channel	oxford_high	noun	电视台
 channel	oxford_high	noun	频道；波段
 channel	oxford_high	noun	途径；渠道；系统
+chaos	oxford_high	noun	混乱；杂乱；紊乱
 chap	oxford_high	noun	（对男子的友好称呼）家伙，伙计
 chap	oxford_high	noun	（尤指因风吹或天冷而）皲裂的，开裂的
 chapter	oxford_high	noun	（书的）章，篇，回
@@ -507,6 +590,9 @@ chat	oxford_high	verb	（尤指在网上聊天室的）闲聊，聊天，交谈
 cheat	oxford_high	verb	欺骗；蒙骗
 cheat	oxford_high	verb	（尤指在游戏、比赛、考试等中）作弊，舞弊
 cheat	oxford_high	verb	与他人有秘密性关系；对某人不忠（或不贞）
+check out	oxford_high	phrasal verb	（经检查）得到证实，获得证明
+check out	oxford_high	phrasal verb	结账离开（旅馆等）
+check out	oxford_high	phrasal verb	调查；查证；核实
 cheek	oxford_high	noun	面颊；脸颊
 cheek	oxford_high	noun	有…面颊的；面颊…的
 cheek	oxford_high	noun	半边屁股
@@ -521,9 +607,16 @@ chemical	oxford_high	adjective	用化学方法制造的；化学作用的
 chemist	oxford_high	noun	药剂师；药商
 chemist	oxford_high	noun	药房，药店（通常也出售肥皂、化妆品等）
 chemist	oxford_high	noun	化学家
+cherish	oxford_high	verb	珍爱；钟爱；爱护
+cherish	oxford_high	verb	抱有（信念、希望）；怀有（好感）；怀念
+chew	oxford_high	verb	咀嚼；嚼碎
+chew	oxford_high	verb	（因为紧张等）咬住，不停地啃；（为尝味道）不停地咀嚼
+chew	oxford_high	verb	想一口吃成胖子；不自量力
 chief	oxford_high	adjective	最重要的；首要的；主要的
 chief	oxford_high	adjective	最高级别的；为首的；首席的
 chief	oxford_high	adjective	最高级别的；为首的
+childhood	oxford_high	noun	童年；幼年；孩童时期
+childhood	oxford_high	noun	老小孩时期；行为像小孩的晚年时期
 chilli	oxford_high	noun	辣椒（辣椒粉亦称 chilli 或 chilli powder）
 chilli	oxford_high	noun	辣味肉豆（墨西哥菜肴）
 china	oxford_high	noun	瓷；瓷料
@@ -539,30 +632,53 @@ circus	oxford_high	noun	马戏表演（常在大帐篷里进行）
 circus	oxford_high	noun	引人注意的人（或事）；热闹场面
 citizen	oxford_high	noun	公民
 citizen	oxford_high	noun	居民；市民
+civil	oxford_high	adjective	国民的；平民的
+civil	oxford_high	adjective	国家的，政府的（非宗教或军事的）
+civil	oxford_high	adjective	民事的（非刑事的）
+civilian	oxford_high	noun	平民；老百姓；庶民
+civil war	oxford_high	noun	内战
+civil war	oxford_high	noun	美国内战，美国南北战争（1861–1865 年）
 claim	oxford_high	verb	宣称；声称；断言
 claim	oxford_high	verb	索要；索取
 claim	oxford_high	verb	要求（拥有）；索取；认领
 clap	oxford_high	verb	鼓掌，拍手（表示赞许或欣赏）
 clap	oxford_high	verb	拍手；击掌
 clap	oxford_high	verb	（常指友好地）轻拍某人的背（或肩）
+clarify	oxford_high	verb	使更清晰易懂；阐明；澄清
+clarify	oxford_high	verb	（尤指通过加热使黄油）纯净，净化
 classic	oxford_high	adjective	最优秀的；第一流的
 classic	oxford_high	adjective	有代表性的；典型的
 classic	oxford_high	adjective	（风格或设计）典雅的，古朴的；传统的
+clay	oxford_high	noun	黏土；陶土
+clay	oxford_high	noun	品格上有缺陷（或弱点）
 click	oxford_high	verb	（用鼠标或在触摸板上）点击，单击
 click	oxford_high	verb	（使）发出咔哒声，咔哒（或咔嚓）响
 click	oxford_high	verb	被突然明白；豁然开朗
 climate	oxford_high	noun	气候
 climate	oxford_high	noun	气候区
 climate	oxford_high	noun	倾向；思潮；风气；环境气氛
+clinic	oxford_high	noun	诊所；（医院的）门诊部
+clinic	oxford_high	noun	门诊时间；会诊时间
+clinic	oxford_high	noun	私人诊所；专科医院
+close at hand	oxford_high		在附近；在触手可及的地方
 cloth	oxford_high	noun	织物；布料
 cloth	oxford_high	noun	（一块）布；（尤指一块）抹布，桌布
 cloth	oxford_high	noun	（统称）牧师，神父
 clown	oxford_high	noun	丑角；小丑
 clown	oxford_high	noun	蠢货；笨蛋
 clown	oxford_high	noun	（尤指为逗人笑而故意）做出蠢相
+coexist	oxford_high	verb	共存；（尤指）和平共处
+collaborate	oxford_high	verb	合作；协作
+collaborate	oxford_high	verb	通敌；勾结敌人
+collapse	oxford_high	verb	（突然）倒塌，坍塌
+collapse	oxford_high	verb	（尤指因病重而）倒下，昏倒，晕倒
+collapse	oxford_high	verb	（尤指工作劳累后）坐下，躺下放松
 collection	oxford_high	noun	（常指同类的）收集物，收藏品
 collection	oxford_high	noun	一批物品；一群人
 collection	oxford_high	noun	取走；拿走；聚集；聚积
+combat	oxford_high	noun	搏斗；打仗；战斗
+combat	oxford_high	noun	防止；减轻
+combat	oxford_high	noun	战斗；与…搏斗
 combine	oxford_high	verb	（使）结合，组合，联合，混合
 combine	oxford_high	verb	兼有；兼备；使融合（或并存）
 combine	oxford_high	verb	同时做（两件或以上的事）；兼做；兼办
@@ -580,15 +696,36 @@ come up with	oxford_high	phrasal verb	找到（答案）；拿出（一笔钱等
 comfort	oxford_high	noun	舒服；安逸；舒适
 comfort	oxford_high	noun	安慰；慰藉；宽慰
 comfort	oxford_high	noun	令人感到安慰的人（或事物）
+comic	oxford_high	adjective	滑稽的；使人发笑的
+comic	oxford_high	adjective	喜剧的
+comic	oxford_high	adjective	（尤指儿童看的）连环画杂志
 comment	oxford_high	noun	议论；评论；解释
 comment	oxford_high	noun	批评；指责
 comment	oxford_high	noun	无可奉告
+commit	oxford_high	verb	做出（错事）；犯（罪）
+commit	oxford_high	verb	自杀
+commit	oxford_high	verb	承诺，保证（做某事、遵守协议或遵从安排等）
+commitment	oxford_high	noun	承诺；许诺；允诺承担；保证
+commitment	oxford_high	noun	（对工作或活动的）献身，奉献，投入
+commitment	oxford_high	noun	已承诺（或同意）的事；不得不做的事
 committee	oxford_high	noun	委员会
 common sense	oxford_high	noun	常识
+communist	oxford_high	adjective	共产主义者；共产主义的支持者
+communist	oxford_high	adjective	共产党党员
+commute	oxford_high	verb	（乘公共汽车、火车、汽车等）上下班往返，经常往返（于两地）
+commute	oxford_high	verb	减刑
+commute	oxford_high	verb	代偿
 companionship	oxford_high	noun	友情；交谊；友谊
+comparison	oxford_high	noun	比较
+comparison	oxford_high	noun	对比；相比
+comparison	oxford_high	noun	（尤用于句首）比较起来，较之
 compass	oxford_high	noun	罗盘；罗经；指南针；罗盘仪
 compass	oxford_high	noun	圆规；两脚规
 compass	oxford_high	noun	范围；范畴；界限
+compensate	oxford_high	verb	补偿；弥补
+compensate	oxford_high	verb	给（某人）赔偿（或赔款）
+compete	oxford_high	verb	参加比赛（或竞赛）
+compete	oxford_high	verb	竞争；对抗
 competition	oxford_high	noun	比赛；竞赛
 competition	oxford_high	noun	竞争；角逐
 competition	oxford_high	noun	竞争者；对手
@@ -598,11 +735,16 @@ completion	oxford_high	noun	（房地产等的）完成交易，完成交割
 complexity	oxford_high	noun	复杂性；难懂
 complexity	oxford_high	noun	难题；难以理解的局势
 complicated	oxford_high	adjective	复杂的；难懂的
+component	oxford_high	noun	组成部分；成分；部件
 compose	oxford_high	verb	作曲；创作（音乐）
 compose	oxford_high	verb	撰写（信函、讲稿、诗歌等）
 compose	oxford_high	verb	组成，构成（一个整体）
 composer	oxford_high	noun	（尤指古典音乐的）创作者；作曲者；作曲家
 compute	oxford_high	verb	计算；估算
+comrade	oxford_high	noun	（共产党或社会主义政党的）同志
+comrade	oxford_high	noun	朋友；同事；（尤指战争期间的）战友
+conceive	oxford_high	verb	想出（主意、计划等）；想象；构想；设想
+conceive	oxford_high	verb	怀孕；怀胎
 concentrate	oxford_high	verb	集中（注意力）；聚精会神
 concentrate	oxford_high	verb	使…集中（或集合、聚集）
 concentrate	oxford_high	verb	（使）浓缩
@@ -617,9 +759,15 @@ concerned	oxford_high	adjective	认为（做某事）重要
 conclude	oxford_high	verb	断定；推断出；得出结论
 conclude	oxford_high	verb	（使）结束，终止
 conclude	oxford_high	verb	达成，订立，缔结（协定）
+conclusion	oxford_high	noun	结论；推论
+conclusion	oxford_high	noun	结束；结果；结尾；结局
+conclusion	oxford_high	noun	签订；达成；缔结
 conduct	oxford_high	verb	组织；安排；实施；执行
 conduct	oxford_high	verb	指挥（歌唱或音乐演奏）
 conduct	oxford_high	verb	带领；引导；为（某人）导游
+confederate	oxford_high	noun	同谋；同伙；从犯；共犯
+confederate	oxford_high	noun	（美国内战期间）南部邦联的支持者
+confederate	oxford_high	noun	联盟的；同盟的；联邦的
 confident	oxford_high	adjective	自信的；有自信心的
 confident	oxford_high	adjective	肯定的；确信的；有把握的
 confirm	oxford_high	verb	（尤指提供证据来）证实，证明，确认
@@ -632,9 +780,21 @@ conflict	oxford_high	noun	冲突；争执；争论
 conflict	oxford_high	noun	（军事）冲突；战斗
 conflict	oxford_high	noun	抵触；矛盾；不一致
 confusing	oxford_high	adjective	难以理解的；不清楚的
+consecrate	oxford_high	verb	祝圣；圣化；奉献
+consecrate	oxford_high	verb	祝圣饼酒；成圣体
+consecrate	oxford_high	verb	祝圣神职人员
+consequence	oxford_high	noun	结果；后果
+consequence	oxford_high	noun	重要性
+consequence	oxford_high	noun	由于；作为…的结果
+conservation	oxford_high	noun	（对自然环境的）保护
+conservation	oxford_high	noun	（官方对历史或艺术建筑的）保护；文物保护
+conservation	oxford_high	noun	防止流失（或浪费、损害、毁坏）；保持；保护
 conservationist	oxford_high	noun	自然环境保护主义者
+considerate	oxford_high	adjective	考虑周到的；为（他人）着想的；体谅的；体贴的
 consistently	oxford_high	adverb	连续的；持续的
 consistently	oxford_high	adverb	相互连贯的
+consist of	oxford_high	phrasal verb	由…组成（或构成）
+constantly	oxford_high	adverb	始终；一直；重复不断地
 construction	oxford_high	noun	建筑；建造；施工
 construction	oxford_high	noun	（理念、观点和知识的）创造，创立，建立
 construction	oxford_high	noun	建造（或构造）的方式
@@ -642,12 +802,17 @@ consume	oxford_high	verb	消耗，耗费（尤指燃料、能量或时间）
 consume	oxford_high	verb	吃；喝；饮
 consume	oxford_high	verb	使充满（强烈的感情）
 consumer	oxford_high	noun	消费者；顾客；用户
+consumption	oxford_high	noun	（能量、食物或材料的）消耗，消耗量
+consumption	oxford_high	noun	消费
+consumption	oxford_high	noun	肺病；肺痨；肺结核
 contact	oxford_high	noun	（尤指经常的）联系，联络
 contact	oxford_high	noun	遇见（某人）；碰上（要处理的事）
 contact	oxford_high	noun	会见；交往；人际关系
 contain	oxford_high	verb	包含；含有；容纳
 contain	oxford_high	verb	控制，克制，抑制（感情）
 contain	oxford_high	verb	防止…蔓延（或恶化）
+container	oxford_high	noun	容器
+container	oxford_high	noun	集装箱；货柜
 contemporary	oxford_high	adjective	属同时期的；同一时代的
 contemporary	oxford_high	adjective	当代的；现代的
 content	oxford_high	noun	所容纳之物；所含之物；内容
@@ -672,6 +837,7 @@ contribution	oxford_high	noun	（给雇主或政府用作医疗保险、养老�
 contribution	oxford_high	noun	贡献；促成作用
 convenient	oxford_high	adjective	实用的；便利的；方便的；省事的
 convenient	oxford_high	adjective	附近的；近便的；容易到达的
+convincing	oxford_high	adjective	令人信服的；有说服力的
 cooperation	oxford_high	noun	合作；协作
 cooperation	oxford_high	noun	协助；配合
 core	oxford_high	noun	最重要的部分；核心；要点；精髓
@@ -680,6 +846,9 @@ core	oxford_high	noun	（水果的）果心，核儿
 correspond	oxford_high	verb	相一致；符合
 correspond	oxford_high	verb	类似于；相当于
 correspond	oxford_high	verb	通信
+costume	oxford_high	noun	（某地或某历史时期的）服装，装束
+costume	oxford_high	noun	戏装；装扮用服装
+costume	oxford_high	noun	（尤指女式）游泳衣
 cotton	oxford_high	noun	棉，棉花（植株）
 cotton	oxford_high	noun	棉织物；棉布
 cotton	oxford_high	noun	棉线；棉纱
@@ -705,11 +874,15 @@ credit	oxford_high	noun	赊购；赊欠
 credit	oxford_high	noun	（从银行借的）借款；贷款
 credit	oxford_high	noun	（偿还欠款的）信誉，信用
 credit card	oxford_high	noun	信用卡
+crime	oxford_high	noun	犯罪活动；不法行为
+crime	oxford_high	noun	罪；罪行
+crime	oxford_high	noun	不道德的行为；罪过
 criminal	oxford_high	noun	罪犯
 criminal	oxford_high	noun	犯罪的；犯法的；涉及犯罪的
 criminal	oxford_high	noun	刑法的；刑事的
 crisis	oxford_high	noun	危机；危急关头
 crisis	oxford_high	noun	危难时刻；病危期
+criterion	oxford_high	noun	（评判或作决定的）标准，准则，原则
 criticism	oxford_high	noun	批评；批判；责备；指责
 criticism	oxford_high	noun	（尤指对书、音乐等的）评论文章，评论
 crocodile	oxford_high	noun	鳄鱼
@@ -723,6 +896,7 @@ crouch	oxford_high	verb	蹲着的姿势
 crowd	oxford_high	noun	人群；观众
 crowd	oxford_high	noun	一伙人；一帮人
 crowd	oxford_high	noun	群众；民众；老百姓；凡夫俗子
+crucial	oxford_high	adjective	至关重要的；关键性的
 cruel	oxford_high	adjective	残酷的；冷酷的；残忍的；残暴的
 cruel	oxford_high	adjective	引起痛苦的
 cruelty	oxford_high	noun	（尤指蓄意的）残酷，残忍，残暴
@@ -732,6 +906,7 @@ cucumber	oxford_high	noun	黄瓜
 cucumber	oxford_high	noun	（尤指在困难情况下）非常冷静，泰然自若
 cuisine	oxford_high	noun	烹饪；风味
 cuisine	oxford_high	noun	（通常指昂贵的餐馆中的）饭菜，菜肴
+culture shock	oxford_high	noun	文化冲击，文化休克（指在异国生活或访问时的一种困惑不安的感觉）
 cure	oxford_high	verb	治愈，治好（病人或动物）
 cure	oxford_high	verb	治好（疾病）
 cure	oxford_high	verb	解决，了结（问题）
@@ -762,6 +937,7 @@ dawn	oxford_high	noun	开端；曙光；萌芽
 dawn	oxford_high	noun	黎明；破晓；清晨
 day after day	oxford_high		日复一日，一天又一天（尤指枯燥无味、令人厌烦）
 dazzling	oxford_high	adjective	（强光等）使目眩，使眼花
+deadline	oxford_high	noun	最后期限；截止日期
 deal with	oxford_high	phrasal verb	对付；应付；对待
 deal with	oxford_high	phrasal verb	与…做生意
 deal with	oxford_high	phrasal verb	解决；处理；应付
@@ -774,6 +950,7 @@ debate	oxford_high	noun	（尤指正式）讨论，辩论
 debt	oxford_high	noun	借款；欠款；债务
 debt	oxford_high	noun	负债情况
 debt	oxford_high	noun	人情债；情义；恩情
+decade	oxford_high	noun	十年，十年期（尤指一个年代）
 deceive	oxford_high	verb	欺骗；蒙骗；诓骗
 deceive	oxford_high	verb	欺骗（自己）
 deceive	oxford_high	verb	使人误信；误导
@@ -789,6 +966,8 @@ decorate	oxford_high	verb	点缀；装点
 decoration	oxford_high	noun	装饰品
 decoration	oxford_high	noun	装饰图案
 decoration	oxford_high	noun	装饰风格
+decrease	oxford_high	verb	（使大小、数量等）减少，减小，降低
+decrease	oxford_high	verb	减少；降低；减少量
 dedicate	oxford_high	verb	把…奉献给
 dedicate	oxford_high	verb	（在书、音乐或演出的前部）题献词
 dedicate	oxford_high	verb	为…举行奉献典礼；为（建筑物等）举行落成典礼
@@ -815,9 +994,14 @@ deliver	oxford_high	verb	履行诺言；不负所望；兑现
 demonstrate	oxford_high	verb	证明；证实；论证；说明
 demonstrate	oxford_high	verb	表达；表露；表现；显露
 demonstrate	oxford_high	verb	示范；演示
+departure	oxford_high	noun	离开；起程；出发
+departure	oxford_high	noun	（在特定时间）离开的飞机（或火车等）
 depend on	oxford_high	phrasal verb	依靠；信赖
 depend on	oxford_high	phrasal verb	确信；相信；指望
 depend on	oxford_high	phrasal verb	需要，依靠（提供资金、帮助等）
+deposit	oxford_high	noun	订金；订钱
+deposit	oxford_high	noun	押金
+deposit	oxford_high	noun	存款
 depth	oxford_high	noun	向下的距离；深（度）；纵深
 depth	oxford_high	noun	向里的距离；深（度）
 depth	oxford_high	noun	深厚；诚挚；强烈
@@ -856,9 +1040,14 @@ detect	oxford_high	verb	发现；查明；侦察出
 determine	oxford_high	verb	查明；测定；准确算出
 determine	oxford_high	verb	决定；形成；支配；影响
 determine	oxford_high	verb	确定；裁决；安排
+detox	oxford_high	noun	排毒（通过控制饮食种类将有害物质排出体外）
+detox	oxford_high	noun	戒酒；戒毒
 device	oxford_high	noun	装置；仪器；器具；设备
 device	oxford_high	noun	炸弹；爆炸性武器；爆炸装置
 device	oxford_high	noun	手段；策略；方法；技巧
+devotion	oxford_high	noun	挚爱；关爱；关照
+devotion	oxford_high	noun	奉献；忠诚；专心；热心
+devotion	oxford_high	noun	宗教敬拜
 diagram	oxford_high	verb	简图；图解；图表；示意图
 die out	oxford_high	phrasal verb	灭绝；消失
 diet	oxford_high	noun	日常饮食；日常食物
@@ -867,6 +1056,10 @@ diet	oxford_high	noun	大量单调的活动；大量单一的东西
 differ	oxford_high	verb	相异；有区别；不同于
 differ	oxford_high	verb	意见相左；持不同看法；不同意
 differ	oxford_high	verb	同意各自保留不同意见
+digest	oxford_high	verb	消化
+digest	oxford_high	verb	领会；领悟；理解
+digestion	oxford_high	noun	消化
+digestion	oxford_high	noun	消化能力
 digital	oxford_high	adjective	数字信息系统的；数码的；数字式的；数位的
 digital	oxford_high	adjective	数字显示的
 digital	oxford_high	adjective	数字电视
@@ -891,10 +1084,16 @@ disease	oxford_high	noun	弊端；恶疾；痼疾
 disgrace	oxford_high	noun	丢脸；耻辱；不光彩
 disgrace	oxford_high	noun	令人感到羞耻的人（或事）
 disgrace	oxford_high	noun	使丢脸；使蒙受耻辱
+disheartened	oxford_high	adjective	使沮丧；使失去信心；使灰心
+disinfect	oxford_high	verb	给…消毒
+disinfect	oxford_high	verb	查杀（计算机）病毒；扫除（电脑）病毒
 display	oxford_high	verb	陈列；展出；展示
 display	oxford_high	verb	显示，显露，表现（尤指特性或情感）
 display	oxford_high	verb	显示
 disqualify	oxford_high	verb	使不合格；使不适合；取消（某人）的资格
+dissolve	oxford_high	verb	溶解
+dissolve	oxford_high	verb	使（固体）溶解
+dissolve	oxford_high	verb	解除（婚姻关系）；终止（商业协议）；解散（议会）
 distance	oxford_high	noun	距离；间距
 distance	oxford_high	noun	（空间的）遥远；（时间的）久远，间隔
 distance	oxford_high	noun	远方；远处
@@ -907,12 +1106,18 @@ distinct	oxford_high	adjective	确定无疑的；确实的；确切的
 distinguish	oxford_high	verb	区分；辨别；分清
 distinguish	oxford_high	verb	成为…的特征；使具有…的特色；使有别于
 distinguish	oxford_high	verb	看清；认出；听出
+distract	oxford_high	verb	转移（注意力）；分散（思想）；使分心
+district	oxford_high	noun	地区；区域
+district	oxford_high	noun	区；管区；行政区
 disturb	oxford_high	verb	打扰；干扰；妨碍
 disturb	oxford_high	verb	使焦虑；使不安；使烦恼
 disturb	oxford_high	verb	搅乱；弄乱；搞乱
 dive	oxford_high	verb	跳水（头和双臂先入水）
 dive	oxford_high	verb	（戴呼吸装备）潜水
 dive	oxford_high	verb	下潜；潜到更深的水下
+division	oxford_high	noun	分开；分隔；分配；（分出来的）部分
+division	oxford_high	noun	除（法）
+division	oxford_high	noun	分歧；不和；差异
 documentary	oxford_high	noun	纪录片；纪实广播（或电视）节目
 documentary	oxford_high	noun	文件的；文献的；由文件（或文献）组成的
 documentary	oxford_high	noun	纪录的；纪实的
@@ -939,14 +1144,24 @@ drama	oxford_high	noun	戏剧性事件；戏剧性情节
 dramatic	oxford_high	adjective	突然的；巨大的；令人吃惊的
 dramatic	oxford_high	adjective	激动人心的；引人注目的；给人印象深刻的
 dramatic	oxford_high	adjective	戏剧的；有关戏剧的；戏剧艺术的
+dramatically	oxford_high	adverb	突然的；巨大的；令人吃惊的
+dramatically	oxford_high	adverb	激动人心的；引人注目的；给人印象深刻的
+dramatically	oxford_high	adverb	戏剧的；有关戏剧的；戏剧艺术的
 dread	oxford_high	verb	非常害怕；极为担心
 dread	oxford_high	verb	恐惧；令人惧怕的事物
 dread	oxford_high	verb	（尤指拉斯塔法里教派成员蓄的）长发绺，脏辫
 drinking fountain	oxford_high	noun	（设于公共场所的）喷泉式饮水器
+drop by	oxford_high	phrasal verb	顺便访问；顺便进入
+drop in	oxford_high	phrasal verb	顺便访问；顺便进入
 drought	oxford_high	noun	久旱；旱灾
 drug	oxford_high	noun	毒品
 drug	oxford_high	noun	药；药物
 drug	oxford_high	noun	使服麻醉药；用药麻醉；使服兴奋剂
+dust	oxford_high	noun	沙土；尘土
+dust	oxford_high	noun	（建筑物内、家具或地板等上的）灰尘，尘埃
+dust	oxford_high	noun	粉尘；粉末
+dusty	oxford_high	adjective	布满灰尘的；灰尘覆盖的
+dusty	oxford_high	adjective	土灰色的；灰暗的；无光泽的
 dutch	oxford_high	adjective	荷兰的；荷兰人的；荷兰语的
 dutch	oxford_high	adjective	（同某人）各付各的账，平摊费用
 duty	oxford_high	noun	责任；义务；本分
@@ -961,6 +1176,10 @@ earn	oxford_high	verb	挣得；赚得；挣钱
 earn	oxford_high	verb	生（利）；获（利）
 earn	oxford_high	verb	应得；博得；赢得
 eat out	oxford_high	phrasal verb	上馆子吃饭；在外用餐
+ebola	oxford_high	noun	埃博拉热病（致命出血热，由病毒引起）
+ecology	oxford_high	noun	生态；生态学
+economic	oxford_high	adjective	经济的；经济上的；经济学的
+economic	oxford_high	adjective	有利可图的；可赚钱的；合算的
 economy	oxford_high	noun	经济；经济情况；经济结构
 economy	oxford_high	noun	（就经济体制而言）国家；经济制度
 economy	oxford_high	noun	节约；节省；节俭
@@ -970,6 +1189,8 @@ edge	oxford_high	noun	（尤指灾难的）边缘
 editor	oxford_high	noun	（报纸、杂志等的）主编，编辑
 editor	oxford_high	noun	（书籍的）编辑，校订者，审校者
 editor	oxford_high	noun	（影片、广播或电视节目的）剪辑员，剪接师
+educator	oxford_high	noun	教育工作者；教师
+educator	oxford_high	noun	教育学家；教育家
 effect	oxford_high	noun	效应；影响；结果
 effect	oxford_high	noun	（艺术家或作家等所要创造的特定）外观，声响，印象，效果
 effect	oxford_high	noun	使发生；实现；引起
@@ -980,9 +1201,13 @@ effort	oxford_high	noun	艰难的尝试；试图；尽力
 effort	oxford_high	noun	气力；努力；费力的事
 effort	oxford_high	noun	有组织的活动
 eggplant	oxford_high	noun	茄子
+elderly	oxford_high	adjective	年纪较大的，上了年纪的（婉辞，与 old 同义）
+elderly	oxford_high	adjective	老人；上了年纪的人
 elect	oxford_high	verb	选举；推选
 elect	oxford_high	verb	选择，决定（做某事）
 elect	oxford_high	verb	（用于名词后）当选而尚未就职的，候任的
+election	oxford_high	noun	选举，推选（尤指从政）
+election	oxford_high	noun	当选
 electricity	oxford_high	noun	电；电能
 electricity	oxford_high	noun	强烈的感情；激动；兴奋
 elegant	oxford_high	adjective	优美的；文雅的
@@ -994,6 +1219,9 @@ element	oxford_high	noun	元素（如金、氧、碳）
 elevator	oxford_high	noun	电梯；升降机
 elevator	oxford_high	noun	谷仓；粮仓
 elevator	oxford_high	noun	（航空器的）升降舵
+eliminate	oxford_high	verb	排除；清除；消除
+eliminate	oxford_high	verb	（比赛中）淘汰
+elsewhere	oxford_high	adverb	在（或去、到）别处
 embarrassed	oxford_high	adjective	（尤指在社交场合）窘迫的，尴尬的，害羞的
 embarrassed	oxford_high	adjective	拮据的；经济困难的
 embarrassment	oxford_high	noun	害羞；窘迫；愧疚；难堪
@@ -1010,6 +1238,9 @@ emergency	oxford_high	noun	突发事件；紧急情况
 emission	oxford_high	noun	（光、热、气等的）发出，射出，排放
 emission	oxford_high	noun	排放物；散发物
 emotion	oxford_high	noun	强烈的感情；激情；情感；情绪
+emotional	oxford_high	adjective	感情的；情感的；情绪的
+emotional	oxford_high	adjective	激起感情的；有感染力的；激动人心的
+emotional	oxford_high	adjective	情绪激动的；感情冲动的
 emotive	oxford_high	adjective	激起感情的；有感染力的；激动人心的
 emperor	oxford_high	noun	皇帝
 emperor	oxford_high	noun	原来皇帝没有穿衣服；恍然大悟；如梦初醒
@@ -1019,8 +1250,11 @@ enable	oxford_high	verb	使成为可能；使可行；使实现
 encounter	oxford_high	verb	遭遇，遇到（尤指令人不快或困难的事）
 encounter	oxford_high	verb	偶然碰到；意外地遇见；与…邂逅
 encounter	oxford_high	verb	（尤指突然、意外或暴力的）相遇，邂逅，遭遇，冲突
+endangered	oxford_high	adjective	（动植物群落等）濒临灭绝的，濒危的
 end up	oxford_high	phrasal verb	最终成为；最后处于
 endurance	oxford_high	noun	忍耐力；耐久力
+endure	oxford_high	verb	忍耐；忍受
+endure	oxford_high	verb	持续；持久
 energetic	oxford_high	adjective	精力充沛的；充满活力的；需要能量的；积极的
 energy	oxford_high	noun	精力；活力；干劲
 energy	oxford_high	noun	精力；力量
@@ -1028,6 +1262,7 @@ energy	oxford_high	noun	能源
 engage	oxford_high	verb	吸引住（注意力、兴趣）
 engage	oxford_high	verb	雇用；聘用
 engage	oxford_high	verb	与…建立密切关系；尽力理解
+engage in	oxford_high	phrasal verb	（使）从事，参加
 engine	oxford_high	noun	发动机；引擎
 engine	oxford_high	noun	火车头；机车
 enormously	oxford_high	adverb	非常；极其
@@ -1051,8 +1286,12 @@ epic	oxford_high	noun	史诗般的电影（或书）
 epic	oxford_high	noun	壮举；惊人之举
 episode	oxford_high	noun	（电视连续剧或广播剧的）一集
 episode	oxford_high	noun	（人生的）一段经历；（小说的）片段，插曲
+equip	oxford_high	verb	配备；装备
+equip	oxford_high	verb	使有所准备；使有能力
 equipment	oxford_high	noun	设备；器材
 equipment	oxford_high	noun	配备；装备
+era	oxford_high	noun	时代；年代；纪元
+era	oxford_high	noun	代（地质年代，宙下分代）
 error	oxford_high	noun	错误；差错；谬误
 error	oxford_high	noun	知过即改；承认自己的做法不对并决心改正
 error	oxford_high	noun	反复试验；不断摸索
@@ -1071,6 +1310,9 @@ essential	oxford_high	adjective	必不可少的东西；必需品
 establish	oxford_high	verb	建立；创立；设立
 establish	oxford_high	verb	建立（尤指正式关系）
 establish	oxford_high	verb	确立；使立足；使稳固
+estimate	oxford_high	verb	估计；估价；估算
+estimate	oxford_high	verb	（对大小、数量、成本等的）估计；估价
+estimate	oxford_high	verb	估计的成本；估价
 eve	oxford_high	noun	（尤指宗教节假日的）前夜，前夕
 eve	oxford_high	noun	傍晚；黄昏
 even if	oxford_high		即使；纵然；虽然
@@ -1081,6 +1323,9 @@ event	oxford_high	noun	发生的事情；（尤指）重要事情，大事
 event	oxford_high	noun	公开活动；社交场合
 event	oxford_high	noun	（体育运动的）比赛项目
 eventually	oxford_high	adverb	最后；终于
+evidence	oxford_high	noun	根据；证明；证据
+evidence	oxford_high	noun	（法庭上的）证据，证词，人证，物证
+evidence	oxford_high	noun	（从）总的来说；（考虑）正反两方面；权衡双方证据
 evolution	oxford_high	noun	进化
 evolution	oxford_high	noun	演变；发展；渐进
 evolve	oxford_high	verb	（使）逐渐形成，逐步发展，逐渐演变
@@ -1104,6 +1349,9 @@ exist	oxford_high	verb	（尤指在困境或贫困中）生活，生存
 exit	oxford_high	noun	出口；通道；太平门
 exit	oxford_high	noun	（车辆可以从一道路驶出进入另一道路的）出口，出路
 exit	oxford_high	noun	退出；离去；（尤指演员）退场
+expand	oxford_high	verb	扩大，增加，增强（尺码、数量或重要性）
+expand	oxford_high	verb	扩展，发展（业务）
+expand	oxford_high	verb	细谈；详述；详细阐明
 expectation	oxford_high	noun	预料；预期；期待
 expectation	oxford_high	noun	希望；盼望
 expectation	oxford_high	noun	期望；指望
@@ -1112,18 +1360,30 @@ experiment	oxford_high	noun	尝试；实践
 experiment	oxford_high	noun	做试验；进行实验
 expert	oxford_high	noun	专家；行家；能手
 expert	oxford_high	noun	熟练的；内行的；专家的；经验（或知识）丰富的
+explode	oxford_high	verb	爆炸；爆破；爆裂
+explode	oxford_high	verb	勃然（大怒）；大发（雷霆）；突然发生（危险）
+explode	oxford_high	verb	突然爆发，迸发（感情）
 explore	oxford_high	verb	勘探；勘查；探索；考察
 explore	oxford_high	verb	探究；调查研究；探索；探讨
 explore	oxford_high	verb	（用手或其他部位）触摸，探查
 explosive	oxford_high	adjective	易爆炸的；可能引起爆炸的
 explosive	oxford_high	adjective	易爆发的；可能引起冲动的；爆炸性的
 explosive	oxford_high	adjective	暴躁的
+expose	oxford_high	verb	暴露；显露；露出
+expose	oxford_high	verb	揭露；揭穿
+expose	oxford_high	verb	使面临，使遭受（危险或不快）
+exposure	oxford_high	noun	面临，遭受（危险或不快）
+exposure	oxford_high	noun	揭露
+exposure	oxford_high	noun	（在电视、报纸等上的）亮相，被报道
 extend	oxford_high	verb	使伸长；扩大；扩展
 extend	oxford_high	verb	延长；使延期
 extend	oxford_high	verb	扩大…的范围（或影响）
 extent	oxford_high	noun	程度；限度
 extent	oxford_high	noun	大小；面积；范围
 extent	oxford_high	noun	到…程度；在…程度上
+exterior	oxford_high	noun	（尤指建筑物的）外部，外观，表面，外貌
+exterior	oxford_high	noun	（人的）外貌，外表
+exterior	oxford_high	noun	外面的；外部的；外表的；户外的
 extinction	oxford_high	noun	（植物、动物、生活方式等的）灭绝，绝种，消亡
 extra	oxford_high	adjective	额外的；分外的；外加的；附加的
 extra	oxford_high	adjective	额外的事物；另外收费的事物
@@ -1132,6 +1392,9 @@ extraordinary	oxford_high	adjective	意想不到的；令人惊奇的；奇怪�
 extraordinary	oxford_high	adjective	不平常的；不一般的；非凡的；卓越的
 extraordinary	oxford_high	adjective	特别的；临时的
 extremely	oxford_high	adverb	极其；极端；非常
+facial	oxford_high	adjective	面部的
+facial	oxford_high	adjective	面部护理；美容
+facilitate	oxford_high	verb	促进；促使；使便利
 facility	oxford_high	noun	设施；设备
 facility	oxford_high	noun	（供特定用途的）场所
 facility	oxford_high	noun	（机器等的）特别装置；（服务等的）特色
@@ -1178,6 +1441,9 @@ fiction	oxford_high	noun	小说
 fiction	oxford_high	noun	虚构的事；假想之物
 fiction	oxford_high	noun	现实比虚构更不可思议
 fictional	oxford_high	adjective	虚构的；小说（中）的
+fierce	oxford_high	adjective	凶猛的；凶狠的；凶残的
+fierce	oxford_high	adjective	狂热的；强烈的；猛烈的
+fierce	oxford_high	adjective	狂暴的；恶劣的
 figure	oxford_high	noun	（代表数量，尤指官方资料中的）数字
 figure	oxford_high	noun	数字符号；字码；位数
 figure	oxford_high	noun	算术
@@ -1192,9 +1458,12 @@ finch	oxford_high	noun	雀；雀科小鸟
 fingertip	oxford_high	noun	指尖
 fingertip	oxford_high	noun	掌握（信息等）；熟悉，精通（知识等）；对…了如指掌；有…随时可供使用
 fingertip	oxford_high	noun	完全；十足
+firefighter	oxford_high	noun	消防队员
 firework	oxford_high	noun	烟火；烟花
 firework	oxford_high	noun	烟火表演；烟花表演；放烟火
 firework	oxford_high	noun	激烈的言辞；愤怒的话语；令人激动的行动
+fixture	oxford_high	noun	（定期定点举行的）体育活动，体育节
+fixture	oxford_high	noun	固定设施（如房屋内安装的浴缸或抽水马桶）
 flash	oxford_high	noun	闪光；闪耀
 flash	oxford_high	noun	（尤指信号灯）闪亮
 flash	oxford_high	noun	闪光灯
@@ -1218,6 +1487,11 @@ float	oxford_high	verb	使浮动；使漂流
 flood	oxford_high	noun	洪水；水灾
 flood	oxford_high	noun	大批，大量（的人或事物）
 flood	oxford_high	noun	（使）灌满水；淹没
+floral	oxford_high	adjective	绘有花的；饰以花的
+floral	oxford_high	adjective	花的
+flourish	oxford_high	verb	繁荣；昌盛；兴旺
+flourish	oxford_high	verb	茁壮成长；健康幸福
+flourish	oxford_high	verb	（为引起注意）挥舞
 flow chart	oxford_high	noun	流程图
 fly a kite	oxford_high		成功
 focus	oxford_high	verb	集中（注意力、精力等于）
@@ -1245,6 +1519,7 @@ forever	oxford_high	adverb	（与动词进行时连用）老是，没完没了�
 forgive	oxford_high	verb	原谅；宽恕
 forgive	oxford_high	verb	对不起；请原谅
 forgive	oxford_high	verb	免除（债务）
+for good	oxford_high		永远；永久
 formal	oxford_high	adjective	适合正式场合的；正规的；庄重的
 formal	oxford_high	adjective	正式的；合乎规矩的
 formal	oxford_high	adjective	正规的
@@ -1260,6 +1535,8 @@ forum	oxford_high	noun	（古罗马）公共集会场所
 forward	oxford_high	adverb	向前
 forward	oxford_high	adverb	向将来；往后
 forward	oxford_high	adverb	进展；前进
+fossil	oxford_high	noun	化石
+fossil	oxford_high	noun	老人；（尤指）老顽固，老古董
 found	oxford_high	verb	创建，创办（组织或机构，尤指提供资金）
 found	oxford_high	verb	建立，兴建（城镇或国家）
 found	oxford_high	verb	把…基于；把…建立在
@@ -1269,6 +1546,9 @@ foundation	oxford_high	noun	（机构或组织的）创建，创办
 fountain	oxford_high	noun	人工喷泉；喷水池
 fountain	oxford_high	noun	喷泉；（液体或其他物质的）喷射，涌流
 fountain	oxford_high	noun	丰富来源；源泉
+fox	oxford_high	noun	狐；狐狸
+fox	oxford_high	noun	狐皮
+fox	oxford_high	noun	狡猾的人；老狐狸；老滑头
 frank	oxford_high	adjective	坦率的；直率的
 frank	oxford_high	adjective	（在信件上）盖邮资已付印记，盖免付邮资印记
 freedom	oxford_high	noun	（指权利）自由
@@ -1288,6 +1568,9 @@ frog	oxford_high	noun	（暂时）失音，嗓音嘶哑
 frost	oxford_high	noun	严寒天气；霜冻；冰点以下的温度
 frost	oxford_high	noun	霜
 frost	oxford_high	noun	（使）蒙上霜，结霜
+fuel	oxford_high	noun	燃料
+fuel	oxford_high	noun	（尤指使争论等继续或更加激烈的）刺激性言行
+fuel	oxford_high	noun	给…提供燃料
 function	oxford_high	noun	作用；功能；职能；机能
 function	oxford_high	noun	社交聚会；典礼；宴会
 function	oxford_high	noun	函数
@@ -1297,6 +1580,8 @@ fund	oxford_high	noun	（相当）数量；储备
 fungal	oxford_high	adjective	真菌的；真菌引起的
 fungus	oxford_high	noun	真菌（如蘑菇和霉）
 fungus	oxford_high	noun	霉；霉菌
+furniture	oxford_high	noun	（可移动的）家具
+furniture	oxford_high	noun	见惯了的人（或东西）；存在已久故不为人注意的人（或事物）
 further	oxford_high	adjective	更多的；更进一步的；附加的
 further	oxford_high	adjective	（空间距离）较远，更远
 further	oxford_high	adjective	（过去或未来）较远，更久远
@@ -1312,6 +1597,10 @@ gallop	oxford_high	verb	飞跑；奔跑
 gap	oxford_high	noun	缺口；空白；漏洞
 gap	oxford_high	noun	开口；豁口；缺口；裂口
 gap	oxford_high	noun	间断；间隔；间隙
+garbage	oxford_high	noun	（生活）垃圾；废物
+garbage	oxford_high	noun	垃圾场；垃圾箱；垃圾桶
+garbage	oxford_high	noun	废话；无聊的东西
+garlic	oxford_high	noun	蒜；大蒜
 gas	oxford_high	noun	气体
 gas	oxford_high	noun	气体燃料；煤气；天然气
 gas	oxford_high	noun	（外科手术用）麻醉气
@@ -1335,6 +1624,9 @@ gentleness	oxford_high	noun	文静的；慈祥的；温柔的；细心的
 genuine	oxford_high	adjective	真的；名副其实的
 genuine	oxford_high	adjective	真诚的；真心的；可信赖的
 geologist	oxford_high	noun	地质学家
+gesture	oxford_high	noun	手势；姿势；示意动作
+gesture	oxford_high	noun	（表明感情或意图的）姿态，表示
+gesture	oxford_high	noun	做手势；用手势表示；用动作示意
 get across	oxford_high	phrasal verb	被传达；被理解；把…讲清楚
 giant	oxford_high	adjective	巨大的；特大的；伟大的
 giant	oxford_high	adjective	（故事中常为残酷而愚蠢的）巨人
@@ -1355,6 +1647,7 @@ goat	oxford_high	noun	使某人大怒
 go back	oxford_high	phrasal verb	相识，已认识（一段时间）
 go back	oxford_high	phrasal verb	回到，返回（某地）
 go back	oxford_high	phrasal verb	回忆起；回到（原来的话题）
+golf	oxford_high	noun	高尔夫球运动
 good money	oxford_high		大笔的钱；血汗钱
 goods	oxford_high	noun	商品；货品
 goods	oxford_high	noun	动产；私人财产
@@ -1366,6 +1659,8 @@ grab	oxford_high	verb	（试图）抓住，夺得
 grab	oxford_high	verb	利用，抓住（机会）
 graceful	oxford_high	adjective	优美的；优雅的；雅致的
 graceful	oxford_high	adjective	（尤指在困境中）得体的，有风度的
+gradual	oxford_high	adjective	逐渐的；逐步的；渐进的
+gradual	oxford_high	adjective	平缓的；不陡的
 gradually	oxford_high	adverb	逐渐地；逐步地；渐进地
 graduate	oxford_high	noun	大学毕业生；学士学位获得者
 graduate	oxford_high	noun	毕业生
@@ -1383,6 +1678,8 @@ gravity	oxford_high	noun	严重性
 gravity	oxford_high	noun	严肃；庄严
 gravy	oxford_high	noun	（调味）肉汁
 gravy	oxford_high	noun	意外之财；飞来福
+greedy	oxford_high	adjective	贪婪的；贪心的；贪吃的
+greedy	oxford_high	adjective	贪吃的家伙
 greek	oxford_high	noun	希腊人；古希腊人
 greek	oxford_high	noun	希腊语
 greek	oxford_high	noun	（大学的）学生联谊会会员，女生联谊会会员
@@ -1391,6 +1688,9 @@ greenhouse	oxford_high	noun	温室；暖房
 greet	oxford_high	verb	和（某人）打招呼（或问好）；欢迎；迎接
 greet	oxford_high	verb	（以某种方式）对…作出反应
 greet	oxford_high	verb	映入…的眼帘；传入…的耳中（或鼻中）
+greeting	oxford_high	noun	问候；招呼；迎接；致意
+greeting	oxford_high	noun	问候的话；祝辞；贺辞
+greeting	oxford_high	noun	圣诞快乐（圣诞节祝贺语）
 gregorian calendar	oxford_high	noun	格里历，公历，阳历（自 1582 年以来西方国家使用的历法）
 grief	oxford_high	noun	（尤指因某人去世引起的）悲伤，悲痛，伤心
 grief	oxford_high	noun	伤心事；悲痛事
@@ -1409,6 +1709,9 @@ guy	oxford_high	noun	一群男人（或女人）；伙计们；兄弟（或姐�
 guy	oxford_high	noun	盖伊模拟像（英国每年 11 月 5 日庆祝篝火之夜焚烧的身着古装的人体模型）
 gym	oxford_high	noun	健身房；体育馆
 gym	oxford_high	noun	（尤指学校的）体育活动，健身
+habitat	oxford_high	noun	（动植物的）生活环境，栖息地
+halfway	oxford_high	adjective	在…的中间；在中途；到一半
+halfway	oxford_high	adjective	部分地做（或达到）…
 ham	oxford_high	noun	火腿；火腿肉
 ham	oxford_high	noun	无线电通讯爱好者
 ham	oxford_high	noun	拙劣演员（尤指表演过火者）
@@ -1419,6 +1722,9 @@ handwritten	oxford_high	adjective	手写的
 harm	oxford_high	noun	伤害；损害
 harm	oxford_high	noun	（做某事）不会对某人有坏处；不妨
 harm	oxford_high	noun	没造成严重损害（或伤害）
+harmonious	oxford_high	adjective	友好和睦的；和谐的
+harmonious	oxford_high	adjective	协调的；和谐的
+harmonious	oxford_high	adjective	和谐的；谐调的
 harmony	oxford_high	noun	融洽；和睦
 harmony	oxford_high	noun	和声
 harmony	oxford_high	noun	和谐；协调
@@ -1428,12 +1734,18 @@ harvest	oxford_high	noun	享受成果；承担后果；种瓜得瓜，种豆得�
 haunt	oxford_high	verb	（鬼魂）出没
 haunt	oxford_high	verb	（不快的事情）萦绕于脑际，使难以忘却
 haunt	oxford_high	verb	长期不断地缠扰（某人）
+headline	oxford_high	noun	（报纸的）大字标题
+headline	oxford_high	noun	（电台或电视的）新闻摘要
+headline	oxford_high	noun	成为重要新闻
+headphones	oxford_high	noun	耳机；头戴式受话器
 hear from	oxford_high	phrasal verb	收到某人的信件（或电子邮件、电话等）；得到某人的消息
 helicopter	oxford_high	noun	直升机
 helmet	oxford_high	noun	头盔；防护帽
 help out	oxford_high	phrasal verb	帮助某人摆脱（困境）
 herb	oxford_high	noun	药草；香草
 herb	oxford_high	noun	草本
+herbal	oxford_high	adjective	药草的；香草的
+herbal	oxford_high	adjective	草本植物志；（尤指）草药志
 heritage	oxford_high	noun	遗产（指国家或社会长期形成的历史、传统和特色）
 hesitate	oxford_high	verb	（对某事）犹豫，迟疑不决
 hesitate	oxford_high	verb	顾虑；疑虑
@@ -1447,6 +1759,7 @@ highway	oxford_high	noun	漫天要价；敲竹杠
 hike	oxford_high	noun	远足；徒步旅行
 hike	oxford_high	noun	（价格、花费等的）大幅度提高，猛增
 hike	oxford_high	noun	滚开；走开
+hiker	oxford_high	noun	远足者；徒步旅行者
 hint	oxford_high	noun	暗示；提示；示意
 hint	oxford_high	noun	征兆；迹象
 hint	oxford_high	noun	少许；少量
@@ -1469,7 +1782,14 @@ horrible	oxford_high	adjective	不友善的；讨厌的；不厚道的
 host	oxford_high	noun	主人
 host	oxford_high	noun	东道主；主办国（或城市、机构）
 host	oxford_high	noun	（电视或广播的）节目主持人
+hostile	oxford_high	adjective	敌意的；敌对的
+hostile	oxford_high	adjective	坚决否定；强烈反对
+hostile	oxford_high	adjective	有阻碍的；不利的
+household	oxford_high	noun	一家人；家庭；同住一所（或一套）房子的人
 human nature	oxford_high	noun	人性
+humble	oxford_high	adjective	谦逊的；虚心的
+humble	oxford_high	adjective	（表示谦逊，但不够诚挚或认真）
+humble	oxford_high	adjective	（级别或地位）低下的，卑微的
 humour	oxford_high	noun	幽默；幽默感
 humour	oxford_high	noun	感觉；心情；精神状态
 humour	oxford_high	noun	体液（旧时认为存在人体内，有四种，可影响健康和性格）
@@ -1504,6 +1824,8 @@ image	oxford_high	noun	形象；印象；声誉
 immediately	oxford_high	adverb	立即；马上；即刻
 immediately	oxford_high	adverb	接近；紧接；附近
 immediately	oxford_high	adverb	紧接地；直接地
+immunity	oxford_high	noun	免疫力
+immunity	oxford_high	noun	受保护；豁免；免除
 impact	oxford_high	noun	巨大影响；强大作用
 impact	oxford_high	noun	撞击；冲撞；冲击力
 impact	oxford_high	noun	遭到；遇到
@@ -1517,6 +1839,12 @@ impressive	oxford_high	adjective	令人赞叹的；令人敬佩的
 improve	oxford_high	verb	改进；改善
 in a row	oxford_high		连续几次地
 in a row	oxford_high		接连几天（等）地
+incident	oxford_high	noun	发生的事情（尤指不寻常的或讨厌的）
+incident	oxford_high	noun	严重事件，暴力事件（如犯罪、事故、袭击等）
+incident	oxford_high	noun	（两国间的）摩擦，冲突；（常指）军事冲突
+inclusive	oxford_high	adjective	包含全部费用的；包括所提到的费用在内的
+inclusive	oxford_high	adjective	包括提到的所有的天数（或月、数目等）在内
+inclusive	oxford_high	adjective	包容广阔的；范围广泛的
 incredible	oxford_high	adjective	不能相信的；难以置信的
 incredible	oxford_high	adjective	极好的；极大的
 incredibly	oxford_high	adverb	极端地；极其
@@ -1534,9 +1862,15 @@ indigenous	oxford_high	adjective	本地的；当地的；土生土长的
 individual	oxford_high	noun	个人
 individual	oxford_high	noun	某种类型的人；（尤指）古怪的人
 individual	oxford_high	noun	与众不同的人；有个性的人
+indoors	oxford_high	adverb	在室内；进入户内
 inequality	oxford_high	noun	不平等；不平衡；不平均
 infection	oxford_high	noun	传染；感染
 infection	oxford_high	noun	（身体某部位的）感染；传染病
+infectious	oxford_high	adjective	传染性的，感染的（尤指通过呼吸）
+infectious	oxford_high	adjective	患有传染病；有传染力
+infer	oxford_high	verb	推断；推论；推理
+infer	oxford_high	verb	间接地提出；暗示；意指
+influential	oxford_high	adjective	有很大影响的；有支配力的
 inform	oxford_high	verb	知会；通知；通告
 inform	oxford_high	verb	了解；熟悉
 inform	oxford_high	verb	对…有影响
@@ -1545,9 +1879,13 @@ informal	oxford_high	adjective	非正式的；口语体的
 informal	oxford_high	adjective	日常的；随便的
 ingredient	oxford_high	noun	成分；（尤指烹饪）材料
 ingredient	oxford_high	noun	（成功的）因素，要素
+inhabitant	oxford_high	noun	（某地的）居民，栖息动物
 initial	oxford_high	adjective	最初的；开始的；第一的
 initial	oxford_high	adjective	（名字的）首字母
 initial	oxford_high	adjective	（全名的）首字母
+initiative	oxford_high	noun	倡议；新方案
+initiative	oxford_high	noun	主动性；积极性；自发性
+initiative	oxford_high	noun	掌握有利条件的能力（或机会）；主动权
 injure	oxford_high	verb	（尤指在事故中）伤害，使受伤
 injure	oxford_high	verb	损害，伤害（名誉、自尊等）
 injury	oxford_high	noun	（对躯体的）伤害，损伤
@@ -1578,9 +1916,15 @@ installation	oxford_high	noun	设施
 instance	oxford_high	noun	例子；事例；实例
 instance	oxford_high	noun	例如；比如
 instance	oxford_high	noun	第一；首先
+instantly	oxford_high	adverb	立刻；立即；马上
 institution	oxford_high	noun	（大学、银行等规模大的）机构
 institution	oxford_high	noun	慈善机构；社会福利机构
 institution	oxford_high	noun	（由来已久的）风俗习惯，制度
+integral	oxford_high	adjective	必需的；不可或缺的
+integral	oxford_high	adjective	作为组成部分的
+integral	oxford_high	adjective	完整的；完备的
+integrity	oxford_high	noun	诚实正直
+integrity	oxford_high	noun	完整；完好
 intelligent	oxford_high	adjective	有才智的；悟性强的；聪明的
 intelligent	oxford_high	adjective	有智力的；有理解和学习能力的
 intelligent	oxford_high	adjective	智能的
@@ -1591,6 +1935,8 @@ intense	oxford_high	adjective	严肃紧张的；激烈的
 intense	oxford_high	adjective	有强烈感情（或意见、想法）的；尖锐的；热切的
 intensity	oxford_high	noun	强烈；紧张；剧烈
 intensity	oxford_high	noun	强度；烈度
+intention	oxford_high	noun	打算；计划；意图；目的
+intention	oxford_high	noun	黄泉路上徒有好意多；光说不练是不够的
 interact	oxford_high	verb	交流；沟通；合作
 interact	oxford_high	verb	相互影响；相互作用
 interaction	oxford_high	noun	交流；沟通；合作
@@ -1601,8 +1947,19 @@ internal	oxford_high	adjective	（机构）内部的
 interpret	oxford_high	verb	诠释；说明
 interpret	oxford_high	verb	把…理解为；领会
 interpret	oxford_high	verb	口译；传译
+intervention	oxford_high	noun	出面；介入
+intervention	oxford_high	noun	（对他国事务的）介入，干预，干涉行为
+intervention	oxford_high	noun	介入治疗；医疗干预
+intimately	oxford_high	adverb	个人隐私的（常指性方面的）
 in turn	oxford_high		依次；轮流；逐个
 in turn	oxford_high		相应地；转而
+in vain	oxford_high		枉费心机；徒劳无益；白费力气
+invasion	oxford_high	noun	武装入侵；侵略；侵犯
+invasion	oxford_high	noun	（尤指烦扰的）涌入
+invasion	oxford_high	noun	侵犯；干预
+invest	oxford_high	verb	投资
+invest	oxford_high	verb	（把资金）投入
+invest	oxford_high	verb	投入（时间、精力等）
 investigate	oxford_high	verb	调查，侦查（某事）
 investigate	oxford_high	verb	调查（某人）
 investigate	oxford_high	verb	研究；调查
@@ -1612,14 +1969,26 @@ involve	oxford_high	verb	（使）参加，加入
 issue	oxford_high	noun	重要议题；争论的问题
 issue	oxford_high	noun	（有关某事的）问题，担忧
 issue	oxford_high	noun	一期；期号
+item	oxford_high	noun	项目
+item	oxford_high	noun	一件商品（或物品）
+item	oxford_high	noun	一则，一条（新闻）
+jar	oxford_high	noun	（玻璃）罐子；广口瓶
+jar	oxford_high	noun	一罐，一瓶（的量）
+jar	oxford_high	noun	缸；坛子
 jaw	oxford_high	noun	颌
 jaw	oxford_high	noun	下巴；下颌
 jaw	oxford_high	noun	口部；嘴
+jazz	oxford_high	noun	爵士乐
+jazz	oxford_high	noun	以及诸如此类的东西（或事情）
 jewish	oxford_high	adjective	犹太人的；有关犹太人的；犹太教的；信犹太教的
 jogging	oxford_high	noun	慢跑锻炼
+joint	oxford_high	adjective	联合的；共同的
+joint	oxford_high	adjective	关节
+joint	oxford_high	adjective	（尤指构成拐角的）接头，接合处，接点
 journal	oxford_high	noun	（某学科或行业的）报纸，刊物，杂志
 journal	oxford_high	noun	（用于报纸名）…报
 journal	oxford_high	noun	日志；日记
+journalist	oxford_high	noun	新闻记者；新闻工作者
 joy	oxford_high	noun	高兴；愉快；喜悦
 joy	oxford_high	noun	令人高兴的人（或事）；乐事；乐趣
 joy	oxford_high	noun	成功；满意；满足
@@ -1636,11 +2005,15 @@ justify	oxford_high	verb	证明…正确（或正当、有理）
 justify	oxford_high	verb	对…作出解释；为…辩解（或辩护）
 justify	oxford_high	verb	将（打印的字行）调整为边缘对齐
 kangaroo	oxford_high	noun	袋鼠（产于澳大利亚）
+kebab	oxford_high	noun	烤肉串
 keep on	oxford_high	phrasal verb	继续
 keep on	oxford_high	phrasal verb	继续雇用某人
 keep on	oxford_high	phrasal verb	继续租用房子（或套房等）
 kill two birds with one stone	oxford_high		一石二鸟；一箭双雕；一举两得
 kill two birds with one stone	oxford_high		一石二鸟；一箭双雕；一举两得
+kit	oxford_high	noun	成套工具；成套设备
+kit	oxford_high	noun	配套元件
+kit	oxford_high	noun	全套衣服及装备
 knighthood	oxford_high	noun	（英国）爵士头衔，骑士头衔，爵士称号，骑士称号
 label	oxford_high	noun	标签；签条；标记
 label	oxford_high	noun	（不恰当的）称谓，绰号，叫法
@@ -1648,6 +2021,9 @@ label	oxford_high	noun	唱片公司
 lack	oxford_high	noun	缺乏；匮乏；短缺
 lack	oxford_high	noun	并非努力不够；已经尽力了
 lack	oxford_high	noun	没有；缺乏；不足；短缺
+lamb	oxford_high	noun	羔羊；小羊
+lamb	oxford_high	noun	羊羔肉
+lamb	oxford_high	noun	（慈爱或怜悯地描述或称呼某人）宝贝，乖乖
 landmark	oxford_high	noun	陆标，地标（有助于识别所处地点的大建筑物等）
 landmark	oxford_high	noun	（标志重要阶段的）里程碑
 landmark	oxford_high	noun	有历史意义的建筑物（或遗址）
@@ -1666,6 +2042,11 @@ latter	oxford_high	adjective	最近的
 laughing stock	oxford_high	noun	笑柄；笑料
 laureate	oxford_high	noun	荣誉获得者；获奖者
 lawyer	oxford_high	noun	律师
+lay aside	oxford_high	phrasal verb	把…放在一边（或搁置一旁）
+lay aside	oxford_high	phrasal verb	留存备用；留待以后处理
+leadership	oxford_high	noun	领导；领导地位
+leadership	oxford_high	noun	领导才能；领导应有的品质
+leadership	oxford_high	noun	领导班子；领导层
 league	oxford_high	noun	（体育运动队的）联合会，联赛
 league	oxford_high	noun	（质量、能力等的）等级，级别，水平
 league	oxford_high	noun	联盟；同盟
@@ -1675,14 +2056,26 @@ leak	oxford_high	verb	泄露，透露（秘密信息）；走漏
 lecture	oxford_high	noun	（通常指大学里的）讲座，讲课，演讲
 lecture	oxford_high	noun	（冗长的）教训，训斥，谴责
 lecture	oxford_high	noun	（尤指在大学里）开讲座，讲授，讲课
+legal	oxford_high	adjective	与法律有关的；法律的
+legal	oxford_high	adjective	法律允许的；合法的；法律要求的
 legend	oxford_high	noun	传说；传奇故事
 legend	oxford_high	noun	（尤指某领域中的）传奇人物
 legend	oxford_high	noun	（地图或书中图表的）图例，说明，解释
+legendary	oxford_high	adjective	非常著名的；享有盛名的
+legendary	oxford_high	adjective	传奇的；传说的
 leisure	oxford_high	noun	闲暇；空闲；休闲
 leisure	oxford_high	noun	闲散；悠闲
 let down	oxford_high	phrasal verb	不能帮助，不能支持（某人）；使失望
 let down	oxford_high	phrasal verb	（使）略逊一筹，美中不足
 let down	oxford_high	phrasal verb	放下；降低；降下
+liberty	oxford_high	noun	自由（自己选择生活方式而不受政府或权威的过多限制）
+liberty	oxford_high	noun	自由（不受关押或奴役的状态）
+liberty	oxford_high	noun	自由（做某事的合法权利及行动自由）
+librarian	oxford_high	noun	图书馆馆长；图书管理员
+licence	oxford_high	noun	许可证；执照
+licence	oxford_high	noun	放肆；放纵
+licence	oxford_high	noun	放荡；纵欲；淫乱
+lifelong	oxford_high	adjective	终身的；毕生的
 lifestyle	oxford_high	noun	生活方式；工作方式
 lightning	oxford_high	noun	闪电
 lightning	oxford_high	noun	倒霉的事不可能在同一场所（或同一人身上）重复发生；一事不过二
@@ -1690,6 +2083,9 @@ lightning	oxford_high	noun	闪电般；飞快地；一溜烟地
 likely	oxford_high	adjective	可能的；预料的；有希望的
 likely	oxford_high	adjective	似乎合适的；仿佛恰当的
 likely	oxford_high	adjective	（表示不相信某人的话）说得好像真有这回事似的，煞有介事
+likewise	oxford_high	adverb	同样地；类似地
+likewise	oxford_high	adverb	也；还；亦；而且
+likewise	oxford_high	adverb	（表示感觉相同）我也是，我有同感
 limited	oxford_high	adjective	有限的
 limited	oxford_high	adjective	受（…的）限制
 limitless	oxford_high	adjective	无限制的；无界限的；无限度的；无止境的
@@ -1718,12 +2114,16 @@ living	oxford_high	adjective	在使用的；在实施的
 load	oxford_high	noun	负载；负荷
 load	oxford_high	noun	装载量；容纳量
 load	oxford_high	noun	承载量
+loan	oxford_high	noun	贷款；借款
+loan	oxford_high	noun	借出；贷给；被借出
+loan	oxford_high	noun	借出，贷与（尤指钱）
 location	oxford_high	noun	地方；地点；位置
 location	oxford_high	noun	（电影的）外景拍摄地
 location	oxford_high	noun	定位
 look forward to	oxford_high	phrasal verb	（高兴地）盼望，期待
 look through	oxford_high	phrasal verb	佯装没有看见而不理会某人
 look through	oxford_high	phrasal verb	快速查看；浏览
+look to	oxford_high	phrasal verb	注意，考虑（改进）
 loose	oxford_high	adjective	未固定牢的；可分开的
 loose	oxford_high	adjective	未系（或捆）在一起的；未固定的；零散的
 loose	oxford_high	adjective	不受约束；未束缚；自由
@@ -1751,6 +2151,7 @@ male	oxford_high	adjective	男性的；雄性的；男的
 male	oxford_high	adjective	雄性的
 male	oxford_high	adjective	阳的；凸形的
 mangrove	oxford_high	noun	红树林植物（生长在淤泥或河边的热带树木，有支柱根暴露在空气中）
+mankind	oxford_high	noun	人类
 manuscript	oxford_high	noun	手稿；原稿
 manuscript	oxford_high	noun	（印刷术发明以前书籍或文献的）手写本，手抄本
 maple	oxford_high	noun	槭树；枫树
@@ -1758,6 +2159,7 @@ maple	oxford_high	noun	槭木
 marriage	oxford_high	noun	结婚；婚姻
 marriage	oxford_high	noun	婚姻生活；已婚状态
 marriage	oxford_high	noun	婚礼
+mars	oxford_high	noun	火星
 mass	oxford_high	noun	团；块；堆
 mass	oxford_high	noun	大量；许多
 mass	oxford_high	noun	（常指混乱的）一群，一堆
@@ -1766,9 +2168,14 @@ massive	oxford_high	adjective	巨大的；非常严重的
 master	oxford_high	noun	（男）主人，雇主
 master	oxford_high	noun	能手；擅长…者
 master	oxford_high	noun	主宰；主人；有控制力的人
+masterpiece	oxford_high	noun	代表作；杰作；名著
 material	oxford_high	noun	材料；原料
 material	oxford_high	noun	（某一活动所需的）材料
 material	oxford_high	noun	素材；用以创作的材料（或构想）
+mature	oxford_high	adjective	明白事理的；成熟的；像成人似的
+mature	oxford_high	adjective	成熟的；发育完全的
+mature	oxford_high	adjective	发酵成熟的；酿成的
+max out	oxford_high	phrasal verb	（使）达到最高极限
 measure	oxford_high	verb	测量；度量
 measure	oxford_high	verb	（指尺寸、长短、数量等）量度为
 measure	oxford_high	verb	估量，判定（重要性、价值或影响等）
@@ -1777,6 +2184,7 @@ medal	oxford_high	noun	（用以夸奖某人完成了艰巨任务）应给某人
 medal	oxford_high	noun	（在比赛中）获得奖牌（或奖章）
 media	oxford_high	noun	大众传播媒介，大众传播工具（指电视、广播、报纸、互联网）
 medieval	oxford_high	adjective	中世纪的（约公元 1000 到 1450 年）
+memorable	oxford_high	adjective	值得纪念的；难忘的
 memory	oxford_high	noun	记忆力；记性
 memory	oxford_high	noun	记忆所及的时期；回忆所及的范围
 memory	oxford_high	noun	回忆；记忆
@@ -1800,6 +2208,9 @@ migrate	oxford_high	verb	移居；迁移
 migrate	oxford_high	verb	移动；转移
 migration	oxford_high	noun	迁移；移居；迁徙
 migration	oxford_high	noun	（程序或硬件的）迁移，转移；（计算机系统的）改变
+migratory	oxford_high	adjective	迁移的；迁徙的；移栖的
+milestone	oxford_high	noun	重要事件；重要阶段；转折点；里程碑
+milestone	oxford_high	noun	里程碑
 military	oxford_high	adjective	军事的；军队的；武装的
 military	oxford_high	adjective	军人；军队；军方
 million	oxford_high	number	一百万
@@ -1810,12 +2221,20 @@ mime	oxford_high	noun	表演哑剧；用哑剧动作表现
 mime	oxford_high	noun	（按照播放录音等）模拟歌唱；假唱
 mineral	oxford_high	noun	矿物；矿物质
 mineral	oxford_high	noun	汽水
+minimum	oxford_high	adverb	最小值；最少量；最低限度
+minimum	oxford_high	adverb	最低的；最小的；最低限度的
 ministry	oxford_high	noun	（政府的）部
 ministry	oxford_high	noun	（尤指基督教新教的）全体牧师
 ministry	oxford_high	noun	神职；牧师职位；神职任期
 minor	oxford_high	adjective	较小的；次要的；轻微的
 minor	oxford_high	adjective	小调的；小音阶的
 minor	oxford_high	adjective	未成年人
+minority	oxford_high	noun	少数；少数派；少数人
+minority	oxford_high	noun	少数派；少数民族；少数群体
+minority	oxford_high	noun	未成年
+miracle	oxford_high	noun	圣迹；神迹
+miracle	oxford_high	noun	奇迹；不平凡的事
+miracle	oxford_high	noun	极好的例子；精品
 misadventure	oxford_high	noun	意外致死
 misadventure	oxford_high	noun	厄运；恶运；不幸遭遇
 mischievous	oxford_high	adjective	顽皮的；捣蛋的
@@ -1823,9 +2242,17 @@ mischievous	oxford_high	adjective	招惹是非的；恶意的
 mission	oxford_high	noun	官方使命；使团的使命
 mission	oxford_high	noun	使团；代表团；执行任务的地点
 mission	oxford_high	noun	（尤指在海外的）传教，布道；布道团
+miss out	oxford_high	phrasal verb	不包括…在内；遗漏
+miss out	oxford_high	phrasal verb	错失获利（或取乐等）的机会
+mist	oxford_high	noun	薄雾；水汽
+mist	oxford_high	noun	液体喷雾
+mist	oxford_high	noun	（使）结满雾气（模糊不清）
 mode	oxford_high	noun	方式；风格；样式
 mode	oxford_high	noun	（设备的）模式，工作状态
 mode	oxford_high	noun	（情感或行为的）状态，状况
+moderator	oxford_high	noun	调解人；调停人
+moderator	oxford_high	noun	会议主持；辩论会主席
+moderator	oxford_high	noun	评分监督
 moment	oxford_high	noun	片刻；瞬间
 moment	oxford_high	noun	某个时刻；当时
 moment	oxford_high	noun	时机；机遇；时光；做某事的时刻
@@ -1833,6 +2260,9 @@ monarch	oxford_high	noun	君主；帝王
 monitor	oxford_high	noun	显示屏；监视器；（计算机）显示器
 monitor	oxford_high	noun	监控器；监测器
 monitor	oxford_high	noun	（尤指派往国外的）监督员，核查员
+monthly	oxford_high	adjective	每月的；每月一次的
+monthly	oxford_high	adjective	按月结算的；有效期为一个月的
+monthly	oxford_high	adjective	每个月；每月一次
 mood	oxford_high	noun	情绪；心情
 mood	oxford_high	noun	坏心境；坏脾气
 mood	oxford_high	noun	气氛；氛围
@@ -1843,7 +2273,13 @@ mostly	oxford_high	adverb	主要地；一般地；通常
 motion	oxford_high	noun	运动；移动；动
 motion	oxford_high	noun	（为传递信息用手或头做的）动作
 motion	oxford_high	noun	动议；提议
+motivate	oxford_high	verb	成为…的动机；是…的原因
+motivate	oxford_high	verb	推动…甘愿苦干；激励；激发
+motivate	oxford_high	verb	（就所说的话）给出理由；说明…的原因
 motorway	oxford_high	noun	（英国）高速公路
+mount	oxford_high	verb	准备；安排；组织开展
+mount	oxford_high	verb	逐步增加
+mount	oxford_high	verb	骑上；乘上；跨上
 movement	oxford_high	noun	（身体部位的）运动，转动，活动
 movement	oxford_high	noun	移动；迁移；转移；活动
 movement	oxford_high	noun	（具有共同思想或目标的）运动
@@ -1852,11 +2288,21 @@ move on	oxford_high	phrasal verb	让（某人）离开（事故现场等）
 muddy	oxford_high	adjective	多泥的；泥泞的
 muddy	oxford_high	adjective	含泥的；浑浊的
 muddy	oxford_high	adjective	灰暗的；暗淡的
+multiply	oxford_high	verb	乘；乘以
+multiply	oxford_high	verb	成倍增加；迅速增加
+multiply	oxford_high	verb	（使）繁殖，增殖
+mutual	oxford_high	adjective	相互的；彼此的
+mutual	oxford_high	adjective	共有的；共同的
+mysterious	oxford_high	adjective	神秘的；奇怪的；不易解释的
+mysterious	oxford_high	adjective	神秘的；陌生的
 mystery	oxford_high	noun	神秘的事物；不可理解之事；奥秘
 mystery	oxford_high	noun	神秘的人（或事物）；陌生而有趣的人（或事物）
 mystery	oxford_high	noun	神秘；不可思议；奥秘
 myth	oxford_high	noun	神话；神话故事
 myth	oxford_high	noun	虚构的东西；荒诞的说法；不真实的事
+nail	oxford_high	noun	指甲；趾甲
+nail	oxford_high	noun	钉；钉子
+nail	oxford_high	noun	坚决斗争；全力以赴地斗争
 narrow	oxford_high	adjective	狭窄的；窄小的
 narrow	oxford_high	adjective	勉强的；刚刚好的
 narrow	oxford_high	adjective	（种类或数目）有限的；范围小的
@@ -1869,6 +2315,10 @@ nazi	oxford_high	adjective	凶残的人；极端种族主义分子
 neat	oxford_high	adjective	整洁的；整齐的；有序的
 neat	oxford_high	adjective	有条理的；爱整洁的
 neat	oxford_high	adjective	小巧优雅的
+necessity	oxford_high	noun	必然；必要；需要
+necessity	oxford_high	noun	必需的事物；必需品
+necessity	oxford_high	noun	必然性；不可避免的情况
+necktie	oxford_high	noun	领带
 needle	oxford_high	noun	针；缝衣针
 needle	oxford_high	noun	编织针
 needle	oxford_high	noun	注射针；针头
@@ -1891,6 +2341,11 @@ network	oxford_high	noun	关系网；人际网；相互关系（或配合）的�
 network	oxford_high	noun	（互联）网络
 never say never	oxford_high		（表示并不重要）没关系，无所谓
 nevertheless	oxford_high	adverb	尽管如此；不过；然而
+newcomer	oxford_high	noun	新来者；新手
+nobly	oxford_high	adverb	崇高的；品质高尚的
+nobly	oxford_high	adverb	贵族的；高贵的
+no doubt	oxford_high		无疑；很可能
+no doubt	oxford_high		无疑；确实地
 normal	oxford_high	adjective	典型的；正常的；一般的
 normal	oxford_high	adjective	精神正常的；意识健全的
 normal	oxford_high	adjective	照常；按惯例；一如既往
@@ -1900,12 +2355,17 @@ nowadays	oxford_high	adverb	现今；现在；目前
 nowhere	oxford_high	adverb	无处；哪里都不
 nowhere	oxford_high	adverb	（让某人）毫无进展
 nowhere	oxford_high	adverb	毫无成果
+nuclear	oxford_high	adjective	原子能的；核能的
+nuclear	oxford_high	adjective	核武器的
+nuclear	oxford_high	adjective	核子的；原子核的
 nudge	oxford_high	verb	（用肘）轻推，轻触
 nudge	oxford_high	verb	（朝某方向）轻推，渐渐推动
 nudge	oxford_high	verb	用胳膊肘挤开往前走
 nut	oxford_high	noun	坚果
 nut	oxford_high	noun	螺母；螺帽
 nut	oxford_high	noun	人的头（或大脑）
+nutrient	oxford_high	noun	营养素；营养物
+obey	oxford_high	verb	服从；遵守；顺从
 observatory	oxford_high	noun	天文台；气象台
 observe	oxford_high	verb	看到；注意到；观察到
 observe	oxford_high	verb	观察；注视；监视
@@ -1917,6 +2377,12 @@ obviously	oxford_high	adverb	（用于说明某种情况或事实）显而易见
 occasion	oxford_high	noun	某次；…的时候
 occasion	oxford_high	noun	特别的事情（或仪式、庆典）
 occasion	oxford_high	noun	适当的机会；时机
+occupation	oxford_high	noun	工作；职业
+occupation	oxford_high	noun	消遣；业余活动
+occupation	oxford_high	noun	侵占；占领；占领期
+occupy	oxford_high	verb	使用，占用（空间、面积、时间等）
+occupy	oxford_high	verb	使用（房屋、建筑）；居住
+occupy	oxford_high	verb	侵占；占领；占据
 occur	oxford_high	verb	发生；出现
 occur	oxford_high	verb	存在于；出现在
 ocean	oxford_high	noun	大海；海洋
@@ -1948,14 +2414,20 @@ opportunity	oxford_high	noun	机会；时机
 opposing	oxford_high	adjective	对立的；相竞争的；对抗的
 opposing	oxford_high	adjective	相反的；极不相同的
 optimism	oxford_high	noun	乐观；乐观主义
+optimistic	oxford_high	adjective	乐观的；抱乐观看法的
 option	oxford_high	noun	可选择的事物；选择；选择权；选择的自由
 option	oxford_high	noun	选修课
 option	oxford_high	noun	（未来的）买卖选择权；期权
+orbit	oxford_high	noun	（天体等运行的）轨道
+orbit	oxford_high	noun	（人、组织等的）影响范围，势力范围
+orbit	oxford_high	noun	沿轨道运行；围绕…运动
 orchestra	oxford_high	noun	管弦乐队
 orchestra	oxford_high	noun	（剧场的）正厅前排座位
 ordinary	oxford_high	adjective	普通的；平常的；一般的；平凡的
 ordinary	oxford_high	adjective	平庸的；平淡无奇的
 ordinary	oxford_high	adjective	一般地；通常地
+organic	oxford_high	adjective	有机的；不使用化肥的；绿色的
+organic	oxford_high	adjective	有机物的；生物的
 organism	oxford_high	noun	生物；有机体；（尤指）微生物
 organism	oxford_high	noun	有机组织；有机体系
 organization	oxford_high	noun	组织；团体；机构
@@ -1976,6 +2448,7 @@ otherwise	oxford_high	adverb	以其他方式；另；亦
 ought to	oxford_high	modal verb	应该；应当
 ought to	oxford_high	modal verb	（表示期望或可能发生的事）应该
 ought to	oxford_high	modal verb	（表示劝告或建议）应该
+outbreak	oxford_high	noun	（暴力、疾病等坏事的）爆发，突然发生
 outcome	oxford_high	noun	结果；效果
 outline	oxford_high	verb	概述；略述
 outline	oxford_high	verb	显示…的轮廓；勾勒…的外形
@@ -1988,6 +2461,9 @@ overnight	oxford_high	adverb	突然；一夜之间；旋即
 overnight	oxford_high	adverb	夜间的；晚上的；只供一夜的
 overseas	oxford_high	adjective	外国的；海外的
 overseas	oxford_high	adjective	在国外；向海外
+owe	oxford_high	verb	欠（债）；欠（账）
+owe	oxford_high	verb	欠（情）
+owe	oxford_high	verb	归因于；归功于；起源于
 oxygen	oxford_high	noun	氧；氧气
 pace	oxford_high	noun	（移动的）速度；步速
 pace	oxford_high	noun	发生的速度；步伐；节奏
@@ -2001,6 +2477,7 @@ pageant	oxford_high	noun	内容繁杂有趣的场面；盛大华丽的情景
 panic	oxford_high	noun	惊恐；恐慌
 panic	oxford_high	noun	人心惶惶的局面；惶恐不安
 panic	oxford_high	noun	慌乱的状态；（尤指）忙乱的状况
+parakeet	oxford_high	noun	长尾鹦鹉
 participate	oxford_high	verb	参加；参与
 particular	oxford_high	adjective	专指的，特指的（与泛指相对）
 particular	oxford_high	adjective	不寻常的；格外的；特别的
@@ -2023,10 +2500,14 @@ path	oxford_high	noun	路线；道路
 patience	oxford_high	noun	耐心；忍耐力
 patience	oxford_high	noun	毅力；坚忍；恒心
 patience	oxford_high	noun	单人纸牌游戏
+pave	oxford_high	verb	（用砖石）铺（地）
+pave	oxford_high	verb	（为…）铺平道路，创造条件
+pave	oxford_high	verb	黄泉路上徒有好意多；光说不练是不够的
 pay off	oxford_high	phrasal verb	成功；奏效；达到目的
 pay off	oxford_high	phrasal verb	付清工资后解雇；遣散
 pay off	oxford_high	phrasal verb	用钱封某人的口；买通某人
 peacock	oxford_high	noun	雄孔雀
+penguin	oxford_high	noun	企鹅
 per	oxford_high	preposition	每；每一
 per	oxford_high	preposition	按照；依据
 per	oxford_high	preposition	照常；按惯例；一如既往
@@ -2038,6 +2519,9 @@ performance	oxford_high	noun	表现；性能；业绩；工作情况
 perfume	oxford_high	noun	香水
 perfume	oxford_high	noun	芳香；香味；馨香
 perfume	oxford_high	noun	使香气弥漫
+perish	oxford_high	verb	死亡；暴死
+perish	oxford_high	verb	丧失；湮灭；毁灭
+perish	oxford_high	verb	（使橡胶等）老化，脆裂
 permafrost	oxford_high	noun	（寒带）永久冻土，永冻土，多年冻土
 permanent	oxford_high	adjective	永久的；永恒的；长久的
 permanent	oxford_high	adjective	卷发；烫发
@@ -2053,6 +2537,8 @@ personality	oxford_high	noun	魅力；气质；气度
 personality	oxford_high	noun	名人，风云人物（尤指娱乐界或体育界的）
 persuade	oxford_high	verb	劝说；说服
 persuade	oxford_high	verb	使信服；使相信
+pest	oxford_high	noun	害虫；害兽；害鸟
+pest	oxford_high	noun	讨厌的人（或物）
 pesticide	oxford_high	noun	杀虫剂；除害药物
 petrol	oxford_high	noun	汽油
 phenomenon	oxford_high	noun	现象
@@ -2067,6 +2553,10 @@ piano	oxford_high	noun	轻柔地；安静地；弱
 pick up	oxford_high	phrasal verb	改善；好转；增强
 pick up	oxford_high	phrasal verb	重新开始；继续
 pick up	oxford_high	phrasal verb	（为某人）收拾，整理
+pictograph	oxford_high	noun	图画文字
+pictograph	oxford_high	noun	统计图表
+pictorial	oxford_high	adjective	用图片的；有插图的
+pictorial	oxford_high	adjective	画片的；图画的
 pine	oxford_high	noun	松树
 pine	oxford_high	noun	松木
 pine	oxford_high	noun	（因死亡、离别）难过，悲伤
@@ -2122,10 +2612,18 @@ polar	oxford_high	adjective	完全相反的；截然对立的
 pole	oxford_high	noun	竿；杆子；杖；篙
 pole	oxford_high	noun	（行星的）极；地极
 pole	oxford_high	noun	磁极；电极
+politics	oxford_high	noun	政治；政治事务（或活动）
+politics	oxford_high	noun	权术；钩心斗角
+politics	oxford_high	noun	（个人的）政治观点，政见，政治信仰
+ponder	oxford_high	verb	沉思；考虑；琢磨
 porcelain	oxford_high	noun	瓷；瓷器
+pore over	oxford_high	phrasal verb	仔细打量；审视；认真研读；审阅
 port	oxford_high	noun	港口城市；口岸城市
 port	oxford_high	noun	港口；避风港
 port	oxford_high	noun	波尔图葡萄酒（葡萄牙产）
+portion	oxford_high	noun	部分
+portion	oxford_high	noun	（食物的）一份，一客
+portion	oxford_high	noun	分享的部分；分担的责任
 portrait	oxford_high	noun	肖像；半身画像；半身照
 portrait	oxford_high	noun	详细的描述；描绘
 portrait	oxford_high	noun	竖向的；纵向打印格式的
@@ -2139,6 +2637,8 @@ poster	oxford_high	noun	招贴画；海报
 poster	oxford_high	noun	（大幅）装饰画
 poster	oxford_high	noun	（在网络留言板上）发布消息的人，张贴信息的人
 postpone	oxford_high	verb	延迟；延期；展缓
+postscript	oxford_high	noun	（加于信末的）附言，又及
+postscript	oxford_high	noun	补充；补编；后话；跋
 pot	oxford_high	noun	锅
 pot	oxford_high	noun	（盛食品的）罐，瓶，壶，盒
 pot	oxford_high	noun	（某种用途的）容器
@@ -2156,6 +2656,8 @@ practical joke	oxford_high	noun	恶作剧；捉弄人的把戏
 precisely	oxford_high	adverb	准确地；恰好地
 precisely	oxford_high	adverb	精确地；细心地；仔细地
 precisely	oxford_high	adverb	（强调真实或明显）正是，确实
+predator	oxford_high	noun	捕食者；捕食性动物
+predator	oxford_high	noun	弱肉强食的人（或机构）；剥削者；掠夺者
 prefer	oxford_high	verb	较喜欢；喜欢…多于…
 prefer	oxford_high	verb	起诉；控告
 preference	oxford_high	noun	偏爱；爱好；喜爱
@@ -2175,6 +2677,11 @@ pressure	oxford_high	noun	压力；挤压
 prevent	oxford_high	verb	阻止；阻碍；阻挠
 previous	oxford_high	adjective	先前的；以往的
 previous	oxford_high	adjective	（时间上）稍前的
+prey	oxford_high	noun	猎物
+prey	oxford_high	noun	受害者；受骗者
+prey	oxford_high	noun	被捕食；成为猎物
+primeval	oxford_high	adjective	远古的；原始的
+primeval	oxford_high	adjective	出于原始天性的
 primitive	oxford_high	adjective	原始的；远古的
 primitive	oxford_high	adjective	原始的；（人类或动物）发展早期的
 primitive	oxford_high	adjective	简陋的；落后的；发展水平低的
@@ -2196,6 +2703,7 @@ procedure	oxford_high	noun	手术
 process	oxford_high	noun	（为达到某一目标的）过程；进程
 process	oxford_high	noun	（事物发展，尤指自然变化的）过程，步骤，流程
 process	oxford_high	noun	做事方法；工艺流程；工序
+procrastination	oxford_high	noun	拖延；耽搁
 profession	oxford_high	noun	（需要专门技能，尤指需要较高教育水平的某一）行业，职业
 profession	oxford_high	noun	（某）职业界；业内人士；同业；同行；同人
 profession	oxford_high	noun	（统称，指需要较高教育水平的）职业
@@ -2203,6 +2711,12 @@ professional	oxford_high	adjective	职业性的；专业的；非业余的
 professional	oxford_high	adjective	职业的；专业的
 professor	oxford_high	noun	教授
 professor	oxford_high	noun	（大学的）讲师，教员
+profile	oxford_high	noun	概述；简介；传略
+profile	oxford_high	noun	印象；形象
+profile	oxford_high	noun	面部的侧影；侧面轮廓
+promote	oxford_high	verb	促销；推销
+promote	oxford_high	verb	促进；推动
+promote	oxford_high	verb	提升；晋升
 proof	oxford_high	noun	证据；证明
 proof	oxford_high	noun	检验；证实
 proof	oxford_high	noun	证明；求证；验算
@@ -2212,6 +2726,7 @@ property	oxford_high	noun	房屋及院落；庄园；房地产
 proposition	oxford_high	noun	提议，建议，计划（尤指业务上的）
 proposition	oxford_high	noun	欲做的事；待处理的问题；任务
 proposition	oxford_high	noun	（美国）法律修正议案
+prosper	oxford_high	verb	繁荣；兴旺；成功；发达
 prove	oxford_high	verb	证明；证实
 prove	oxford_high	verb	后来被发现是；最终显现为
 prove	oxford_high	verb	展现，展示，显示（自己的才能）
@@ -2222,6 +2737,8 @@ publish	oxford_high	verb	公布；发布
 pudding	oxford_high	noun	（餐末的）甜食，甜点
 pudding	oxford_high	noun	热布丁糕（用面粉、油、蛋制作，加水果、果酱等）
 pudding	oxford_high	noun	热布丁饼（用面粉、油、蛋制作，通常用肉填充）
+put aside	oxford_high	phrasal verb	忽视；不理睬；忘记
+put aside	oxford_high	phrasal verb	储存；保留
 put down	oxford_high	phrasal verb	降落；着陆
 put down	oxford_high	phrasal verb	使（当众）出丑；使出洋相；让某人现眼
 put down	oxford_high	phrasal verb	搁在（桌子上等）；放下
@@ -2254,7 +2771,13 @@ range	oxford_high	noun	（变动或浮动的）范围，界限，区间
 ranking	oxford_high	noun	地位，排名，排位（尤指在体育运动中）
 ranking	oxford_high	noun	（某项体育运动的）最佳运动员排名表
 ranking	oxford_high	noun	地位高的；高级的；最高级的
+rare	oxford_high	adjective	稀少的；稀罕的
+rare	oxford_high	adjective	稀罕的；珍贵的
+rare	oxford_high	adjective	三分熟的
 rarely	oxford_high	adverb	罕有；很少；不常
+rat	oxford_high	noun	老鼠；耗子
+rat	oxford_high	noun	讨厌的人；卑鄙的小人；骗子
+rat	oxford_high	noun	（比喻只顾自己而离开处于困境中的机构等）（像）逃离沉船（的老鼠）
 rate	oxford_high	noun	速度；进度
 rate	oxford_high	noun	比率；率
 rate	oxford_high	noun	价格；费用
@@ -2264,19 +2787,30 @@ rather	oxford_high	adverb	（纠正所说的话或提供更确切的信息）更
 ray	oxford_high	noun	光线；（热或其他能量的）射线
 ray	oxford_high	noun	（好事或所希望事物的）一点，少量
 ray	oxford_high	noun	魟，鳐（扁体长尾，可食用）
+react	oxford_high	verb	起反应；（对…）作出反应；回应
+react	oxford_high	verb	（对食物等）有不良反应，过敏
+react	oxford_high	verb	起化学反应；发生化学变化
 reaction	oxford_high	noun	反应；回应
 reaction	oxford_high	noun	（对旧观念等的）抗拒
 reaction	oxford_high	noun	生理反应；副作用
+realistic	oxford_high	adjective	现实的；实际的；实事求是的
+realistic	oxford_high	adjective	明智的；恰如其分的；能够实现的
+realistic	oxford_high	adjective	逼真的；栩栩如生的
 reality	oxford_high	noun	现实；实际情况
 reality	oxford_high	noun	事实；实际经历；见到的事物
 reality	oxford_high	noun	真人秀节目
 recipe	oxford_high	noun	烹饪法；食谱
 recipe	oxford_high	noun	方法；秘诀；诀窍
+recital	oxford_high	noun	音乐演奏会；诗歌朗诵会
+recital	oxford_high	noun	（口述）逐一列举；赘述
 recommend	oxford_high	verb	推荐；举荐；介绍
 recommend	oxford_high	verb	劝告；建议
 recommend	oxford_high	verb	使显得吸引人；使受欢迎
 reconstruct	oxford_high	verb	修复；重建；重造
 reconstruct	oxford_high	verb	重现描述；使重现
+reconstruction	oxford_high	noun	重建；改造；复原
+reconstruction	oxford_high	noun	修复；修理
+reconstruction	oxford_high	noun	重现
 recover	oxford_high	verb	恢复健康；康复；痊愈
 recover	oxford_high	verb	复原；恢复常态
 recover	oxford_high	verb	全额收回；追回
@@ -2295,6 +2829,9 @@ refer to	oxford_high	phrasal verb	查阅；参考；征询
 reflect	oxford_high	verb	反映；映出（影像）
 reflect	oxford_high	verb	反射（声、光、热等）
 reflect	oxford_high	verb	显示，表明，表达（事物的自然属性或人们的态度、情感等）
+reform	oxford_high	noun	改革；变革；改良；改善
+reform	oxford_high	noun	改革；改进；改良
+reform	oxford_high	noun	（使）改正，改造（行为）；（使）悔改
 regard	oxford_high	verb	将…认为；把…视为；看待
 regard	oxford_high	verb	（尤指以某种方式）注视，凝视
 regard	oxford_high	verb	关于；至于
@@ -2328,9 +2865,14 @@ reliable	oxford_high	adjective	性能可靠的；稳定耐用的
 relief	oxford_high	noun	（不快过后的）宽慰，轻松；解脱
 relief	oxford_high	noun	（焦虑、痛苦等的）减轻，消除，缓和
 relief	oxford_high	noun	（给灾区或交战地区人民提供的）救济，救援物品
+relieve	oxford_high	verb	解除，减轻，缓和（不快或痛苦）
+relieve	oxford_high	verb	减轻（问题的严重性）；缓和；缓解
+relieve	oxford_high	verb	调剂；使有趣
 relish	oxford_high	verb	享受；从…获得乐趣；渴望；喜欢
 relish	oxford_high	verb	享受；乐趣
 relish	oxford_high	verb	风味佐料（用水果和蔬菜煮后制成的冷稠酱汁）
+rely on	oxford_high	phrasal verb	依赖；依靠
+rely on	oxford_high	phrasal verb	信任；信赖
 remark	oxford_high	noun	谈论；言论；评述
 remark	oxford_high	noun	引人注目；显耀
 remark	oxford_high	noun	说起；谈论；评论
@@ -2388,6 +2930,9 @@ responsible	oxford_high	adjective	作为原因；成为起因
 restore	oxford_high	verb	恢复（某种情况或感受）
 restore	oxford_high	verb	使复原；使复位；使复职
 restore	oxford_high	verb	修复；整修；使复原
+restrict	oxford_high	verb	限制，限定（数量、范围等）
+restrict	oxford_high	verb	束缚；妨碍；阻碍
+restrict	oxford_high	verb	（以法规）限制
 retired	oxford_high	adjective	已退休的；已退职的
 reusable	oxford_high	adjective	可重复使用的；可再次使用的
 revelation	oxford_high	noun	被暴露的真相；被曝光的秘闻
@@ -2395,6 +2940,8 @@ revelation	oxford_high	noun	披露；揭露
 revelation	oxford_high	noun	（上帝的）启示
 revenge	oxford_high	noun	报复；报仇
 revenge	oxford_high	noun	（曾经失败一方的）雪耻，打败对手
+rewarding	oxford_high	adjective	值得做的；有益的
+rewarding	oxford_high	adjective	报酬高的
 riddle	oxford_high	noun	谜；谜语
 riddle	oxford_high	noun	神秘事件；无法解释的情况
 riddle	oxford_high	noun	使布满窟窿
@@ -2419,6 +2966,9 @@ root	oxford_high	noun	根源；起因
 route	oxford_high	noun	路线；路途
 route	oxford_high	noun	（公共汽车和列车等的）常规路线，固定线路
 route	oxford_high	noun	途径；渠道
+routine	oxford_high	noun	常规；正常顺序
+routine	oxford_high	noun	生活乏味；无聊
+routine	oxford_high	noun	（演出中的）一套动作，一系列笑话（等）
 royal	oxford_high	adjective	国王的；女王的；皇家的；王室的
 royal	oxford_high	adjective	（用于服务于国王或女王或受其赞助的组织名称）
 royal	oxford_high	adjective	庄严的；盛大的；高贵的；适合国王（或女王）的
@@ -2433,6 +2983,7 @@ sail	oxford_high	verb	（船）航行；（人）乘船航行
 sail	oxford_high	verb	驾驶（或乘坐）帆船航行（尤指作为体育运动）
 sail	oxford_high	verb	起航
 salary	oxford_high	noun	薪金，薪水（尤指按月发放的）
+saleswoman	oxford_high	noun	售货员；推销员
 salty	oxford_high	adjective	含盐的；咸的
 salty	oxford_high	adjective	有趣的；逗笑的；有趣而略嫌粗俗的
 sample	oxford_high	noun	（抽查的）样本，样品
@@ -2472,9 +3023,19 @@ seal	oxford_high	verb	封上（信封）
 seal	oxford_high	verb	密封（容器）
 seal	oxford_high	verb	确定；明确定下来；使成定局
 seasick	oxford_high	adjective	晕船
+seaside	oxford_high	noun	（尤指人们游玩、度假的）海边，海滨
+secondary	oxford_high	adjective	中等教育的；中学的
+secondary	oxford_high	adjective	次要的；从属的；辅助的
+secondary	oxford_high	adjective	间接引发的；继发性的；次生的
 section	oxford_high	noun	部分；部门
 section	oxford_high	noun	部件；散件
 section	oxford_high	noun	节；款；项；段；部分
+secure	oxford_high	verb	（尤指经过努力）获得，取得，实现
+secure	oxford_high	verb	拴牢；扣紧；关严
+secure	oxford_high	verb	保护；保卫；使安全
+security	oxford_high	noun	保护措施；安全工作
+security	oxford_high	noun	机场安检区
+security	oxford_high	noun	保卫部门；保安部门
 seed	oxford_high	noun	种子；籽
 seed	oxford_high	noun	精液
 seed	oxford_high	noun	起源；起因；萌芽；开端
@@ -2488,6 +3049,7 @@ select	oxford_high	verb	选择；挑选；选拔
 select	oxford_high	verb	（在电脑屏幕上）选定；（从菜单中）选择，选取
 select	oxford_high	verb	精选的；作为…精华的；优等的
 selfie	oxford_high	noun	自拍照
+selfish	oxford_high	adjective	自私的
 semi-final	oxford_high	noun	半决赛
 senior	oxford_high	adjective	级别（或地位）高的
 senior	oxford_high	adjective	成人的；高级水平的
@@ -2501,6 +3063,9 @@ series	oxford_high	noun	（两队之间的）系列比赛
 servant	oxford_high	noun	仆人；佣人
 servant	oxford_high	noun	（公司或机构的）雇员，职员
 servant	oxford_high	noun	奴仆般受制（或献身）于…的人；服务于…的事物
+session	oxford_high	noun	一场；一节；一段时间
+session	oxford_high	noun	（法庭的）开庭，开庭期；（议会等的）会议，会期
+session	oxford_high	noun	学年
 setting	oxford_high	noun	环境；背景
 setting	oxford_high	noun	（戏剧、小说等的）情节背景
 setting	oxford_high	noun	（机器上调节速度、高度、温度等的）挡，级，点
@@ -2540,6 +3105,9 @@ sheer	oxford_high	adjective	陡峭的
 sheet	oxford_high	noun	床单；被单
 sheet	oxford_high	noun	一张（通常指标准尺寸的纸）
 sheet	oxford_high	noun	薄片，薄板（多指正方形或长方形的）
+shelf	oxford_high	noun	（固定在墙上的或橱柜、书架等的）架子，搁板
+shelf	oxford_high	noun	（悬崖上或海底）突出的岩石；陆架；陆棚
+shelf	oxford_high	noun	现成有售的；不用定制的
 shelter	oxford_high	noun	居所；住处
 shelter	oxford_high	noun	遮蔽，庇护，避难（避雨、躲避危险或攻击）
 shelter	oxford_high	noun	（尤指用以躲避风雨或攻击的）遮蔽物，庇护处，避难处
@@ -2585,6 +3153,9 @@ skin	oxford_high	noun	（兽）皮；毛皮；皮张
 skip	oxford_high	verb	蹦蹦跳跳地走
 skip	oxford_high	verb	跳绳
 skip	oxford_high	verb	不做（应做的事等）；不参加
+slave	oxford_high	noun	奴隶
+slave	oxford_high	noun	完全受（某事物）控制的人；完全依赖（某事物）的人
+slave	oxford_high	noun	从动装置
 slice	oxford_high	noun	（切下的食物）薄片，片
 slice	oxford_high	noun	部分；份额
 slice	oxford_high	noun	锅铲；（餐桌用）小铲
@@ -2600,7 +3171,11 @@ smog	oxford_high	noun	烟雾（烟与雾混合的空气污染物，尤见于城�
 snack	oxford_high	noun	点心；小吃；快餐
 snack	oxford_high	noun	易办到的事；“小菜一碟”
 snack	oxford_high	noun	吃点心（或快餐、小吃）
+soap	oxford_high	noun	肥皂
+soap	oxford_high	noun	肥皂剧
+soap	oxford_high	noun	抹肥皂；用肥皂擦洗
 soccer	oxford_high	noun	足球运动
+socialist	oxford_high	adjective	社会主义者；社会党党员
 social media	oxford_high	noun	网络社交媒体
 social network	oxford_high	noun	社交网站；社交网站应用程序
 social network	oxford_high	noun	社会关系网；人脉
@@ -2611,6 +3186,9 @@ soil	oxford_high	noun	弄脏
 solar	oxford_high	adjective	太阳的
 solar	oxford_high	adjective	太阳能的
 soldier	oxford_high	noun	军人；（尤指）士兵
+solid	oxford_high	adjective	固体的；坚硬的
+solid	oxford_high	adjective	无空隙的；非中空的；实心的
+solid	oxford_high	adjective	连续的；不间断的；整整的
 solution	oxford_high	noun	解决办法；处理手段
 solution	oxford_high	noun	答案；解；谜底
 solution	oxford_high	noun	溶液
@@ -2619,6 +3197,9 @@ somehow	oxford_high	adverb	由于某种未知的原因；不知为什么；不�
 sort	oxford_high	noun	种类；类别；品种
 sort	oxford_high	noun	某一种（或某一类）人
 sort	oxford_high	noun	排序；分类
+soul	oxford_high	noun	灵魂
+soul	oxford_high	noun	心性；内心；心灵
+soul	oxford_high	noun	（人类整体的）精神世界（包括精神品质和道德品质）
 sour	oxford_high	adjective	酸的；有酸味的
 sour	oxford_high	adjective	酸腐的；馊的
 sour	oxford_high	adjective	阴郁的；闷闷不乐的；没好气的
@@ -2626,6 +3207,9 @@ source	oxford_high	noun	来源；出处
 source	oxford_high	noun	信息来源；原始资料
 source	oxford_high	noun	起源；根源；原因
 souvenir	oxford_high	noun	纪念物；纪念品；（度假时买回来送人的）礼物
+spacecraft	oxford_high	noun	航天（飞行）器；宇宙飞船；太空船
+specialist	oxford_high	noun	专家
+specialist	oxford_high	noun	专科医生
 species	oxford_high	noun	种，物种（分类上小于属）
 specific	oxford_high	adjective	特定的
 specific	oxford_high	adjective	明确的；具体的
@@ -2635,6 +3219,9 @@ spicy	oxford_high	adjective	刺激的；耸人听闻的
 spine	oxford_high	noun	脊柱；脊椎
 spine	oxford_high	noun	书脊
 spine	oxford_high	noun	（植物的）刺；（动物的）刺毛
+spit	oxford_high	verb	吐，唾（唾沫、食物等）
+spit	oxford_high	verb	啐唾沫（常表示愤怒或鄙视）
+spit	oxford_high	verb	怒斥
 splendid	oxford_high	adjective	壮丽的；雄伟的；豪华的；华丽的
 splendid	oxford_high	adjective	极佳的；非常好的
 splendid	oxford_high	adjective	（表示赞许或满意）好极了，痛快
@@ -2655,10 +3242,21 @@ stair	oxford_high	adjective	楼梯
 stare	oxford_high	verb	盯着看；凝视；注视
 stare	oxford_high	verb	明摆着；显而易见
 stare	oxford_high	verb	必定发生
+stationery	oxford_high	noun	文具
+stationery	oxford_high	noun	信纸；信笺
+statistic	oxford_high	noun	统计数字；统计资料
+statistic	oxford_high	noun	统计学
+statistic	oxford_high	noun	（一项）统计数据
+status	oxford_high	noun	法律地位（或身份）
+status	oxford_high	noun	地位；身份；职位
+status	oxford_high	noun	高级职位；社会上层地位
 staunch	oxford_high	adjective	忠实的；坚定的
 staunch	oxford_high	adjective	止住（血等的）流出
 steadily	oxford_high	adverb	（发展、增长等）稳步的，持续的，匀速的
 steadily	oxford_high	adverb	稳定的；恒定的
+steady	oxford_high	adjective	（发展、增长等）稳步的，持续的，匀速的
+steady	oxford_high	adjective	稳定的；恒定的
+steady	oxford_high	adjective	稳的；平稳的；稳固的
 steak	oxford_high	noun	牛排
 steak	oxford_high	noun	肉排；肉块
 steak	oxford_high	noun	碎牛肉（不是最佳部位，常剁碎出售，可以炖或做馅等）
@@ -2708,6 +3306,8 @@ studio	oxford_high	noun	电影公司；电影制片厂
 stuff	oxford_high	noun	（事物名称不详、无关紧要或所指事物明显时用）东西，物品，玩意儿
 stuff	oxford_high	noun	（泛指）活儿，话，念头，东西
 stuff	oxford_high	noun	基本特征；特质；根本；基础；原料
+stunning	oxford_high	adjective	极有魅力的；绝妙的；给人以深刻印象的
+stunning	oxford_high	adjective	令人惊奇万分的；令人震惊的
 style	oxford_high	noun	方式；作风
 style	oxford_high	noun	样式；款式
 style	oxford_high	noun	（指服装）时新，时髦，流行式样
@@ -2717,6 +3317,13 @@ submarine	oxford_high	noun	水下的；海底的
 subscribe	oxford_high	verb	定期订购（或订阅等）
 subscribe	oxford_high	verb	订阅（电子信息服务或其他互联网服务）
 subscribe	oxford_high	verb	定期交纳（会员费）；定期（向慈善机构）捐款；定期捐助
+subsequently	oxford_high	adverb	随后；后来；之后；接着
+substantial	oxford_high	adjective	大量的；价值巨大的；重大的
+substantial	oxford_high	adjective	大而坚固的；结实的；牢固的
+subtle	oxford_high	adjective	不易察觉的；不明显的；微妙的
+subtle	oxford_high	adjective	机智的；机巧的；狡猾的
+subtle	oxford_high	adjective	敏锐的；头脑灵活的
+suburb	oxford_high	noun	郊区；城外
 subway	oxford_high	noun	地铁；地铁交通
 subway	oxford_high	noun	（穿越马路等的）地下人行道
 suffer	oxford_high	verb	（因疾病、痛苦、悲伤等）受苦，受难，受折磨
@@ -2726,6 +3333,7 @@ sufficient	oxford_high	adjective	足够的；充足的
 suit	oxford_high	noun	西服；西装；套装
 suit	oxford_high	noun	（从事特定活动时穿的）成套服装
 suit	oxford_high	noun	（扑克牌中）所有同花色的牌
+suitable	oxford_high	adjective	合适的；适宜的；适当的；适用的
 summary	oxford_high	noun	总结；概括；概要
 summary	oxford_high	noun	总结性的；概括的；概要的
 summary	oxford_high	noun	从速从简的；即决的；草草的
@@ -2733,6 +3341,9 @@ sunflower	oxford_high	noun	向日葵；葵花
 super	oxford_high	adjective	顶好的；超级的；顶呱呱的
 super	oxford_high	adjective	特别；格外
 super	oxford_high	adjective	（英国的）警官；（美国的）警长
+supplement	oxford_high	noun	增补（物）；补充（物）；添加物
+supplement	oxford_high	noun	（报纸的）增刊
+supplement	oxford_high	noun	（书籍的）补编，补遗，附录
 supply	oxford_high	noun	供应量；供给量；储备
 supply	oxford_high	noun	（军队或探险队等的）补给，补给品
 supply	oxford_high	noun	供应；供给；提供；补给
@@ -2753,16 +3364,35 @@ suspect	oxford_high	verb	怀疑（某人有罪）
 suspect	oxford_high	verb	怀疑；感觉有问题；不信任
 sustainable	oxford_high	adjective	（对自然资源和能源的利用）不破坏生态平衡的，合理利用的
 sustainable	oxford_high	adjective	可持续的
+swallow	oxford_high	verb	吞下；咽下
+swallow	oxford_high	verb	（由于紧张等）做吞咽动作
+swallow	oxford_high	verb	吞没；淹没；侵吞
 sweaty	oxford_high	adjective	满是汗的；汗津津的；汗水湿透的
 sweaty	oxford_high	adjective	热得让人出汗的
 swing	oxford_high	verb	（使）摆动，摇摆，摇荡
 swing	oxford_high	verb	纵身跃向；荡向；悬吊到
 swing	oxford_high	verb	（使）弧线运动，转弯，转动
+switch	oxford_high	verb	（使）改变，转变，突变
+switch	oxford_high	verb	交换；掉换；转换；对调
+switch	oxford_high	verb	调班；临时掉换工作时间
+switch on	oxford_high	phrasal verb	关／开（电灯、机器等）
 symbol	oxford_high	noun	象征
 symbol	oxford_high	noun	符号；代号；记号
+sympathy	oxford_high	noun	同情
+sympathy	oxford_high	noun	赞同；支持
+sympathy	oxford_high	noun	意气相投；志同道合
 system	oxford_high	noun	（思想或理论）体系；方法；制度；体制
 system	oxford_high	noun	系统
+tablet	oxford_high	noun	平板电脑
+tablet	oxford_high	noun	药片；片剂
+tablet	oxford_high	noun	丸
+tackle	oxford_high	verb	应付，处理，解决（难题或局面）
+tackle	oxford_high	verb	与某人交涉；向某人提起（问题或困难情况）
+tackle	oxford_high	verb	抢球；抢断；抢截；铲断
 tactile	oxford_high	adjective	触觉的；有触觉的；能触知的
+take over	oxford_high	phrasal verb	占上风；取而代之
+take over	oxford_high	phrasal verb	接替；接任；接管；接手
+take over	oxford_high	phrasal verb	控制，接管（政党、国家等）
 take place	oxford_high		（尤指根据安排或计划）发生，进行
 tale	oxford_high	noun	（尤指充满惊险的）故事；历险记
 tale	oxford_high	noun	（精彩但不一定完全真实的）讲述，叙述
@@ -2775,6 +3405,9 @@ tangled	oxford_high	adjective	复杂的；纠缠不清的
 target	oxford_high	noun	目标；指标
 target	oxford_high	noun	（攻击的）目标，对象
 target	oxford_high	noun	靶；靶子
+tax	oxford_high	noun	税；税款
+tax	oxford_high	noun	对…征税；课税；使纳税
+tax	oxford_high	noun	缴纳车辆牌照税
 teammate	oxford_high	noun	同队队员；队友
 teamwork	oxford_high	noun	协同工作；配合
 tear	oxford_high	verb	撕裂；撕碎；扯破；戳破
@@ -2786,9 +3419,15 @@ technique	oxford_high	noun	技巧；技艺；工艺
 technique	oxford_high	noun	技术；技能
 teenager	oxford_high	noun	至 19 岁之间的青少年，少男，少女
 temporary	oxford_high	adjective	短暂的；暂时的；临时的
+tempt	oxford_high	verb	引诱；诱惑
+tempt	oxford_high	verb	劝诱；鼓动；怂恿；利诱
+tempt	oxford_high	verb	玩命；冒险；鲁莽
 tend	oxford_high	verb	往往会；常常就
 tend	oxford_high	verb	趋向；走向；倾向；趋于
 tend	oxford_high	verb	照料；照管；护理
+tendency	oxford_high	noun	倾向；偏好；性情
+tendency	oxford_high	noun	趋势；趋向
+tendency	oxford_high	noun	（政党内的）极端派别
 tender	oxford_high	adjective	和善的；温柔的；亲切的；慈爱的
 tender	oxford_high	adjective	嫩的；柔软的
 tender	oxford_high	adjective	疼痛的；一触即痛的
@@ -2798,9 +3437,11 @@ tension	oxford_high	noun	（情绪上的）紧张，烦躁
 terrace	oxford_high	noun	（相同的一排）排房，排屋
 terrace	oxford_high	noun	（尤指房屋或餐馆外的）露天平台，阳台
 terrace	oxford_high	noun	（足球场的）阶梯看台
+terrifying	oxford_high	adjective	使恐惧；使十分害怕；使惊吓
 territory	oxford_high	noun	领土；版图；领地
 territory	oxford_high	noun	（个人、群体、动物等占据的）领域，管区，地盘
 territory	oxford_high	noun	（某类）地区；（某种）地方
+textspeak	oxford_high	noun	短信文，短信用语（尤用于手机短信的缩略词、首字母、符号等）
 theme	oxford_high	noun	（演讲、文章或艺术作品的）题目，主题，主题思想
 theme	oxford_high	noun	（乐曲的）主题，主旋律
 theme	oxford_high	noun	（电影、电视节目的）主题音乐
@@ -2811,6 +3452,9 @@ the other way round	oxford_high		颠倒过来；相反；反过来
 the other way round	oxford_high		相反的情况
 therefore	oxford_high	adverb	因此；所以；因而
 thermometer	oxford_high	noun	温度计；寒暑表；体温计
+thief	oxford_high	noun	贼；小偷；窃贼
+thief	oxford_high	noun	盗亦有道
+thief	oxford_high	noun	非常友好；亲密无间；过从甚密
 thistle	oxford_high	noun	蓟（野生植物，叶有刺，花呈紫色、黄色或白色，为苏格兰民族象征）
 threat	oxford_high	noun	威胁；恐吓
 threat	oxford_high	noun	凶兆；不祥之兆
@@ -2821,11 +3465,13 @@ threaten	oxford_high	verb	危及；对…构成威胁
 thrill	oxford_high	noun	震颤感；兴奋感；兴奋；激动；令人兴奋的经历
 thrill	oxford_high	noun	一阵强烈的感觉
 thrill	oxford_high	noun	（危险活动，尤指体育运动的）紧张和刺激
+thrive	oxford_high	verb	兴旺发达；繁荣；蓬勃发展；旺盛；茁壮成长
 throat	oxford_high	noun	咽喉；喉咙；颈前部
 throat	oxford_high	noun	有…喉咙的；嗓子…的
 throat	oxford_high	noun	打架斗殴；激烈争吵；吵架
 throughout	oxford_high		各处；遍及
 throughout	oxford_high		自始至终；贯穿整个时期
+throw in the towel	oxford_high		认输；承认失败；放弃努力
 throw the baby out with the bathwater	oxford_high		把婴儿和洗澡水一起倒掉（丢弃不想要的东西的同时失去宝贵的东西）
 thunder	oxford_high	noun	雷；雷声
 thunder	oxford_high	noun	雷鸣般的响声；轰隆声
@@ -2836,6 +3482,7 @@ thus	oxford_high	adverb	到目前为止；迄今为止；到这点为止
 tip	oxford_high	noun	指点；实用的提示
 tip	oxford_high	noun	（尤指有关赛马的）内幕消息，指点
 tip	oxford_high	noun	举报；密报；线报
+tiresome	oxford_high	adjective	讨厌的；令人厌烦的；烦人的
 title	oxford_high	noun	（书、诗歌、图画、乐曲等的）名称，标题，题目
 title	oxford_high	noun	（书刊的）一种，一本
 title	oxford_high	noun	（人名前表示地位、职业、婚否等的）称号，头衔，职称，称谓
@@ -2846,16 +3493,21 @@ tofu	oxford_high	noun	豆腐
 token	oxford_high	noun	（用以启动某些机器或用作支付方式的）代币，专用辅币
 token	oxford_high	noun	代金券
 token	oxford_high	noun	赠券；礼券
+toothpaste	oxford_high	noun	牙膏
 topic	oxford_high	noun	话题；题目；标题
 topic	oxford_high	noun	离题；跑题
 topic	oxford_high	noun	切题
 tortoise	oxford_high	noun	陆龟；龟
 tournament	oxford_high	noun	锦标赛；联赛
 tournament	oxford_high	noun	（中世纪的）骑马比武
+towel	oxford_high	noun	毛巾；手巾；抹布；纸巾
+towel	oxford_high	noun	认输；承认失败；放弃努力
 track	oxford_high	noun	轨道
 track	oxford_high	noun	（火车站有编号的）轨道，站台
 track	oxford_high	noun	（赛跑、赛车等的）跑道
 tradition	oxford_high	noun	传统；传统的信仰（或风俗）
+tragic	oxford_high	adjective	悲惨的；悲痛的；可悲的
+tragic	oxford_high	adjective	悲剧的
 transfer	oxford_high	verb	（使）转移，搬迁
 transfer	oxford_high	verb	（使）调动；转职；转学；改变（环境）
 transfer	oxford_high	verb	（使在旅途中）转乘，换乘，倒车
@@ -2864,6 +3516,9 @@ transform	oxford_high	verb	使改变外观（或性质）；使改观
 transport	oxford_high	noun	交通运输系统
 transport	oxford_high	noun	交通车辆；运输工具；旅行方式
 transport	oxford_high	noun	运输；运送；输送；搬运
+trap	oxford_high	noun	（捕捉动物的）陷阱，罗网，夹，捕捉器
+trap	oxford_high	noun	圈套；诡计
+trap	oxford_high	noun	（难以逃脱的）困境，牢笼
 treatment	oxford_high	noun	治疗；疗法；诊治
 treatment	oxford_high	noun	对待；待遇
 treatment	oxford_high	noun	处理；讨论；论述
@@ -2872,6 +3527,9 @@ triathlon	oxford_high	noun	铁人三项；三项全能运动
 trick	oxford_high	noun	诡计；花招；骗局；把戏
 trick	oxford_high	noun	引起错觉（或记忆紊乱）的事物
 trick	oxford_high	noun	戏法；把戏
+trunk	oxford_high	noun	树干
+trunk	oxford_high	noun	（汽车后部的）行李厢
+trunk	oxford_high	noun	象鼻
 tsunami	oxford_high	noun	海啸
 tube	oxford_high	noun	（金属、塑料、橡皮等制成的）管，管子
 tube	oxford_high	noun	管状物
@@ -2889,6 +3547,9 @@ turn to	oxford_high	phrasal verb	向…求助（或寻求指教等）
 turn up	oxford_high	phrasal verb	（尤指失去后偶然）被发现，被找到
 turn up	oxford_high	phrasal verb	到达；来到；露面
 turn up	oxford_high	phrasal verb	偶然出现；到来
+twin	oxford_high	noun	孪生儿之一；双胞胎之一
+twin	oxford_high	noun	一对相像的事物之一
+twin	oxford_high	noun	孪生之一的；双胞胎之一的
 twist	oxford_high	verb	使弯曲，使扭曲（成一定形状）
 twist	oxford_high	verb	（使）弯曲变形，扭曲变形
 twist	oxford_high	verb	扭转，转动（身体部位）
@@ -2910,12 +3571,17 @@ unfamiliar	oxford_high	adjective	陌生的；不熟悉的；不认识的
 unfamiliar	oxford_high	adjective	无…的知识（或经验）
 unfold	oxford_high	verb	（使）展开；打开
 unfold	oxford_high	verb	（使）逐渐展现；展示；透露
+union	oxford_high	noun	工会
+union	oxford_high	noun	协会；联合会；会社；俱乐部
+union	oxford_high	noun	同盟；联盟；联邦
 unique	oxford_high	adjective	唯一的；独一无二的
 unique	oxford_high	adjective	独特的；罕见的
 unique	oxford_high	adjective	（某人、地或事物）独具的，特有的
 universe	oxford_high	noun	宇宙；天地万物；万象
 universe	oxford_high	noun	（已知宇宙以外的）宇宙
 universe	oxford_high	noun	（某种）经验（或活动）领域；体系
+unmanned	oxford_high	adjective	无（需）人操作的；无（需）人控制的；自控的
+unprecedentedly	oxford_high	adverb	前所未有的；空前的；没有先例的
 unusual	oxford_high	adjective	特别的；不寻常的；罕见的
 unusual	oxford_high	adjective	独特的；与众不同的；别致的
 update	oxford_high	verb	使现代化；更新
@@ -2928,23 +3594,38 @@ ups and downs	oxford_high		浮沉；兴衰；荣辱
 upset	oxford_high	adjective	难过；不高兴；失望；沮丧
 upset	oxford_high	adjective	肠胃病；腹泻
 upset	oxford_high	adjective	使烦恼；使心烦意乱；使生气
+urban	oxford_high	adjective	城市的；都市的；城镇的
+urban	oxford_high	adjective	都市音乐的，城市音乐的（如节奏布鲁斯音乐、雷盖音乐）
 urge	oxford_high	verb	敦促；催促；力劝
 urge	oxford_high	verb	大力推荐；竭力主张
 urge	oxford_high	verb	驱赶；鞭策
+urgently	oxford_high	adverb	紧急的；紧迫的；迫切的
+urgently	oxford_high	adverb	催促的；急切的
 valley	oxford_high	noun	谷；山谷；溪谷；流域
+van	oxford_high	noun	客货车；厢式送货车
+van	oxford_high	noun	面包车（通常为 12 座左右）
+van	oxford_high	noun	（铁路上运送包裹、邮件等的）车厢
 vapour	oxford_high	noun	蒸气；潮气；雾气
+variation	oxford_high	noun	（数量、水平等的）变化，变更，变异
+variation	oxford_high	noun	变异的东西；变种；变体
+variation	oxford_high	noun	变奏；变奏曲
+varied	oxford_high	adjective	各种各样的；形形色色的；不相同的
+varied	oxford_high	adjective	变化的；多变的；不同的
 variety	oxford_high	noun	（同一事物的）不同种类，多种式样
 variety	oxford_high	noun	变化；多样化；多变性
 variety	oxford_high	noun	（植物、语言等的）变种，变体；异体；品种
 various	oxford_high	adjective	各种不同的；各种各样的
 various	oxford_high	adjective	具有多种特征的；多姿多彩的
 vase	oxford_high	noun	花瓶；装饰瓶
+vast	oxford_high	adjective	辽阔的；巨大的；庞大的；大量的
 vegetarian	oxford_high	noun	素食者；吃素的人
+vegetation	oxford_high	noun	（统称）植物；（尤指某地或环境的）植被，植物群落，草木
 vehicle	oxford_high	noun	交通工具；车辆
 vehicle	oxford_high	noun	（赖以表达思想、感情或达到目的的）手段，工具
 version	oxford_high	noun	变体；变种；型式
 version	oxford_high	noun	（电影、剧本、乐曲等的）版本，改编形式，改写本
 version	oxford_high	noun	（从不同角度的）说法，描述
+vertebrate	oxford_high	adjective	脊椎动物（包括所有哺乳动物、鸟类、鱼类、爬行动物和两栖动物）
 via	oxford_high	preposition	经由，经过（某一地方）
 via	oxford_high	preposition	通过，凭借（某人、系统等）
 vibration	oxford_high	noun	震动；颤动；抖动；（感情的）共鸣
@@ -2958,9 +3639,23 @@ view	oxford_high	noun	（个人的）看法，意见，见解；态度
 virtual	oxford_high	adjective	（通过计算机软件，如在互联网上）模拟的，虚拟的
 virtual	oxford_high	adjective	很接近的；几乎…的；事实上的；实际上的；实质上的
 virtual reality	oxford_high	noun	（计算机创造的）虚拟现实，拟境（用户可使用传感器与之互动）
+virtue	oxford_high	noun	高尚的道德；正直的品性；德行
+virtue	oxford_high	noun	美德；优秀品质；良好习惯
+virtue	oxford_high	noun	优点；长处；用处
+virus	oxford_high	noun	病毒；滤过性病毒
+virus	oxford_high	noun	病毒性疾病；病毒病
+virus	oxford_high	noun	（计算机程序中的）病毒
 visa	oxford_high	noun	（护照的）签证
 visible	oxford_high	adjective	看得见的；可见的
 visible	oxford_high	adjective	明显的；能注意到的
+vision	oxford_high	noun	视力；视野
+vision	oxford_high	noun	想象；幻象
+vision	oxford_high	noun	梦幻；幻象；神示；异象
+visual	oxford_high	adjective	视力的；视觉的
+visual	oxford_high	adjective	视觉资料（指说明性的图片、影片等）
+vital	oxford_high	adjective	必不可少的；对…极重要的
+vital	oxford_high	adjective	生命的；维持生命所必需的
+vital	oxford_high	adjective	生气勃勃的；充满生机的；热情洋溢的
 vivid	oxford_high	adjective	清晰的；生动的；逼真的
 vivid	oxford_high	adjective	鲜明的；耀眼的；鲜艳的；强烈的
 vivid	oxford_high	adjective	丰富的
@@ -2970,15 +3665,22 @@ volcano	oxford_high	noun	火山
 volunteer	oxford_high	noun	义务工作者；志愿者
 volunteer	oxford_high	noun	自告奋勇者；主动做某事的人
 volunteer	oxford_high	noun	志愿兵；义勇兵
+vomit	oxford_high	verb	呕；吐；呕吐
+vomit	oxford_high	verb	呕吐物
 vote	oxford_high	noun	选票；票
 vote	oxford_high	noun	投票；选举；表决
 vote	oxford_high	noun	（尤指政治选举中的）投票权，选举权，表决权
+wage	oxford_high	noun	（通常指按周或月领的）工资，工钱
+wage	oxford_high	noun	开始，发动，进行，继续（战争、战斗等）
 waist	oxford_high	noun	腰；腰部
 waist	oxford_high	noun	（衣服的）腰部，腰
 waist	oxford_high	noun	有…腰身的；腰身…的
 wander	oxford_high	verb	闲逛；漫游；游荡
 wander	oxford_high	verb	偏离（正道）；走失；离散
 wander	oxford_high	verb	走神；神志恍惚；（思想）开小差
+ward	oxford_high	noun	病房；病室
+ward	oxford_high	noun	（英国城市中可选出一位地方议员的）区，选区
+ward	oxford_high	noun	受监护人（受法院或监护人保护的人，尤指儿童）
 warning	oxford_high	noun	（就可能发生的意外等提出的）警告，警示；先兆
 warning	oxford_high	noun	（就将要遭受的处罚等提出的）警告，警戒
 warrior	oxford_high	noun	（尤指旧时的）武士，勇士，斗士
@@ -3010,6 +3712,12 @@ wind up	oxford_high	phrasal verb	惹…生气；戏弄
 wine	oxford_high	noun	葡萄酒
 wine	oxford_high	noun	（用植物或除葡萄以外的水果酿制的）酒，果酒
 wine	oxford_high	noun	紫红色；深红色
+wipe	oxford_high	verb	擦；拭；抹；揩；蹭
+wipe	oxford_high	verb	（用布、手等）擦干净，抹掉
+wipe	oxford_high	verb	消除，抹去（计算机、录像带等上的信息）
+wipe out	oxford_high	phrasal verb	（尤指做滑雪或冲浪等体育运动时）跌倒，翻跌下来
+wipe out	oxford_high	phrasal verb	使疲惫不堪
+wipe out	oxford_high	phrasal verb	彻底消灭；全部摧毁
 wire	oxford_high	noun	金属丝；金属线；一段金属丝（或线）
 wire	oxford_high	noun	电线；导线
 wire	oxford_high	noun	金属丝编制的栅栏；铁丝网
@@ -3049,6 +3757,12 @@ absorbed	collins		极感兴趣的；专心的；全神贯注的
 abstract	collins		形容词和名词读作 /'æbstrækt/。动词读作 /æb'strækt/
 abstract	collins		抽象的；纯概念的
 abstract	collins		大体上；理论上；抽象地
+access	collins		进入（权）；通道;入径
+access	collins		查阅（或使用）的机会（或权利）
+access	collins		接近（或面见）的机会（或权利）
+accessible	collins		易到达的;易进入的;易够到的
+accessible	collins		易使用的;易得到的
+accessible	collins		可以理解的;易懂的
 accident	collins		交通事故；车祸
 accident	collins		（不幸的）意外遭遇，不测事件;事故
 accident	collins		意外；偶然
@@ -3081,6 +3795,8 @@ actually	collins		（礼貌地表达与他人的期待所不同的观点）说�
 adapt	collins		适应
 adapt	collins		使适合，使适应（新用途或新情况）
 adapt	collins		改编；改写
+adaptation	collins		（电影或电视的）改写本，改编本
+adaptation	collins		适应;作出调整
 addict	collins		吸毒成瘾者；瘾君子
 addict	collins		对…入迷的人;…迷
 addition	collins		另外;加之;除…之外
@@ -3101,9 +3817,13 @@ adopt	collins		采用，保持（姿势）
 adult	collins		（法律意义上的）成年人
 adult	collins		成年动物
 adult	collins		成年的；属于成人的
+adulthood	collins		成年
 advance	collins		（常指为攻击而）前进，推进
 advance	collins		（尤指知识）发展，进步
 advance	collins		贷给；预付；预支
+advanced	collins		（制度、方法或设计）先进的
+advanced	collins		（国家）先进的，发达的
+advanced	collins		（学生）程度高的；（课程）高级的，高等的
 adventure	collins		冒险；冒险经历；奇遇
 adventure	collins		冒险的刺激；大胆的开拓；勇敢的闯荡
 adventure	collins		去（某地）探险
@@ -3115,6 +3835,8 @@ advertisement	collins		（某一类事物的）活广告
 affect	collins		影响;使改变
 affect	collins		（疾病）侵袭，感染
 affect	collins		（感情上）打动，震动，使悲伤（或怜悯）
+agency	collins		经销；代理；经销店；代理公司
+agency	collins		（政府的）局，处，署，专业行政部门
 agony	collins		（肉体或精神的）极度痛苦，创痛
 agony aunt	collins		（报刊上的）答读者问专栏作家，答疑解惑专栏作家
 agony aunt	collins		美国英语用
@@ -3130,19 +3852,29 @@ aim	collins		目的;目标
 aim	collins		旨在;目的是
 air conditioning	collins		英国英语亦用
 air conditioning	collins		空气调节系统
+airline	collins		航空公司
 airsick	collins		晕机的
 alarm	collins		惊恐；忧虑；担心
 alarm	collins		使惊恐；使忧虑；使担心
 alarm	collins		警报器
 alcohol	collins		含酒精的饮品；酒
 alcohol	collins		酒精；乙醇
+alongside	collins		在…旁边；沿着…的边；与…并排靠拢
+alongside	collins		与…一起
+alongside	collins		与…同时（存在、发生）
+altitude	collins		海拔
+altogether	collins		完全；全然；全部地
+altogether	collins		（用于形容词或副词前表示强调）显然，完全
+altogether	collins		（弱化否定语气）太，十分，非常
 amazing	collins		令人称奇的；惊人的
+ambulance	collins		救护车
 amid	collins		亦使用amidst，但文学性更强
 amid	collins		在…过程中；在…中
 amid	collins		在…中间；在…之中
 amount	collins		总数；总额
 amount	collins		合计；共计
 amount	collins		大量
+amount to	collins		等同；接近
 amusement	collins		有趣;可笑
 amusement	collins		愉悦；娱乐
 amusement	collins		消遣方式
@@ -3173,8 +3905,12 @@ apart	collins		分手；分离
 apartment	collins		（通常指在同一楼层的）公寓套房
 apartment	collins		英国英语用
 apartment	collins		（国王、王后、总统等要人居住的）套间，套房
+apparently	collins		据说；未必真实地
+apparently	collins		好像;似乎;看来
 appealing	collins		有吸引力的;有趣的;动人的
 appealing	collins		（表情、语气）恳求的，哀求的
+appetite	collins		胃口;食欲
+appetite	collins		强烈欲望;渴望
 applaud	collins		鼓掌（以示赞赏）
 applaud	collins		称赞；赞许
 appliance	collins		（家用）电器，器械，装置
@@ -3184,14 +3920,26 @@ apply	collins		申请;请求
 apply	collins		使（自己）全神贯注于；使（注意力等）集中于
 apply	collins		适用;适合
 appointed	collins		（时间）指定的，约定的
+appreciate	collins		欣赏；鉴赏；赏识
+appreciate	collins		领会；了解；认识
+appreciate	collins		感谢;感激
 appreciative	collins		欣赏的;赏识的;赞赏的
 appreciative	collins		感谢的；感激的
 approach	collins		靠近;接近;走近
 approach	collins		路径;途径;道路
 approach	collins		与…接洽；找…商量
+appropriate	collins		形容词读作/ə'prəʊpriət/，动词读作/ə'prəʊprieɪt/
+appropriate	collins		适当的;合适的;恰当的
+appropriate	collins		私占；侵吞；盗用；挪用
+approval	collins		赞成；同意
+approval	collins		认可;通过
+approval	collins		赞许;嘉许
 argue	collins		争吵;争执
 argue	collins		争论；争辩
 argue	collins		辩论；讨论
+arithmetic	collins		名词读作/ə'rɪθmətɪk/，形容词读作/ˌærɪθ'metɪk/
+arithmetic	collins		算术
+arithmetic	collins		演算；计算
 arrangement	collins		安排；准备；筹划
 arrangement	collins		商定；约定；协议
 arrangement	collins		排列；布置；整理
@@ -3204,6 +3952,9 @@ aspect	collins		（事物的）外观,样子,特征
 assign	collins		分派（工作）；布置（作业）
 assign	collins		分配;配给
 assign	collins		委派;派往;指派
+assist	collins		帮助，协助（完成工作）
+assist	collins		（提供信息、意见或金钱）帮助，援助
+assist	collins		有助于;促进
 assistance	collins		帮助;协助
 assistance	collins		（以提供信息或意见的方式给予的）帮助，援助
 assistance	collins		资助；补助
@@ -3218,6 +3969,7 @@ assure	collins		保证，确保（得到）
 assure	collins		我可以向你保证；相信我
 asthma	collins		气喘；哮喘
 astonish	collins		使惊讶;使十分惊奇
+astronaut	collins		航天员;太空人;宇航员
 astronomer	collins		天文学家
 athlete	collins		（尤指田径项目的）运动员，运动选手
 athlete	collins		运动健儿;身强力壮的人
@@ -3313,6 +4065,8 @@ battery	collins		（设备的）一排，一套
 battle	collins		战役；战斗
 battle	collins		（为争取成功或控制权的）斗争，冲突
 battle	collins		（在艰难环境中的）奋争，斗争
+battlefield	collins		战场；沙场；战地
+battlefield	collins		争论的主题；斗争的领域
 beak	collins		鸟喙；鸟嘴
 beard	collins		胡须；胡子
 beauty	collins		美丽；漂亮
@@ -3320,6 +4074,8 @@ beauty	collins		美女；美人
 beauty	collins		极好的事物
 beaver	collins		河狸
 beaver	collins		河狸毛皮
+beehive	collins		蜂箱；蜂窝
+beehive	collins		蜂窝式发型
 behave	collins		表现
 behave	collins		守规矩；举止得体；行为检点
 behave	collins		（在科学领域）运动，起作用，作出反应
@@ -3338,6 +4094,12 @@ beyond	collins		影响；涵盖；包括
 billion	collins		用在数字或 several，a few 等表示数字的词语之后时，其复数形式为 billion
 billion	collins		十亿
 billion	collins		大量；无数
+bin	collins		垃圾桶；垃圾箱
+bin	collins		美国英语通常用
+bin	collins		箱子；储物箱；储藏箱
+biological	collins		生物的；与生命过程有关的
+biological	collins		生物学的
+biological	collins		（武器、战争）生物性的，使用细菌的
 bite	collins		咬；咬伤
 bite	collins		（尤指对食物的）咬
 bite	collins		（食物的）一口
@@ -3345,6 +4107,8 @@ bitter	collins		激烈的；猛烈的；充满敌意的
 bitter	collins		怨恨的；愤愤不平的
 bitter	collins		（经历或感觉）令人非常失望的，痛苦的，辛酸的
 bitterly	collins		强烈地，激烈地，极为（愤恨、憎恶等）
+bittersweet	collins		苦乐参半的
+bittersweet	collins		又苦又甜的
 black pudding	collins		血肠，黑香肠（用肥肉和猪血制成的黑衣香肠）
 blame	collins		责怪；怪罪；归咎于
 blame	collins		（对坏事应负的）责任
@@ -3352,6 +4116,9 @@ blame	collins		怨；怪；责备
 blanket	collins		毯子；毛毯
 blanket	collins		覆盖层
 blanket	collins		（不好的情感、性质等的）弥漫，充斥
+blaze	collins		熊熊燃烧
+blaze	collins		大火；烈火
+blaze	collins		照耀；发出（强光）；绽放（光彩）
 bleeding	collins		该死的；讨厌的
 blessing	collins		幸事；福气；好事；福祉
 blessing	collins		支持；赞同；准许
@@ -3359,6 +4126,11 @@ blessing	collins		祈福；祷告；祈祷
 blizzard	collins		大风雪；暴风雪
 blizzard	collins		（指令人反感或恼火的事情）大量，铺天盖地
 blog	collins		博客；部落格；网络日志
+boa constrictor	collins		王蛇，大蟒蛇（主要产于美洲中南部和西印度群岛）
+boarder	collins		住校生；寄宿生
+bond	collins		（情感的）纽带，契合，关系
+bond	collins		与…紧密联系；（使）相互联结；（使）建立亲密关系
+bond	collins		（个人或团体之间的）密切联系
 bone	collins		骨；骨头
 bone	collins		剔除（肉类或鱼）的骨头
 bone	collins		（工具或装饰品）骨制的
@@ -3371,6 +4143,8 @@ border	collins		同border
 bounce	collins		（使）弹起；（使）反弹
 bounce	collins		（体育场地的）弹性，弹力
 bounce	collins		（使）（声或光）反射
+boundary	collins		（土地的）分界线，边界
+boundary	collins		（学科或活动的）界限，边界
 boxing	collins		拳击（运动）
 branch	collins		树枝
 branch	collins		（企业或组织的）分支机构，分部，分店
@@ -3391,6 +4165,9 @@ breathe	collins		呼吸；吸；呼
 breathe	collins		轻声说出
 breathe	collins		吐露；说出
 breathtaking	collins		令人兴奋的；激动人心的；壮观的
+brick	collins		砖；砖料
+brick	collins		患难之交；可靠的朋友
+brick	collins		白费力气；枉费心机
 brief	collins		简短的；短暂的
 brief	collins		（讲话或文章）简短的，简洁的
 brief	collins		简明扼要的
@@ -3414,6 +4191,9 @@ bulb	collins		球茎；鳞茎
 bump	collins		（无意地）碰撞，冲撞
 bump	collins		碰撞；碰撞声
 bump	collins		（碰撞造成的）肿块，鼓包
+bunch	collins		一伙，一群（人）
+bunch	collins		一束（花）
+bunch	collins		一串（香蕉或葡萄）
 burn down	collins		焚毁；（使）烧成平地
 burn up	collins		烧毁；烧光
 burn up	collins		消耗；耗费
@@ -3435,6 +4215,7 @@ button	collins		同button
 cable	collins		电线;电缆
 cable	collins		钢缆;缆绳
 cable	collins		有线电视
+cafeteria	collins		（医院、高校、商场等的）自助餐厅,食堂
 café	collins		小餐馆
 café	collins		街边小餐馆
 calligraphy	collins		书法艺术
@@ -3461,6 +4242,9 @@ canteen	collins		（放置刀、叉、勺子的）餐具盒
 canyon	collins		（陡峭狭长的）峡谷，溪谷
 capable	collins		有…能力的;能够…的
 capable	collins		熟练的;胜任的;有能力的
+capsule	collins		（口服）胶囊
+capsule	collins		（医用或科学研究用的）密封小容器
+capsule	collins		（植物的）蒴果，荚膜，孢蒴
 captain	collins		（陆军或美国空军的）上尉;（海军或英国空军的）上校
 captain	collins		（运动队的）队长
 captain	collins		船长;舰长
@@ -3484,10 +4268,15 @@ carve	collins		切下，割下（肉片）
 cash	collins		现金;现款
 cash	collins		（尤指现成的）资金，钱
 cash	collins		兑现（支票）
+cast	collins		的过去式和过去分词与原形相同
+cast	collins		（戏剧、电影的）全体演员
+cast	collins		挑选（演员）;使…出演（某角色）
 catch up	collins		赶上;追上;跟上
 catch up	collins		赶上，达到（标准、水平等）
 catch up	collins		补做;赶做
+category	collins		种类;类别
 caterpillar	collins		毛虫
+cave	collins		山洞;洞穴
 centimetre	collins		美国英语用
 centimetre	collins		厘米
 certificate	collins		证明;证书
@@ -3504,6 +4293,7 @@ champion	collins		支持；拥护；捍卫
 channel	collins		美国英语用
 channel	collins		电视台;电视频道
 channel	collins		频道;波段
+chaos	collins		混乱;乱糟糟
 chap	collins		的书面缩略
 chap	collins		男人;男孩
 chapter	collins		（书的）章，回，篇
@@ -3530,6 +4320,9 @@ chat	collins		聊天;闲聊
 cheat	collins		作弊;舞弊;弄虚作假
 cheat	collins		作弊者;弄虚作假的人
 cheat	collins		骗取；骗得
+check out	collins		结账退房;结账离开（诊所）;给…办理结账手续
+check out	collins		了解清楚;核实;查实
+check out	collins		经证实是对的;符合要求
 cheek	collins		脸颊;脸蛋儿
 cheek	collins		厚颜无耻；厚脸皮
 cheek	collins		忍气吞声;逆来顺受
@@ -3544,9 +4337,16 @@ chemical	collins		化学品;化合物;化学制品
 chemist	collins		（兼卖化妆品和某些日用品的）药店
 chemist	collins		药剂师
 chemist	collins		美国英语用
+cherish	collins		怀有，抱有（希望）;怀念（过去）
+cherish	collins		珍爱;珍惜;疼爱
+cherish	collins		珍视，维护，捍卫（权利、特权或原则）
+chew	collins		咀嚼;嚼（碎）
+chew	collins		嚼（口香糖、烟草）
+chew	collins		（因为紧张）咬（嘴唇、指甲）
 chief	collins		（组织机构的）负责人，头儿，首领
 chief	collins		酋长;部落首领
 chief	collins		（用于职位头衔）主管的，首席的
+childhood	collins		童年;幼年时代
 chilli	collins		辣椒
 chilli	collins		同 chilli con carne
 china	collins		瓷;瓷料
@@ -3560,29 +4360,49 @@ circus	collins		马戏；马戏（团）表演
 circus	collins		闹哄哄的人群;架势很大的活动
 citizen	collins		公民;国民
 citizen	collins		城镇居民;市民
+civil	collins		公民的;国民的;国内的
+civil	collins		民用的;平民的;非军事的
+civil	collins		政府的；国家的;世俗的;非宗教的
+civilian	collins		平民;老百姓
+civilian	collins		民用的;平民的;非军用的
+civil war	collins		内战
 claim	collins		声称;断言
 claim	collins		声称（负有责任或享有功劳）
 claim	collins		索取，索要（有权拥有的东西）
 clap	collins		鼓掌;拍手;拍巴掌
 clap	collins		快速而有力地放置
 clap	collins		轻拍（背或肩膀）
+clarify	collins		阐明;阐释;说明
 classic	collins		典型的
 classic	collins		（电影、著作、音乐）经典的，典范的，最优秀的
 classic	collins		文学经典;名著;杰作
+clay	collins		黏土;陶土
+clay	collins		红土网球场;沙地网球场
+clay	collins		（受人崇仰的人的）不为人知的严重缺点（或缺陷）
 click	collins		（使）发出咔嗒声
 click	collins		（用鼠标）点击
 click	collins		豁然开朗;突然醒悟
 climate	collins		气候
 climate	collins		氛围；形势;局势;状况
+clinic	collins		诊所
 cloth	collins		（尤用于制衣的）布，织物，布料
 cloth	collins		（用于特定用途的）布
 cloth	collins		（统称）牧师，神父
 clown	collins		（马戏团的）小丑
 clown	collins		扮小丑，装傻，作蠢相（逗人发笑）
 clown	collins		和 clown about 同 clown
+coexist	collins		同时存在;共存
+collaborate	collins		合作，协作（尤指著书或做研究）
+collaborate	collins		通（敌）;勾结（敌人）
+collapse	collins		倒塌;塌下
+collapse	collins		（体系或机构）崩溃，瓦解，突然失败
+collapse	collins		（因生病或虚弱）突然倒下，昏倒
 collection	collins		（一批）收藏品，收集物
 collection	collins		（故事、诗歌或文章的）集子，作品集
 collection	collins		一堆，一群（东西）
+combat	collins		名词读作 /'kɒm-bæt/。动词读作 /kəm'bæt/
+combat	collins		战斗
+combat	collins		斗争;格斗
 combine	collins		动词读作 /kəm'baɪn/。名词读作 /'kɒmbaɪn/
 combine	collins		（使）结合;（使）组合;（使）综合
 combine	collins		（使）合并;（使）综合
@@ -3599,15 +4419,38 @@ come up with	collins		设法拿出（所需钱款）
 comfort	collins		舒适;舒服
 comfort	collins		舒适的生活方式;安逸
 comfort	collins		安慰;慰藉
+comic	collins		滑稽的;好笑的
+comic	collins		喜剧的
+comic	collins		喜剧演员
 comment	collins		发表意见;作出评论
 comment	collins		评论;意见
 comment	collins		（通常是不好的事的）体现，写照
+commit	collins		犯（罪）;做（坏事）
+commit	collins		自杀
+commit	collins		拨出，调配（资金、资源等）
+commitment	collins		信奉;忠诚
+commitment	collins		承诺;责任;义务
+commitment	collins		承诺;许诺
 committee	collins		委员会
 common sense	collins		常识;直觉判断力
+communist	collins		共产主义者
+communist	collins		共产主义的
+commute	collins		（经很远的路程）上下班往返;通勤
+commute	collins		上下班路程
+commute	collins		减轻（刑罚）
 companionship	collins		友谊;交往;伴侣关系
+comparison	collins		比较;对照
+comparison	collins		比拟;比喻
+comparison	collins		与…相比;与…比较而言
 compass	collins		指南针;罗盘
 compass	collins		圆规
 compass	collins		界限;范围
+compensate	collins		赔偿;补偿
+compensate	collins		弥补;补偿
+compensate	collins		抵消
+compete	collins		竞争
+compete	collins		（与…）争夺（以获取）
+compete	collins		参加（比赛）
 competition	collins		竞争;角逐
 competition	collins		竞争对手
 competition	collins		（商业）竞争
@@ -3615,11 +4458,18 @@ complain	collins		抱怨;发牢骚
 complain	collins		诉说有…病痛;主诉
 complexity	collins		复杂性;错综复杂
 complicated	collins		复杂的;难懂的;难处理的
+component	collins		组成部分;成分
+component	collins		组成的;构成的
 compose	collins		组成;构成
 compose	collins		谱写（乐曲）;作（曲）
 compose	collins		创作，写（信、诗或演讲稿）
 composer	collins		（尤指古典音乐）作曲家
 compute	collins		计算
+comrade	collins		（尤指共患难的）朋友
+comrade	collins		同志（社会主义者或共产主义者之间的称呼，尤其在会议中）
+conceive	collins		想象;相信
+conceive	collins		认为
+conceive	collins		构思;设想;想出
 concentrate	collins		全神贯注;集中（心思）
 concentrate	collins		使集中;使汇集
 concentrate	collins		浓缩液;浓缩物
@@ -3631,9 +4481,13 @@ concerned	collins		认为重要的;关注的
 conclude	collins		推断出;推论出;断定
 conclude	collins		结束（讲话）;总结
 conclude	collins		结束;终止
+conclusion	collins		结论;推论
+conclusion	collins		结束;末尾
+conclusion	collins		缔结;签订
 conduct	collins		动词读作 /kən'dʌkt/，名词读作 /'kɒndʌkt/
 conduct	collins		进行;组织;实施
 conduct	collins		（任务或活动的）组织方式，实施办法
+confederate	collins		（秘密活动的）同伙，同党，同谋
 confident	collins		坚信的;有信心的
 confident	collins		自信的;充满信心的
 confident	collins		肯定的;有把握的
@@ -3644,7 +4498,17 @@ conflict	collins		名词读作 /'kɒnflɪkt/。动词读作 /kən'flɪkt/
 conflict	collins		争执;争论;分歧
 conflict	collins		矛盾心理；内心冲突
 confusing	collins		令人困惑的;费解的；混乱的
+consecrate	collins		为…祝圣;使圣化
+consequence	collins		结果;后果；影响
+consequence	collins		结果;因此
+consequence	collins		重要的;有价值的
+conservation	collins		（对环境的）保护
+conservation	collins		（对文物或艺术品的） 保护
+conservation	collins		节约;防止浪费
 conservationist	collins		环境保护工作者
+considerate	collins		替人着想的;体贴的
+consist	collins		由…组成;由…构成
+consist	collins		在于;存在于
 construction	collins		（房屋、工厂、道路、桥梁等的）建筑，建造
 construction	collins		（车辆、机器等的）制造，建造
 construction	collins		（体系等的）构建，创建
@@ -3652,12 +4516,17 @@ consume	collins		吃;喝;饮用
 consume	collins		消耗，耗费（燃料、能源或时间）
 consume	collins		（火）烧毁，吞没，吞噬
 consumer	collins		消费者;顾客;客户
+consumption	collins		（燃料、自然资源的）消耗量，消费量
+consumption	collins		吃;喝;饮用
+consumption	collins		消费
 contact	collins		（尤指经常性的）联系，联络
 contact	collins		保持联系;有联系
 contact	collins		联系;联络
 contain	collins		装有;容纳
 contain	collins		包含;含有
 contain	collins		（著作、讲话或电影中）包括，包含
+container	collins		容器
+container	collins		集装箱;货柜
 contemporary	collins		当代的;现代的
 contemporary	collins		同时发生的;同时期的;同时代的
 contemporary	collins		同时期的人;同时代的人
@@ -3684,11 +4553,15 @@ contribution	collins		稿件;投稿
 convenient	collins		方便的;便利的
 convenient	collins		附近的;方便到达的;近便的
 convenient	collins		（时间）方便的，合适的，合宜的
+convincing	collins		令人信服的;使人心悦诚服的;有说服力的
 core	collins		果心;核儿
 core	collins		去掉…的果心;给（水果）去核
 core	collins		（物体、建筑物或城市的）中心部分
 correspond	collins		相类似;相关;相对应
 correspond	collins		（与…）通信
+costume	collins		（演员或表演者的）戏服，表演服装
+costume	collins		（某历史时期或某国的）服装，装束
+costume	collins		（戏剧）古装的
 cotton	collins		棉布
 cotton	collins		棉;棉花;棉株
 cotton	collins		棉线;棉纱
@@ -3713,10 +4586,13 @@ credit	collins		赊购;赊欠
 credit	collins		结余;存款
 credit	collins		（给账户）存（钱）;把…记入贷方
 credit card	collins		信用卡
+crime	collins		犯罪活动;罪行
+crime	collins		罪过;严重错误
 criminal	collins		罪犯
 criminal	collins		犯罪的;犯法的
 criminal	collins		罪过的;严重错误的
 crisis	collins		危机;危急关头
+criterion	collins		（判定的）标准，准则
 criticism	collins		批评;批判;指责
 criticism	collins		（对书、戏剧等的）评论
 crocodile	collins		鳄鱼
@@ -3730,6 +4606,7 @@ crouch	collins		俯身接近
 crowd	collins		人群;观众
 crowd	collins		（志趣相投或工作相同的）一伙人，一帮人
 crowd	collins		聚集在…周围;在…聚拢
+crucial	collins		至关重要的;关键性的
 cruel	collins		美国英语用
 cruel	collins		残酷的;冷酷的;残忍的;残暴的
 cruel	collins		（处境或事件）引起痛苦的，残酷的
@@ -3739,6 +4616,7 @@ cucumber	collins		（尤指意料之外地）非常冷静，泰然自若
 cuisine	collins		（一国或一地区的）烹饪，风味
 cuisine	collins		（饭店中的）饭菜，菜肴
 cuisine	collins		烹饪艺术;烹饪职业
+culture shock	collins		文化冲击，文化休克（指初到异国时的焦虑、孤独和困惑感）
 cure	collins		治愈，治好（疾病或创伤）
 cure	collins		治好，治愈（病人）;使恢复健康
 cure	collins		药;药物;疗法
@@ -3767,6 +4645,7 @@ dawn	collins		开端;起始阶段
 dawn	collins		初现;出现;开始形成
 dazzling	collins		辉煌的;灿烂的;艳丽的;动人的
 dazzling	collins		（光）炫目的，耀眼的
+deadline	collins		最后期限;截止时间
 deal with	collins		处理;应付;与…打交道
 deal with	collins		克制（不快情感）;冷静面对（感情上困难的局面）
 deal with	collins		论述;讨论;涉及
@@ -3779,6 +4658,7 @@ debate	collins		（与…）辩论，争论，讨论
 debt	collins		债务;欠款
 debt	collins		负债（状态）
 debt	collins		（表示感激）我欠你个人情/我受你的恩惠
+decade	collins		十年，十年期（尤指一个年代）
 deceive	collins		欺骗;诓骗
 deceive	collins		欺骗，蒙骗（自己）
 deceive	collins		误导;蒙蔽
@@ -3794,6 +4674,9 @@ decorate	collins		美化
 decoration	collins		（室内的）装饰，装潢
 decoration	collins		装饰（的特定方面）
 decoration	collins		（彩纸、气球等）装饰品，点缀物
+decrease	collins		动词读作 /dɪ'kriːs/。名词读作 /'diːkriːs/
+decrease	collins		（使）减少;（使）减小;（使）降低
+decrease	collins		减少;减小;降低
 dedicate	collins		献（身）;投（身）;致力
 dedicate	collins		把（书、戏剧、音乐作品等）献（给）
 dedicate	collins		为（建筑物或教堂）举行奉献（或落成）典礼
@@ -3821,6 +4704,12 @@ deliver	collins		托付;交托
 demonstrate	collins		证明;论证;表明;说明
 demonstrate	collins		显示;表露
 demonstrate	collins		示威;进行示威游行（或集会）
+departure	collins		离开;启程;动身;出发
+departure	collins		辞职;离职;（从某组织的）脱离
+departure	collins		违背;背离
+deposit	collins		订金;保证金
+deposit	collins		（租赁的）押金
+deposit	collins		（尤指定期）存款
 depth	collins		（从上到下的）深（度）
 depth	collins		（从前到后的）深（度）；纵深
 depth	collins		（感情的）深厚，深切
@@ -3858,11 +4747,18 @@ detect	collins		觉察;发觉
 determine	collins		是…的决定因素
 determine	collins		确定;查明
 determine	collins		决定;敲定
+detox	collins		脱瘾治疗;戒毒;戒酒
+detox	collins		（身体的）解毒，排毒
+detox	collins		（使）脱瘾;（使）戒毒;（使）戒酒
+detract	collins		减损;诋毁;贬低
 device	collins		装置;设备;器具;仪器
 device	collins		手段;策略;方法;技巧
 device	collins		听任…自便;让…自行发展;不去管
 devote	collins		献（身）；奉献，投入（时间、精力等）
 devote	collins		将（文章或讲话的某一部分）专用（于）
+devotion	collins		深爱;挚爱;仰慕
+devotion	collins		献身;奉献
+devotion	collins		（对宗教的）虔诚
 diagram	collins		美国英语用
 diagram	collins		图表;简图;示意图
 diagram	collins		绘制…的示意图;用图表表示（或说明）
@@ -3873,6 +4769,11 @@ diet	collins		（医生指定的）特别饮食，规定饮食
 diet	collins		（为减轻体重的）限制饮食，节食
 differ	collins		相异;有区别;不同
 differ	collins		有分歧;持不同看法
+digest	collins		动词读作/daɪ'dʒest/。名词读作/'daɪdʒest/
+digest	collins		消化
+digest	collins		理解;领会;领悟
+digestion	collins		消化
+digestion	collins		消化系统
 digital	collins		数字的;数码的
 digital	collins		（钟表等）数字（显示）的
 dine	collins		进餐;用餐;吃饭
@@ -3896,10 +4797,15 @@ disease	collins		（尤指社会某一群体的）弊病，积习，恶习
 disgrace	collins		丢脸;耻辱;不光彩
 disgrace	collins		丢脸的事;不名誉的事
 disgrace	collins		让人蒙羞的人
+disheartened	collins		灰心的;失望的;气馁的
+disinfect	collins		为…消毒（或杀菌）
 display	collins		展示;展览;陈列
 display	collins		展现;展示
 display	collins		显示，显露，表现（特性或情感）
 disqualify	collins		（通常因做错事而）使无资格，取消…的资格
+dissolve	collins		（使）溶解
+dissolve	collins		解散（团体或机构）
+dissolve	collins		解散（议会）
 distance	collins		距离;间距
 distance	collins		遥远;间隔
 distance	collins		远程的;函授的
@@ -3912,12 +4818,18 @@ distinct	collins		确定无疑的;确切的;清楚的
 distinguish	collins		区分;辨别;分清
 distinguish	collins		（特质或特征）使有别于
 distinguish	collins		看出;听出;辨别出
+distract	collins		分散（注意力）;使分心
+district	collins		地区;区域
+district	collins		行政区;辖区;管区
 disturb	collins		打扰;干扰;妨碍
 disturb	collins		使焦虑;使不安;使烦恼
 disturb	collins		搅乱;弄乱;搞乱
 dive	collins		美国英语中过去式有时用 dove,读作 /dəʊv/
 dive	collins		美国英语中过去式有时用
 dive	collins		跳水
+division	collins		分开;划分;分隔
+division	collins		分配;分派
+division	collins		（算术中的）除法
 documentary	collins		（电视、广播等）纪实节目;纪录片
 documentary	collins		（证据）有文件记录的，来源于文件的，书面的
 dolphin	collins		海豚
@@ -3946,10 +4858,18 @@ dread	collins		非常担心;极为害怕
 dread	collins		忧虑;恐惧
 dread	collins		可怕的;令人畏惧的
 drinking fountain	collins		（设在街头、公园、学校等的）喷水式饮水器
+drop by	collins		顺道拜访;造访
+drop in	collins		顺道拜访;突然拜访
+drop in	collins		形容词（中心、服务）免费提供信息和帮助的
 drought	collins		久旱;旱灾
 drug	collins		药;药物;药品
 drug	collins		毒品
 drug	collins		将…麻醉;给…服麻醉剂
+dust	collins		尘土;沙尘
+dust	collins		灰尘
+dust	collins		粉末;细末
+dusty	collins		（通常指因为少雨而）布满灰尘的,满是尘土的
+dusty	collins		（房子、物件等）覆有灰尘的,尘封的
 dutch	collins		荷兰的;荷兰语的;荷兰人的
 dutch	collins		荷兰人
 dutch	collins		荷兰语
@@ -3967,6 +4887,11 @@ eagle	collins		锐利的目光;敏锐的观察力
 earn	collins		赚取;挣得
 earn	collins		盈（利）;生（利）
 earn	collins		赢得，博得（赞扬等）
+ebola	collins		埃博拉病毒
+ecology	collins		生态学
+ecology	collins		生态（环境）；生态系统
+economic	collins		经济的;经济上的
+economic	collins		有利可图的;赚钱的
 economy	collins		（国家或地区的）经济，经济体制
 economy	collins		经济情况;经济状况
 economy	collins		节约;节俭
@@ -3976,6 +4901,9 @@ edge	collins		缓慢地移动;挪动
 editor	collins		（报纸或杂志的）主编
 editor	collins		（报纸或杂志专栏的）编辑，主笔
 editor	collins		编辑;校订者
+educator	collins		教育工作者;教师
+educator	collins		教育家;教育学家
+educator	collins		英国英语用
 effect	collins		影响;效果;结果
 effect	collins		（刻意制造的）效果，印象
 effect	collins		所有物;财产;遗物
@@ -3987,9 +4915,14 @@ effort	collins		吃力;费力
 effort	collins		（为达到某一目的的）有组织的行动，一系列活动
 eggplant	collins		茄子
 eggplant	collins		英国英语用
+elderly	collins		年长的;上年纪的
+elderly	collins		年长者;上年纪的人
+elderly	collins		老式的;老掉牙的
 elect	collins		选举;推选
 elect	collins		选择，决定（做）
 elect	collins		已当选但未就任的;候任的
+election	collins		选举；推举
+election	collins		当选；选举获胜
 electricity	collins		电;电力
 elegant	collins		（人或物）典雅的，雅致的，优美的
 elegant	collins		（文字、想法、计划等）简洁的，简练的，巧妙的
@@ -3998,6 +4931,10 @@ element	collins		要素；基本部分
 element	collins		（社会或组织内部具有相同目标、信仰或习惯的）一群人，一组人，分子
 elevator	collins		电梯
 elevator	collins		英国英语用
+eliminate	collins		消除，剔除，根除（尤指不需要之物）
+eliminate	collins		（在竞赛中）淘汰
+eliminate	collins		消灭;干掉
+elsewhere	collins		在别处;去别处
 embarrassed	collins		窘迫的;惭愧的;尴尬的
 embarrassment	collins		尴尬;难堪;窘迫
 embarrassment	collins		麻烦;难题;难堪的事
@@ -4014,6 +4951,9 @@ emergency	collins		（设备、供应品等）救急用的，应急的
 emission	collins		散发;释放;放射
 emotion	collins		情感;情绪
 emotion	collins		（与理性相对的）感性
+emotional	collins		情感上的;情绪上的
+emotional	collins		激起强烈感情的;激动人心的
+emotional	collins		情绪激动的;（尤指）愤怒的
 emotive	collins		引起强烈情感的;令人情绪激动的
 emperor	collins		皇帝;君主
 employer	collins		雇主;雇用者
@@ -4026,6 +4966,8 @@ encounter	collins		偶遇;邂逅;（重要的）相逢
 end up	collins		（通常指意外地）最终到达
 end up	collins		最终；结果；到头来
 endurance	collins		耐力;忍耐力
+endure	collins		忍耐;忍受
+endure	collins		持续;持久
 energetic	collins		充满活力的;精力充沛的;积极主动的
 energetic	collins		（人）精力旺盛的;（活动）剧烈的，费力气的
 energy	collins		力气;力量
@@ -4057,7 +4999,13 @@ epic	collins		壮丽的;宏大的
 episode	collins		插曲;事件;时期
 episode	collins		（广播剧或电视剧的）一集;（杂志连载故事的）一节
 episode	collins		患病期;（病症的）发作期
+equip	collins		装备;配备
+equip	collins		（尤指通过教育）使做好准备，使有能力，使有资格
 equipment	collins		设备;装备
+era	collins		时代；年代；时期
+erosion	collins		（气候等的）侵蚀，腐蚀
+erosion	collins		（权威、权利、信心等的）逐渐丧失，削弱
+erosion	collins		（支持的）减少;（价值的）降低;（货币的）贬值
 error	collins		错误;差错
 error	collins		错误地；失误地
 error	collins		（认识到）错误;（意识到）失误
@@ -4076,12 +5024,18 @@ essential	collins		基本的;本质的；根本的
 establish	collins		建立;创立;设立；制定
 establish	collins		建立，开始（联系）
 establish	collins		确定;查实;证实
+estimate	collins		动词读作 /'estɪmeɪt/，名词读作 /'estɪmət/
+estimate	collins		估算;估价
+estimate	collins		评价;评估;判断
 eve	collins		前夕;前一天；前一段时间
 event	collins		事件;（尤指）特殊事件，重大事件
 event	collins		（社交聚会、体育比赛等有计划、有组织的）活动
 event	collins		（体育比赛等的）比赛项目
 eventually	collins		最终;终于
 eventually	collins		最后;结果
+evidence	collins		证据;佐证；根据
+evidence	collins		（法庭上的）证据，证物，证词
+evidence	collins		（在法庭上）提供证据，作证
 evolution	collins		进化
 evolution	collins		演变;演化;演进;发展
 evolve	collins		进化；演变
@@ -4103,6 +5057,8 @@ exist	collins		（尤指在逆境中）生存，生活
 exit	collins		出口；通道
 exit	collins		（高速路、公路等的）出口，换道口
 exit	collins		离开;离去
+expand	collins		扩充;扩大;增加
+expand	collins		扩大；发展；扩展
 expectation	collins		期待;期望；预期
 expectation	collins		期望;希望
 experiment	collins		名词读作 /ɪk'sperɪmənt/。动词读作 /ɪk'sperɪment/
@@ -4111,18 +5067,30 @@ experiment	collins		（用…）做实验
 expert	collins		行家;专家
 expert	collins		技术娴熟的;熟练的;在行的
 expert	collins		行家的;内行的
+explode	collins		（使）爆炸；引爆
+explode	collins		（感情）爆发；迸发
+explode	collins		激增;骤增
 explore	collins		在…探险;探测;勘察;考察
 explore	collins		探讨，研究（观点或建议）
 explore	collins		勘探
 explosive	collins		炸药;爆炸物
 explosive	collins		会爆炸的;能引起爆炸的
 explosive	collins		（增长）爆炸性的，迅猛的
+expose	collins		揭露;
+expose	collins		使暴露;使显露
+expose	collins		揭发;揭露
+exposure	collins		暴露;接触
+exposure	collins		（身体）受冻
+exposure	collins		曝光;揭发;揭露
 extend	collins		延伸;伸展
 extend	collins		伸出;凸出
 extend	collins		持续;延续
 extent	collins		程度;地步
 extent	collins		范围;面积;大小
 extent	collins		在很大程度上/ 在某种程度上/在一定程度上
+exterior	collins		外观;外部
+exterior	collins		（尤指与实际性格相差甚远的）外表，外貌，外在
+exterior	collins		外面的;外部的
 extinction	collins		（物种的）灭绝
 extinction	collins		消亡;消灭;不复存在
 extra	collins		额外的;外加的
@@ -4132,6 +5100,9 @@ extraordinary	collins		非凡的;优秀的;出色的
 extraordinary	collins		非常奇特的;令人惊奇的
 extraordinary	collins		（会议）特别的
 extremely	collins		（用于形容词和副词前）非常，极其
+facial	collins		面部的;脸上的
+facial	collins		面部护理;美容
+facilitate	collins		促进;使便利
 facility	collins		设备;设施
 facility	collins		（组织提供的）附加服务，特色服务;（机器的）功能
 facility	collins		天资;才能;天赋
@@ -4180,6 +5151,9 @@ fiction	collins		小说
 fiction	collins		虚构;杜撰;编造
 fiction	collins		虚构之事;幻想
 fictional	collins		虚构的;非真实的
+fierce	collins		凶猛的;狂怒的
+fierce	collins		（感情或行动）激烈的，狂热的
+fierce	collins		极度的;巨大的;强烈的
 figure	collins		数字;（尤指）统计数字
 figure	collins		到 9 的数字符号，数目字
 figure	collins		位数
@@ -4193,9 +5167,13 @@ finch	collins		雀科鸣鸟
 fingertip	collins		指尖
 fingertip	collins		近在手边;随时可用
 finish line	collins		终点线
+firefighter	collins		消防队员;救火队员
 firework	collins		焰火;烟花
 firework	collins		焰火表演;焰火晚会
 firework	collins		精彩难忘的演出（或作品）
+fixture	collins		（房间等建筑物内的）固定装置，固定设施
+fixture	collins		（定期举行的）体育活动，体育赛事
+fixture	collins		（…的）常客;（…的）固定事物
 flash	collins		闪耀;闪光
 flash	collins		（使）闪光,（使）闪耀;（尤指）频闪
 flash	collins		突发;忽然的一阵
@@ -4219,6 +5197,11 @@ float	collins		浮体;浮板;救生圈
 flood	collins		洪水;水灾
 flood	collins		淹没;使充满水
 flood	collins		（尤指暴雨后河水）泛滥
+floral	collins		有花形图案的;绘有花的
+floral	collins		由花组成的;有鲜花装饰的
+flourish	collins		繁荣;兴盛;兴旺
+flourish	collins		（植物或动物）长势好，茁壮成长
+flourish	collins		挥动，挥舞（以引起注意）
 flow chart	collins		流程图;作业图
 focus	collins		亦拼作focusses, focussing, focussed。复数形式可以是 foci 或者 focuses
 focus	collins		集中（注意力）;关注
@@ -4261,6 +5244,7 @@ forum	collins		（古罗马城镇中讨论商业和政治问题的）广场
 forward	collins		朝前;向前
 forward	collins		靠近前面;在前面
 forward	collins		（尤指在轮船或飞机上）靠近…前面的，在…前面的
+fossil	collins		化石
 found	collins		建立;成立;创立
 found	collins		建成;兴建
 foundation	collins		基础;根基
@@ -4269,6 +5253,9 @@ foundation	collins		基金会
 fountain	collins		喷泉;喷水池
 fountain	collins		喷射;喷涌
 fountain	collins		源泉;根源;来源
+fox	collins		狐狸
+fox	collins		难住;使困惑
+fox	collins		老狐狸;狡猾的人
 frank	collins		坦白的;直率的;坦诚的
 frank	collins		（在信封或邮包上）盖邮资已付戳记，盖免费邮戳
 frank	collins		（尤用于观点可能令人不悦时）老实讲，坦白说
@@ -4286,6 +5273,9 @@ frog	collins		蛙;蛙类动物
 frog	collins		法国佬（可能具冒犯意味）
 frost	collins		霜;霜冻;严寒天气
 frost	collins		冰点以下…度;零下…度
+fuel	collins		美国英语用
+fuel	collins		燃料
+fuel	collins		刺激;使变得更糟;使加剧
 function	collins		功能;作用;职责
 function	collins		工作;运转;运行
 function	collins		发挥功能;起作用;行使职责
@@ -4294,6 +5284,8 @@ fund	collins		（某一特定的）基金，专款
 fund	collins		资助;为…提供资金
 fungal	collins		真菌引起的;真菌的;真菌构成的
 fungus	collins		真菌
+furniture	collins		家具
+furniture	collins		被认作当然的人（或事物）;习以为常的人（或事物）
 further	collins		进一步地;在更大程度上;在更大范围内
 further	collins		（发展中）进一步地，向前推进地
 further	collins		（讨论中）进一步地，更极端地，更彻底地
@@ -4309,6 +5301,9 @@ gallop	collins		骑马奔驰
 gap	collins		缝隙；缺口；豁口；裂口
 gap	collins		（时间上的）间断，间隔，间隙
 gap	collins		漏洞；空白；缺口
+garbage	collins		垃圾；（尤指）厨房垃圾
+garbage	collins		废话；无聊话
+garlic	collins		蒜；大蒜
 gas	collins		为名词的复数形式，gasses为动词的第三人称单数形式
 gas	collins		气体燃料；天然气；煤气
 gas	collins		气体
@@ -4333,6 +5328,9 @@ gentle	collins		（天气）温和的； （尤指风）和煦的，微弱的
 genuine	collins		真正的；非伪造的；名副其实的
 genuine	collins		真挚的；真诚的；诚挚的
 genuine	collins		真诚的；诚实可靠的；诚恳的
+gesture	collins		手势；姿势；示意动作
+gesture	collins		（表明态度或意图的）姿态，表示
+gesture	collins		打手势；用手势表示；用动作示意
 get across	collins		（使）被理解；把…讲清楚
 giant	collins		巨大的；特大的；极其重要的
 giant	collins		大公司；大企业；大国
@@ -4348,6 +5346,7 @@ goal	collins		目标；目的
 goat	collins		山羊
 go back	collins		追溯到；回溯到
 go back	collins		回到（过去）；回顾
+golf	collins		高尔夫球运动
 goods	collins		货物；商品
 goods	collins		私人财产；动产
 goods	collins		不负众望；达到要求
@@ -4358,6 +5357,7 @@ grab	collins		引起…的注意；吸引
 graceful	collins		优美的;优雅的
 graceful	collins		优美的；动人的；雅致的
 graceful	collins		优雅的；得体的；有风度的
+gradual	collins		逐渐的；逐步的
 gradually	collins		逐渐地；逐步地
 graduate	collins		名词读作/'grædʒuət/，动词读作 /'grædʒueɪt/
 graduate	collins		（英国的）大学毕业生，学士学位获得者
@@ -4373,6 +5373,7 @@ gravity	collins		重力；地球引力
 gravity	collins		（事态的）严重性，重大
 gravity	collins		（言谈举止的）庄重，严肃
 gravy	collins		肉汁；肉卤
+greedy	collins		贪婪的；贪心的；贪吃的
 greek	collins		希腊的
 greek	collins		希腊人
 greek	collins		希腊语
@@ -4381,6 +5382,8 @@ greenhouse	collins		温室效应的；引起温室效应的
 greet	collins		同…打招呼;向…问好；欢迎；迎接
 greet	collins		对…作出反应；回应
 greet	collins		呈现在…面前；映入…眼帘；最先被…感觉到
+greeting	collins		问候；招呼；致意
+greeting	collins		（旧时的）祝词，贺词，问候语
 grief	collins		悲伤；悲痛
 grief	collins		（事情）失败；（人）受挫，遭到不幸
 grief	collins		（表示惊奇或震惊）哎呀，天哪
@@ -4398,6 +5401,10 @@ guy	collins		（美国英语）伙计们，兄弟们，姐妹们
 guy	collins		同guy rope
 gym	collins		健身所；健身房；体育馆
 gym	collins		健身；（尤指学校的）体育活动
+habitat	collins		（动植物的）生境，栖生地，产地
+halfway	collins		（空间上）在中间，在中途
+halfway	collins		（时间）到一半;（事情）进行到中途
+halfway	collins		对…作部分让步;与…妥协
 ham	collins		火腿
 ham	collins		无线电爱好者；“火腿”
 ham	collins		蹩脚演员;表演过火的演员
@@ -4408,6 +5415,9 @@ handwritten	collins		手写的;手书的
 harm	collins		（通常为故意地）伤害，危害
 harm	collins		（通常为故意的）伤害，危害
 harm	collins		破坏;损害;对…产生不利影响
+harmonious	collins		（关系、协定、讨论）融洽的，和睦的，友好的
+harmonious	collins		（各组成部分）和谐的，协调的
+harmonious	collins		（音调）和谐的，悦耳的
 harmony	collins		（人际关系的）融洽，和睦
 harmony	collins		和声;和谐悦耳的音调
 harmony	collins		（各组成部分的）协调，和谐，调和
@@ -4417,11 +5427,17 @@ harvest	collins		获取;收获
 haunt	collins		（不愉快的事）萦绕在心头，缠绕
 haunt	collins		长期困扰
 haunt	collins		常去的地方
+headline	collins		（尤指报纸头版的）标题，大字标题
+headline	collins		（广播或电视里的）新闻提要，简明新闻
+headline	collins		标题为
+headphones	collins		（头戴式）耳机
 health care	collins		医疗保健
 helicopter	collins		直升机
 helmet	collins		头盔;防护帽
 help out	collins		帮助…做事;借钱给…
 herb	collins		（调味或药用的）芳草;香草;药草
+herbal	collins		芳草的;香草的;药草的
+herbal	collins		（草本）植物志;药草书
 heritage	collins		（国家的）遗产，传统
 hesitate	collins		犹豫;迟疑;踌躇
 hesitate	collins		（因有顾虑而）不愿意（做某事）
@@ -4433,6 +5449,7 @@ highway	collins		（尤指城市间的）公路
 hike	collins		远足;（尤指）徒步旅行
 hike	collins		远足;徒步旅行
 hike	collins		（价格、比率、税率或数量的）突然上涨,大幅上升
+hiker	collins		远足者;徒步旅行者
 hint	collins		暗示
 hint	collins		领会暗示
 hint	collins		暗示;示意
@@ -4452,8 +5469,17 @@ horrible	collins		极严重的
 host	collins		（举办聚会等的）主人，东道主
 host	collins		作为主人组织，做东举办（聚会等）
 host	collins		（某项活动的）主办国（或城市、机构）
+hostile	collins		敌对的;不赞成的
+hostile	collins		怀有敌意的;不友善的
+hostile	collins		（情况、形势等）不利的，恶劣的，造成阻碍的
+household	collins		家庭;一家人;同住一幢房子的人
+household	collins		家;家务
+household	collins		家喻户晓的;众人皆知的
 human nature	collins		人性;人的本性
 human race	collins		同 mankind
+humble	collins		谦逊的;谦虚的;谦卑的
+humble	collins		（社会地位）低下的，卑贱的
+humble	collins		粗陋的;简陋的;不起眼的
 humour	collins		美国英语用
 humour	collins		幽默的谈吐;笑话
 humour	collins		幽默;诙谐;滑稽
@@ -4500,6 +5526,10 @@ impressive	collins		给人深刻印象的;不俗的;了不起的
 improve	collins		改进;改善;增进
 improve	collins		提高;（使）变得更熟练
 improve	collins		康复;健康好转
+incident	collins		事件;事故
+inclusive	collins		包括一切费用在内的;包含（邮费和包装费）的
+inclusive	collins		首末项包括在内的;包括一切项目在内的
+inclusive	collins		包容性强的;各种人都有的
 incredible	collins		妙极的;惹人喜爱的;了不起的
 incredible	collins		不可思议的;难以置信的
 incredible	collins		惊人的
@@ -4516,8 +5546,14 @@ indigenous	collins		当地的;本土的;土生土长的
 individual	collins		个别的;单独的
 individual	collins		个体;个人
 individual	collins		独特的;有个性的
+indoors	collins		在室内;在屋里
 inequality	collins		（社会地位、财富、机会等）不平等，不均等
 infection	collins		传染病;感染
+infectious	collins		传染的;传染性的
+infectious	collins		有感染力的;易传播的
+infer	collins		推断;推定
+infer	collins		暗示,暗指,意味着（许多人认为此用法不正确）
+influential	collins		有影响力的;有权势的
 inform	collins		通知;告知
 inform	collins		告发;检举
 inform	collins		赋（思想或特质）于;渗透入
@@ -4526,9 +5562,13 @@ informal	collins		（场合等）非正式的,随意的
 informal	collins		（衣服）非正式场合穿的,休闲的
 ingredient	collins		成分;（烹调的）原料
 ingredient	collins		要素;因素
+inhabitant	collins		居民
 initial	collins		美国英语用
 initial	collins		开始的;最初的
 initial	collins		（姓名的）首字母（例如 Michael Dennis Stocks 的首字母缩写为 M.D.S.）
+initiative	collins		积极的行动;倡议
+initiative	collins		主动权
+initiative	collins		主动性;积极性;进取心
 injure	collins		伤害;使受伤
 injury	collins		伤害;损伤
 injury	collins		（感情、名誉上的）伤害,损害
@@ -4555,6 +5595,9 @@ instance	collins		首先;第一步
 institution	collins		（大学、教会、银行等）（大型）机构
 institution	collins		（精神病院、孤儿院等）社会收容机构
 institution	collins		习俗;制度
+integral	collins		基本的;构成整体所必需的
+integrity	collins		正直;诚实
+integrity	collins		完整;完全;完善
 intelligent	collins		聪颖的;有才智的;有灵性的
 intelligent	collins		能思维的;智能的
 intend	collins		想要;打算;计划
@@ -4563,6 +5606,8 @@ intend	collins		意指;意思是
 intense	collins		强烈的;剧烈的;极度的
 intense	collins		认真的;集中的;紧张的
 intense	collins		（目光）有穿透力的，洞悉一切的
+intention	collins		意图;目的;打算
+intention	collins		不想/很想;不打算/一心打算
 interact	collins		相互交流;相互沟通
 interact	collins		（人与计算机或计算机与其他机器之间）交互作用，互动
 interact	collins		相互作用;相互影响
@@ -4570,6 +5615,13 @@ internal	collins		国内的;内政的;（组织）内部的
 internal	collins		体内的;（物体或场所）内部的
 interpret	collins		解释;说明;阐释
 interpret	collins		口译
+intervention	collins		干涉;干预
+invasion	collins		武装入侵;侵略
+invasion	collins		（令人不快的或难以对付的人或事物的）大批进入，涌入
+invasion	collins		侵扰;干扰
+invest	collins		投资
+invest	collins		出资;资助
+invest	collins		购买;买进
 investigate	collins		调查;审查
 involve	collins		需要;包含
 involve	collins		牵涉;涉及
@@ -4577,13 +5629,24 @@ involve	collins		使陷入;使卷入
 issue	collins		重要问题;议题;争论的问题
 issue	collins		首要事项;要点;问题的要害
 issue	collins		（报刊的）期,号,版次
+item	collins		（系列物品或清单中的）一件
+item	collins		项目;条目;条款
+item	collins		一篇报道（或文章）;（新闻等的）一条,一则
+jar	collins		（用于存放食物的有盖的）玻璃罐，罐子， 坛子，广口瓶
+jar	collins		一罐，一坛（的量或物）
+jar	collins		一杯酒
 jaw	collins		下巴；下颌
 jaw	collins		颌
 jaw	collins		危险的局面；令人不快的情形
+jazz	collins		爵士乐
 jewish	collins		犹太教的；犹太人的
+joint	collins		联合的；共同的；共享的
+joint	collins		关节
+joint	collins		接合处；连接点；接头；接缝
 journal	collins		（尤指某专门学科的）杂志，刊物
 journal	collins		日报，周报，…报（常用于报纸名称中）
 journal	collins		日记；日志
+journalist	collins		新闻记者；新闻工作者
 joy	collins		欢欣；愉快；喜悦
 joy	collins		令人高兴的事（或人）；乐事；乐趣
 joy	collins		成功；好运
@@ -4599,7 +5662,12 @@ junior	collins		小（用于男子名后以区别于家族中同名的长辈，�
 justify	collins		证明（决定、行为或想法）正当；表明…必要
 justify	collins		调整（打印文本）；使齐行；使每行排齐
 kangaroo	collins		袋鼠（产于澳大利亚）
+kebab	collins		美国英语亦用
+kebab	collins		烤串；（与皮塔饼一起吃的）烤肉片
 keep on	collins		继续雇用
+kit	collins		成套工具；成套设备
+kit	collins		（尤指某运动的）全套衣服和装备
+kit	collins		配套元件
 knighthood	collins		（英国国王或女王授予的）爵士头衔，骑士头衔，爵士称号，骑士称号（其名前冠以Sir）
 label	collins		美国英语用
 label	collins		标签；签条；标贴
@@ -4607,6 +5675,9 @@ label	collins		贴标签于；用标签标明
 lack	collins		缺乏；不足；没有
 lack	collins		缺少；欠缺；没有
 lack	collins		不乏；有的是
+lamb	collins		羔羊；羊羔；小羊
+lamb	collins		羔羊肉
+lamb	collins		（对年幼者慈爱或怜悯的称呼）宝贝，乖乖
 landmark	collins		地标；陆标
 landmark	collins		里程碑；转折点
 landscape	collins		（陆上）风景，自然景色
@@ -4622,6 +5693,11 @@ latter	collins		（两者之间的）后者
 latter	collins		（一个时期或事件）后一半的，接近终了的
 laughing stock	collins		笑柄；笑料
 lawyer	collins		律师
+lay aside	collins		把…放在一边；把…搁置一边
+lay aside	collins		放下，抛开（情感或信仰）
+leadership	collins		领导层；领导班子
+leadership	collins		领导；领导权；领导地位
+leadership	collins		领导才能；领导方法；领导作风
 league	collins		联盟；同盟
 league	collins		（体育运动队的）联合会，联赛
 league	collins		级别；档次；水平
@@ -4631,12 +5707,24 @@ leak	collins		走漏；泄露；透露
 lecture	collins		（通常指大学或学院里的）演讲，讲座，讲课
 lecture	collins		（就…）作演讲（或讲座）
 lecture	collins		训诫；教训
+legal	collins		法律（上）的；司法的；法制的
+legal	collins		合法的；法定的
 legend	collins		传说；传奇
 legend	collins		传奇人物；巨匠；大师
 legend	collins		传奇故事；家喻户晓的故事；热门故事
+legendary	collins		传奇般的；家喻户晓的
+legendary	collins		传说中的；古老传奇中的
 leisure	collins		闲暇；空余；休闲时间
 leisure	collins		从容不迫；不慌不忙；慢悠悠
 let down	collins		令人失望的事；失望；沮丧
+liberty	collins		（自己选择生活方式的）自由
+liberty	collins		行动自由；人身自由
+liberty	collins		获准的；有权的
+librarian	collins		图书馆馆长；图书馆管理员
+licence	collins		美国英语用
+licence	collins		执照; 证书; 许可证
+licence	collins		放纵；放肆；无法无天
+lifelong	collins		终生的；毕生的
 lifestyle	collins		生活方式
 lifestyle	collins		（杂志、电视节目或产品）有关时尚生活的
 lifestyle	collins		（药物）改善生活品质的
@@ -4645,6 +5733,8 @@ lightning	collins		闪电似的；极快的
 likely	collins		可能的；看来要发生的
 likely	collins		可能（做…）的；有（…）倾向的
 likely	collins		合适的；恰当的
+likewise	collins		同样地；类似地
+likewise	collins		照样地
 limited	collins		有限的；有限度的
 limited	collins		（公司）有限责任的
 limited	collins		美国英语用
@@ -4675,6 +5765,9 @@ living	collins		居住的；起居的
 load	collins		装载；装满
 load	collins		同load
 load	collins		负载；重荷
+loan	collins		贷款；借款
+loan	collins		暂借
+loan	collins		借出
 location	collins		（某事发生或某物坐落的）位置，场所
 location	collins		（某人或某物所在的确切）位置，地点
 location	collins		外景拍摄地
@@ -4683,6 +5776,8 @@ look forward to	collins		预期；预料
 look through	collins		逐一查看…
 look through	collins		浏览;翻阅
 look through	collins		（因生气、沉思等）对…视而不见
+look to	collins		寄望；指望；依靠
+look to	collins		展望，思考（将来发生的事）
 loose	collins		松动的；未固定牢的
 loose	collins		零散的；不相连的；松脱的
 loose	collins		不受束缚的；未拴住的
@@ -4708,6 +5803,7 @@ male	collins		男人的;男性的
 male	collins		男子;男性
 male	collins		雄性
 mangrove	collins		红树（生长于热带国家的沿海或江河之畔，其须根高于地面）
+mankind	collins		人，人类（该用法存有争议）
 manuscript	collins		手稿;原稿
 manuscript	collins		（未发明印刷术之前的）手抄本，手写本
 maple	collins		槭树;枫树
@@ -4723,9 +5819,16 @@ massive	collins		（疾病）非常严重的，十分危急的
 master	collins		主人;雇主;老板
 master	collins		（狗的）拥有者，主人
 master	collins		专家;能手;高手
+masterpiece	collins		杰作;名著
+masterpiece	collins		（画家、作家或作曲家的）最佳作品，代表作
+masterpiece	collins		典范
 material	collins		物质;材料
 material	collins		布料;衣料;织物
 material	collins		原料;材料
+mature	collins		长大（成人）;发育成熟
+mature	collins		成熟；完善
+mature	collins		（在性格、感情等方面）趋于成熟
+max out	collins		（钱）花光; （信用卡）刷爆
 measure	collins		衡量；估量;评估;判定
 measure	collins		测量;度量;计量
 measure	collins		距离（或长度、宽度、数量等）为…
@@ -4734,6 +5837,7 @@ media	collins		媒体，传播工具，传播媒介（如电视、广播、报�
 media	collins		的复数之一
 medieval	collins		英国英语亦用
 medieval	collins		中世纪的（指公元476年西罗马帝国灭亡至公元1500年左右这段时期）
+memorable	collins		难忘的;值得纪念的
 memory	collins		记忆力;记性
 memory	collins		记忆;记忆中的事物;回忆
 memory	collins		存储器;内存
@@ -4751,6 +5855,10 @@ mighty	collins		强大的;强有力的;巨大的
 mighty	collins		（置于形容词和副词之前表示强调）很，非常，十分
 migrate	collins		移居，迁徙（尤指到外地寻找工作或暂住一段时间）
 migrate	collins		（鸟类、鱼类、兽类等随季节变化）迁徙
+migratory	collins		（鱼类、鸟兽）迁徙的，迁移的，移栖的
+migratory	collins		移居的;迁徙的;迁移的
+milestone	collins		里程碑;重大事件;重要阶段
+milestone	collins		（路边显示到某地距离的）里程碑，里程标志
 military	collins		军事的;军队的;军用的
 military	collins		陆军的
 military	collins		军队;军人;（尤指）高级军官
@@ -4761,21 +5869,38 @@ mime	collins		做手势；比划；哑剧动作;哑剧表演
 mime	collins		比划；用手势表示；以哑剧动作表达
 mime	collins		对口型;假唱;假装表演
 mineral	collins		矿物;矿物质；矿产
+minimum	collins		最小的;最低限度的
+minimum	collins		（数量）极少的
+minimum	collins		最低;至少
 ministry	collins		（政府的）部
 ministry	collins		圣职;神职
 ministry	collins		（基督教的）全体牧师
 minor	collins		不重要的;不严重的；次要的
 minor	collins		（疾病）不严重的，轻微的;（手术）小的
 minor	collins		小音阶的;小调的
+minority	collins		少数; 少数派
+minority	collins		属于少数派；占少数
+minority	collins		少数民族；少数群体
+miracle	collins		奇迹;出人意料的事
+miracle	collins		（药物或产品）神奇的，不可思议的
+miracle	collins		（上帝创造的）神迹，圣迹
 misadventure	collins		不幸事件；灾难
 mischievous	collins		调皮的;淘气的;恶作剧的
 mischievous	collins		恶意的;不友善的;捣乱的
 mission	collins		（尤指赴他国的）使命，重要任务
 mission	collins		驻外使团;出国代表团
 mission	collins		（军用飞机或航天火箭的）飞行任务
+miss out	collins		没有参加，错过（对自己有益或有趣的事）
+miss out	collins		遗漏;漏掉;没把…包括在内
+miss out	collins		美国英语用
+mist	collins		薄雾;雾霭；水汽
+mist	collins		（玻璃）结雾；使蒙上水汽
+mist	collins		同 mist
 mode	collins		方法;做法;方式
 mode	collins		（艺术、着装等的）风格、文体
 mode	collins		（照相机、电子设备的）模式，状态
+moderator	collins		（某些新教教会重大会议的）会议主席
+moderator	collins		仲裁人;调解人
 moment	collins		片刻;瞬间
 moment	collins		时刻;时候
 moment	collins		随时;马上;即刻
@@ -4783,6 +5908,9 @@ monarch	collins		君主;帝王;女王;女皇
 monitor	collins		监控;监视;监督
 monitor	collins		监听（外国无线电广播等）
 monitor	collins		监测仪器;监控器
+monthly	collins		每月的;每月一次的
+monthly	collins		月刊
+monthly	collins		每月的;按月的
 mood	collins		心情;心境
 mood	collins		有心情/没心情（做某事）
 mood	collins		坏心情;坏脾气
@@ -4793,8 +5921,13 @@ mostly	collins		大多;多半;主要地
 motion	collins		运动;移动
 motion	collins		行动;手势;动作
 motion	collins		（会议、辩论或审判时提出的）动议，提议，议案
+motivate	collins		（尤指情绪）激发，激励，驱使
+motivate	collins		使决心做;使决意做
 motorway	collins		高速公路
 motorway	collins		美国英语通常用
+mount	collins		组织;发起;开展
+mount	collins		增强;加剧
+mount	collins		增多;增加
 movement	collins		（拥有共同信仰、思想或目标的）运动，运动团体
 movement	collins		活动;运行;移动
 movement	collins		（军队作战或演习时的）调遣，调动
@@ -4804,11 +5937,22 @@ move on	collins		（结束某活动后） 改做别事
 muddy	collins		沾满泥的;多泥的;泥泞的
 muddy	collins		使沾上泥
 muddy	collins		暗褐色的;土黄色的
+multiply	collins		（使）成倍地增加;（使）大量地增加
+multiply	collins		繁殖;滋生
+multiply	collins		乘;使相乘
+mutual	collins		相互的;彼此的
+mutual	collins		共同的;共有的
+mutual	collins		（指建屋互助会或保险公司）互助的，相互保险的
+mysterious	collins		神秘的;难以理解的
+mysterious	collins		爱故弄玄虚的;神秘的
 mystery	collins		谜;神秘的事物;难懂的事物
 mystery	collins		神秘；谜一样的特质
 mystery	collins		神秘的;身份不明的
 myth	collins		神话
 myth	collins		错误的看法（或认识）；编造的话;谎言
+nail	collins		钉子
+nail	collins		（用钉子）钉住，钉牢
+nail	collins		指甲;趾甲
 narrow	collins		狭窄的;狭小的
 narrow	collins		变狭窄;变窄
 narrow	collins		（使）（眼睛）眯起
@@ -4822,6 +5966,10 @@ nazi	collins		纳粹党的;纳粹（主义）的
 neat	collins		整洁的;整齐的
 neat	collins		爱整洁的;会收拾的
 neat	collins		匀整的;秀气的;小巧优雅的
+necessity	collins		必然;必要
+necessity	collins		势必;必定
+necessity	collins		必需品;必不可少的事物
+necktie	collins		领带
 needle	collins		缝衣针;针
 needle	collins		编织针;棒针
 needle	collins		注射针;针头
@@ -4844,6 +5992,8 @@ network	collins		网状物;网状系统
 network	collins		（人或机构组成的）网络
 network	collins		网络;联动系统
 nevertheless	collins		然而;不过
+newcomer	collins		新来的人;新参加的人;新手
+newcomer	collins		新近出现的事物;新得到的东西
 normal	collins		正常的;通常的;平常的
 normal	collins		身体健康的;精神正常的
 novel	collins		（长篇）小说
@@ -4852,12 +6002,16 @@ nowadays	collins		如今;现今
 nowhere	collins		任何地方都不;没有别的地方会
 nowhere	collins		没有任何地方;无处
 nowhere	collins		没有踪影;找不到
+nuclear	collins		原子核的;核能的
+nuclear	collins		核武器的
 nudge	collins		（通常指用肘）轻推，轻碰（以引起注意）
 nudge	collins		轻轻地推动（或推向）
 nudge	collins		劝说;鼓动
 nut	collins		坚果;坚果仁
 nut	collins		螺母;螺帽
 nut	collins		对…着迷的人;…迷
+nutrient	collins		营养物质;养分;滋养物
+obey	collins		服从；顺从；听从；遵守
 observatory	collins		天文台；观象台；天文观测站
 observe	collins		（尤指为了解而）观察，观测
 observe	collins		看到；注意到
@@ -4869,6 +6023,12 @@ obviously	collins		明显地;显而易见地
 occasion	collins		时刻；时候；时节；场合
 occasion	collins		重大活动；仪式；庆典
 occasion	collins		机会；时机
+occupation	collins		职业;工作
+occupation	collins		消遣；日常需做的事务
+occupation	collins		占领;占据;侵占
+occupy	collins		居住，使用（建筑物或某地）
+occupy	collins		占用，使用（房间、座位等）
+occupy	collins		占领；占据；侵占
 occur	collins		发生
 occur	collins		存在；出现；有
 occur	collins		（想法或主意）被想到，被想起，浮现于脑海中
@@ -4899,15 +6059,22 @@ opportunity	collins		机会；时机
 opposing	collins		（观点、倾向等）对立的，截然相反的
 opposing	collins		（群体等）对立的，对抗的
 optimism	collins		乐观
+optimistic	collins		乐观的
 option	collins		可选择的事物
 option	collins		选择；选择权
 option	collins		（将来的）购买权，出售权；期权
+orbit	collins		（天体等运行的）轨道
+orbit	collins		环绕…的轨道运行
+orbit	collins		（影响所及的）范围，领域，圈子
 orchestra	collins		管弦乐队
 orchestra	collins		（剧院或音乐厅的）正厅前排座位
 orchestra	collins		英国英语通常用
 ordinary	collins		平常的；普通的；一般的；平凡的
 ordinary	collins		平庸的；平淡无奇的
 ordinary	collins		不寻常的；非凡的；特殊的
+organic	collins		有机的；绿色的；无农害的；不使用化肥的
+organic	collins		生物体的；有机体的
+organic	collins		（变化或发展）逐渐的，自然的，演进的
 organism	collins		生物；有机体；（尤指）微生物
 organization	collins		英国英语亦用
 organization	collins		组织；机构；团体
@@ -4924,6 +6091,7 @@ originally	collins		起初；原来
 otherwise	collins		否则；不然
 otherwise	collins		除此以外；在其他方面
 otherwise	collins		与之不同地；相反地
+outbreak	collins		（暴力活动、疾病等的）爆发，突然发生
 outcome	collins		结果；结局；后果
 outline	collins		概述；概括
 outline	collins		概要；梗概
@@ -4936,6 +6104,9 @@ overnight	collins		突然；一下子；一夜之间
 overnight	collins		只供一两晚使用的
 overseas	collins		（在）海外的；（在）国外的
 overseas	collins		（学生、游客等）来自海外的，来自外国的
+owe	collins		欠（钱）；欠（债）；欠（账）
+owe	collins		应把…归因（于）；应把…归功（于）
+owe	collins		欠（情）；感激
 oxygen	collins		氧；氧气
 pace	collins		速度；节奏
 pace	collins		步速
@@ -4948,6 +6119,7 @@ pageant	collins		选美比赛
 panic	collins		恐慌；惊慌失措
 panic	collins		恐慌局面；人心惶惶的状态
 panic	collins		（使）惊慌失措；（使）恐慌
+parakeet	collins		长尾小鹦鹉
 participate	collins		参与；参加
 particular	collins		特定的；特指的
 particular	collins		特殊的；特别的；独特的
@@ -4968,11 +6140,14 @@ path	collins		路线；轨迹
 patience	collins		容忍；耐心；忍耐力
 patience	collins		单人纸牌游戏
 patience	collins		美国英语用
+pave	collins		铺（路或地面）
+pave	collins		为…铺平道路
 pay off	collins		偿清，还清（债务）
 pay off	collins		还清债务；用钱打发
 pay off	collins		成功；赢利
 peacock	collins		孔雀
 peacock	collins		（尤指男性）骄傲自大的人，爱炫耀的人，衣着花里胡哨的人
+penguin	collins		企鹅
 per	collins		（用来表示比率、比例等）每，每一
 per	collins		依照；依据
 per cent	collins		百分之…
@@ -4982,6 +6157,9 @@ performance	collins		（汽车的）性能
 perfume	collins		香水
 perfume	collins		香精；香料
 perfume	collins		芳香；香味；馨香
+perish	collins		（人或动物）惨死，猝死
+perish	collins		湮灭；毁灭；丧失
+perish	collins		（物质或材料）老化，腐烂，脆裂
 permafrost	collins		永冻土层；永冻层
 permanent	collins		永久的；永恒的
 permanent	collins		（尤指问题或困难）不断出现的，一直存在的
@@ -4999,6 +6177,8 @@ personality	collins		（娱乐界或体育界的）名流，名人，风云人�
 persuade	collins		劝说；说服
 persuade	collins		使采取行动
 persuade	collins		使信服；使相信
+pest	collins		害虫；害兽
+pest	collins		讨厌鬼（尤指儿童）
 pesticide	collins		杀虫剂；农药
 petrol	collins		汽油
 petrol	collins		美国英语用
@@ -5014,6 +6194,7 @@ piano	collins		轻轻地；微弱地
 pick up	collins		拿起；提起；拾起；捡起
 pick up	collins		（跌倒或被击倒后）使（自己）慢慢站起（或爬起）
 pick up	collins		（通常指开车）接载，取走
+pictorial	collins		（用）图片的；（有）插图的
 pine	collins		松树
 pine	collins		松木
 pine	collins		（因死亡或离别而）怀念，苦苦思念，为…难过
@@ -5065,11 +6246,20 @@ polar	collins		（在性质、类型等方面）完全相反的，截然对立�
 pole	collins		（尤用于支撑的）杆
 pole	collins		（地）极
 pole	collins		（特质、意见或信仰）截然相反的两极之一；极端
+politics	collins		政治；政治事务；政治活动（其后的动词既可用单数，又可用复数）
+politics	collins		政治信仰；政治主张；政治见解
+politics	collins		政治学
+ponder	collins		思索；考虑
+pop up	collins		突然出现；不意冒出
+pop up	collins		（书、通常指童书打开时）有跳起立体图片的
+pop up	collins		（烤面包片机）自动跳起式的
 porcelain	collins		瓷
 porcelain	collins		瓷器
 port	collins		港市；口岸
 port	collins		港；港口
 port	collins		（外接设备的）端口
+portion	collins		部分
+portion	collins		（饭菜的）一份，一客
 portrait	collins		肖像；画像
 portrait	collins		描绘；描写；描述
 position	collins		位置；方位
@@ -5080,6 +6270,8 @@ positive	collins		愉悦的；有益的
 positive	collins		好的一面；愉悦的方面
 poster	collins		大幅广告；海报；招贴画
 postpone	collins		推迟；使延期；延缓
+postscript	collins		（信末署名后的）附笔，附言，又及
+postscript	collins		（加在故事、记述、声明末尾的）附言，补充说明；补编；跋
 pot	collins		锅
 pot	collins		一锅的量
 pot	collins		茶壶；咖啡壶
@@ -5096,6 +6288,8 @@ practical joke	collins		恶作剧
 precisely	collins		精确地；准确地
 precisely	collins		正好，恰恰，确实地（表示强调）
 precisely	collins		确实如此；一点没错
+predator	collins		捕食性动物
+predator	collins		掠夺者；掠夺成性的人（或组织）
 prefer	collins		更喜欢；偏好
 preference	collins		喜好；偏好；偏爱
 preference	collins		优惠；优待；优先权
@@ -5115,6 +6309,12 @@ prevent	collins		防止；预防；阻止
 prevent	collins		阻止；制止；阻碍
 previous	collins		先前的；以前的；早先的
 previous	collins		上一次的；上一个的
+prey	collins		猎物；捕食对象
+prey	collins		捕食；以捕猎…为生
+prey	collins		伤害的对象；愚弄的对象；欺骗的对象
+primeval	collins		英国英语亦用
+primeval	collins		太古的；原始的；远古的
+primeval	collins		（感觉、情感）本能的，原始的，天性的
 primitive	collins		原始的；远古的；未开化的
 primitive	collins		（动植物）原始的，低等的，进化初期的
 primitive	collins		古老的；简陋的
@@ -5139,6 +6339,12 @@ professional	collins		（人）职业的，专业的
 professional	collins		专门从事的；非业余的
 professor	collins		（英国大学的）教授
 professor	collins		（美国或加拿大的）大学教师，学院教师
+profile	collins		侧面像；侧影像
+profile	collins		（从）侧面（看）
+profile	collins		人物简介；传略
+promote	collins		促进；增进；提倡
+promote	collins		促销；推广；推销
+promote	collins		晋升；提升；擢升
 proof	collins		证据；证物；证言
 proof	collins		校样；样张；初印稿
 proof	collins		标准酒精度
@@ -5148,6 +6354,7 @@ property	collins		特性；性质；性能；属性
 proposition	collins		（难办或诱人的）事情，任务
 proposition	collins		见解；观点
 proposition	collins		（美国的）法律修正案
+prosper	collins		兴旺；繁荣；昌盛；成功
 prove	collins		证明是；原来是；结果是
 prove	collins		证明；证实
 prove	collins		证明；显示
@@ -5158,6 +6365,8 @@ publish	collins		发表；出版
 pudding	collins		布丁
 pudding	collins		（一餐中的）甜点，甜食
 pudding	collins		布丁好坏，不尝不知；试过才知好坏
+put aside	collins		把…放在一边；（暂时）丢开；把…留作以后使用
+put aside	collins		忘记；不考虑；搁置
 put down	collins		写下；记录；键入
 put down	collins		付（定金）
 put down	collins		镇压（暴乱或叛乱）
@@ -5192,7 +6401,13 @@ range	collins		最大范围;射程
 ranking	collins		（最优秀选手的）排名（表），名次表
 ranking	collins		等级；名次
 ranking	collins		（常指政治团体中的成员）首位的，最高级别的
+rare	collins		稀有的；罕见的；珍奇的
+rare	collins		少见的；不常发生的
+rare	collins		（品质）极好的，杰出的
 rarely	collins		难得地；少见地
+rat	collins		老鼠;耗子
+rat	collins		卑劣的人；不忠实的人；小人
+rat	collins		告密;出卖
 rate	collins		速度；速率
 rate	collins		比率;频率
 rate	collins		价格;费用
@@ -5202,20 +6417,34 @@ rather	collins		宁愿/不愿；宁可/宁可不
 ray	collins		光线；光束
 ray	collins		一丝，一线（希望、慰藉等）
 ray	collins		鳐;魟
+react	collins		（作出）反应；回应
+react	collins		反抗;不服;反对
+react	collins		产生不良反应;过敏
 reaction	collins		反应；回应；反响
 reaction	collins		反对;反抗;抵制
 reaction	collins		抵制；抵触
+realistic	collins		现实的;务实的;实事求是的
+realistic	collins		（目标或目的等）现实的，明智的，能实现的
+realistic	collins		（绘画、小说或电影）现实主义风格的，写实的，逼真的
 reality	collins		现实;事实
 reality	collins		（尤指不愉快的或困难的）真实情况，实际情形
 reality	collins		现实存在;真实发生的事
 recipe	collins		烹饪配方；食谱
 recipe	collins		原因
+recital	collins		独奏会，诗歌朗诵会，个人演唱会
+recital	collins		（乏味的）叙说;唠叨;老生常谈
 recommend	collins		推荐;介绍
 recommend	collins		建议;劝说（做…）
 recommend	collins		使受欢迎;使有优势
 reconstruct	collins		重建;重造;修复
 reconstruct	collins		改造;改组
 reconstruct	collins		使（过去的事件）重现，使再现
+reconstruction	collins		（战后的）重建
+reconstruction	collins		（建筑物或道路的）重新修建
+reconstruction	collins		（犯罪现场的）重现
+reconstruction	collins		（战后国家的） 重建
+reconstruction	collins		修复; 重修 （建筑、道路等）
+reconstruction	collins		（犯罪过程的） 再现
 recover	collins		恢复健康；复原
 recover	collins		（从不开心或不愉快的经历中）恢复，复原
 recover	collins		（从弱势或困境中）好转，扭转，恢复
@@ -5230,6 +6459,9 @@ refer	collins		涉及；提及；描述
 reflect	collins		反映；表现；显示
 reflect	collins		（光、热或其他射线）反射
 reflect	collins		（在镜子或水中）映出
+reform	collins		变革;改革;革新;改良
+reform	collins		改良;革新;变革;改革
+reform	collins		（人）洗心革面；（使）改过自新；改造
 regard	collins		认为;把…看作
 regard	collins		对…怀有（某种感情）;以（某种感情）看待
 regard	collins		（以某种方式）看，注视
@@ -5256,9 +6488,14 @@ reliable	collins		（信息）可靠的，可信的,确凿的
 relief	collins		宽慰;安心;欣慰;解脱
 relief	collins		（疼痛或苦痛的）解除，免除，减轻，缓解
 relief	collins		救济;救援物资
+relieve	collins		缓和，缓解，减轻，解除（不愉快的情绪或形势）
+relieve	collins		使解脱;使摆脱
+relieve	collins		使（从…中）解脱出来
 relish	collins		喜爱;玩味;欣赏;品味
 relish	collins		盼望;期待;享受
 relish	collins		开胃小菜;调味品
+rely	collins		依赖;依靠
+rely	collins		信赖;信任
 remark	collins		说;谈到
 remark	collins		评论;意见
 remarkable	collins		不同寻常的;非凡的;引人注目的
@@ -5316,6 +6553,9 @@ responsible	collins		对（某人或某团体）负责的
 restore	collins		恢复
 restore	collins		使恢复;使康复;使复原
 restore	collins		修复（建筑、画或家具等）
+restrict	collins		限制，限定（大小、规模等）
+restrict	collins		约束，限制（活动或行为）
+restrict	collins		限制，限定（人或其行为）
 retired	collins		退休的;退职的
 reusable	collins		可再使用的;可重复使用的
 revelation	collins		被揭示的真相;被揭露的内情
@@ -5323,6 +6563,7 @@ revelation	collins		揭露;披露;透露
 revelation	collins		意想不到的事物;非常好的事物
 revenge	collins		报仇;报复
 revenge	collins		向…报仇;报复
+rewarding	collins		有益的;值得的;有意义的;令人满意的
 riddle	collins		谜;谜语
 riddle	collins		谜团;费解的事
 riddle	collins		（用子弹）把…打得到处是洞，使满是弹孔
@@ -5346,6 +6587,9 @@ root	collins		（蔬菜、作物等）块根的，根茎可食用的
 route	collins		在美国英语中读作/ruːt/ 或 /raʊt/
 route	collins		道路;路线;路途
 route	collins		行车路线;航线
+routine	collins		惯例;常规;例行公事
+routine	collins		例行的;常规的;惯常的
+routine	collins		普通的;平常的;一般的;乏味的
 royal	collins		国王的;女王的;王室的;皇室的
 royal	collins		（用于机构或组织名称）皇家的
 royal	collins		王室成员;皇族
@@ -5361,6 +6605,7 @@ sail	collins		帆
 sail	collins		（船）航行，行驶
 sail	collins		驾驶（帆船）;（船）扬帆行驶
 salary	collins		（尤指从事某一职业的人获得的）薪水，薪金,工资
+saleswoman	collins		女店员;女售货员;女推销员
 salty	collins		含盐的;咸的
 sample	collins		样品;货样
 sample	collins		（用于化验的）取样,样本
@@ -5399,9 +6644,19 @@ seal	collins		封住，粘住（信封）
 seal	collins		封住（容器、开口）;把…密封（进容器）
 seal	collins		密封处
 seasick	collins		晕船的
+seaside	collins		（尤指作为度假地的）海边，海滨
+secondary	collins		第二位的;次要的;从属的
+secondary	collins		（疾病、感染）继发性的，第二期的
+secondary	collins		（教育）中等的，中学的
 section	collins		部分
 section	collins		把…切成片;把…分成段（或组等）
 section	collins		（文件的）节,章;（法律的）条，款，项
+secure	collins		（经过努力）获得，争取到
+secure	collins		使…免遭攻击（或伤害）;保卫;保护
+secure	collins		锁牢的;严密防守的
+security	collins		防卫;保安措施;安全工作
+security	collins		安全感;无忧无虑
+security	collins		虚假的安全感
 seed	collins		籽;种子
 seed	collins		在（地里）播种
 seed	collins		（感情、过程的）起源，开端，萌芽
@@ -5415,6 +6670,7 @@ select	collins		选择;挑选;选拔
 select	collins		（在屏幕上）选定（某文件或某段文本以作特别处理）
 select	collins		精选的;作为…精华的;优等的
 self-belief	collins		自信
+selfish	collins		自私的;自利的
 semi-final	collins		美国英语通常用
 semi-final	collins		半决赛
 semi-final	collins		半决赛阶段
@@ -5428,6 +6684,9 @@ series	collins		一连串;一系列;连续;接连
 series	collins		（广播或电视的）系列节目,系列片
 servant	collins		仆人;用人
 servant	collins		提供服务的人（或事物）;可以利用的人（或事物）
+session	collins		（议会等的）会议;（法庭的）开庭
+session	collins		（议会等的）会期;（法庭的）开庭期
+session	collins		（某项活动的）一段时间，一场，一节
 setting	collins		环境;背景;地点
 setting	collins		（炉具、热水器等上可供调节的）挡，级，点，刻度
 setting	collins		一套餐具
@@ -5468,6 +6727,9 @@ sheer	collins		极薄的;极轻的;精致的
 sheet	collins		被单;床单
 sheet	collins		一页，一张（纸）
 sheet	collins		简要记录;纪要
+shelf	collins		（固定在墙上或橱柜上的）架子，搁板
+shelf	collins		搁板状岩石;突出的岩石;（水下的）暗礁，陆架
+shelf	collins		现成的;不用定制的
 shelter	collins		（躲避恶劣天气或危险的）遮蔽物，庇护处，掩体
 shelter	collins		（尤指躲避恶劣天气或危险的）遮蔽，庇护，掩蔽
 shelter	collins		收容所;庇护所
@@ -5509,6 +6771,9 @@ skin	collins		果皮;（蔬菜的）表皮
 skip	collins		跳跃;蹦跳
 skip	collins		跳绳
 skip	collins		不做，不参加（常做或大多人都做的事）
+slave	collins		奴隶
+slave	collins		完全被控制的人;完全被影响的人
+slave	collins		辛苦地工作;卖命地干
 slice	collins		（指食物切下的）片，薄片
 slice	collins		将…切成薄片
 slice	collins		同 slice
@@ -5523,7 +6788,12 @@ smog	collins		烟雾（烟与雾的混合物，见于某些重工业城市）
 snack	collins		快餐;便餐
 snack	collins		小吃;零嘴
 snack	collins		吃小吃;吃点心
+soap	collins		肥皂
+soap	collins		用肥皂擦洗;往…上面抹肥皂
+soap	collins		同 soap opera
 soccer	collins		（英式）足球
+socialist	collins		社会主义的
+socialist	collins		社会主义者;社会主义党人
 software	collins		（计算机）软件
 soil	collins		土壤;土地
 soil	collins		国土;领土
@@ -5531,6 +6801,9 @@ soil	collins		弄脏;玷污
 solar	collins		太阳的
 solar	collins		太阳产生的
 soldier	collins		士兵;战士;军人
+solid	collins		固体的;固态的
+solid	collins		固体
+solid	collins		坚硬的;坚固的
 solution	collins		（问题、困难等的）解决办法
 solution	collins		谜底;答案
 solution	collins		溶液
@@ -5538,6 +6811,9 @@ somehow	collins		不知怎样;用某种方法;不知什么缘故;不知怎的
 sort	collins		种类;类别;品种
 sort	collins		具有某种性格的人;某种人
 sort	collins		把…分类;整理
+soul	collins		灵魂
+soul	collins		（民族或政治运动的）精神，精髓
+soul	collins		（某种类型的）人
 sour	collins		酸的;酸味的
 sour	collins		（牛奶）变质的，馊的
 sour	collins		（人）乖戾的，尖酸刻薄的，不友好的
@@ -5545,6 +6821,8 @@ source	collins		来源;产地
 source	collins		寻找（产品或原料的）货源
 source	collins		消息来源;消息人士;（论文中引文的）出处，原始资料
 souvenir	collins		纪念品;纪念物
+spacecraft	collins		宇宙飞船;航天器
+specialist	collins		专家
 species	collins		（动植物的）物种，种
 specific	collins		（部位、问题、题目等）特定的，特别的
 specific	collins		（表达）明确的，确切的，具体的
@@ -5553,6 +6831,9 @@ spicy	collins		（食物）加了很多香料的，辛辣的
 spine	collins		脊椎;脊柱
 spine	collins		书脊
 spine	collins		（动物身体上的）棘状突起;（植物上的）棘，刺，针
+spit	collins		在美国英语中，过去式和过去分词为 spit
+spit	collins		唾液，唾沫（常指唾沫星子）
+spit	collins		吐唾沫（常表示憎恨或轻蔑）
 splendid	collins		极好的;绝妙的;出色的
 splendid	collins		（建筑、艺术作品）壮丽的，华丽的，美妙的
 splendid	collins		好极了（表示赞同）
@@ -5574,9 +6855,18 @@ stair	collins		一级楼梯
 stare	collins		凝视;盯着看
 stare	collins		（局势、解决办法等）非常明显的，明摆在眼前
 starving	collins		饿极了的;饿得慌的
+stationery	collins		文具
+statistic	collins		统计数字（或资料）
+statistic	collins		统计学
+status	collins		社会地位;专业资格;职位
+status	collins		（在公众或某一团体中的）威望，地位,身份
+status	collins		重要性
 staunch	collins		坚定的;忠诚的;虔诚的
 staunch	collins		止住…的流动
 staunch	collins		给…止血
+steady	collins		稳步的;持续不断的
+steady	collins		稳定的;牢固的;不摇晃的
+steady	collins		沉着的;镇定的;冷静的
 steak	collins		牛排
 steak	collins		（常指切成块出售、供炖焖用的）牛肉
 steak	collins		鱼片;鱼排
@@ -5625,6 +6915,8 @@ studio	collins		电影公司;电影制片厂;唱片公司
 stuff	collins		（泛指的）东西，物品，玩意儿
 stuff	collins		把…塞进（或填进）
 stuff	collins		填满;装满;塞满
+stunning	collins		极有魅力的;给人以深刻印象的;绝妙的
+stunning	collins		令人惊奇万分的;令人震惊的;极不寻常的
 style	collins		行为方式;作风;风格
 style	collins		风度;气派;格调
 style	collins		款式
@@ -5634,6 +6926,13 @@ submarine	collins		潜艇三明治，长卷三明治（亦使用缩略形式sub�
 subscribe	collins		同意;赞成
 subscribe	collins		订阅，订购（杂志或报纸）
 subscribe	collins		申请;注册;报名
+substantial	collins		大量的;相当程度的;重大的
+substantial	collins		（建筑物）大而坚固的，结实的，牢固的
+subtle	collins		不易察觉的;不明显的;微妙的
+subtle	collins		机智的;机巧的;狡猾的
+subtle	collins		清淡的;隐约的;柔和的
+suburb	collins		城郊;郊区
+suburb	collins		城郊住宅区
 subway	collins		地铁
 subway	collins		英国英语通常用
 subway	collins		（穿越马路、铁路的）地下通道，地下人行道
@@ -5645,6 +6944,7 @@ sufficient	collins		（理由、条件）充足的，充分的
 suit	collins		（男士的）一套外衣，套装，西装
 suit	collins		（女士的）一套外衣，套装，套裙
 suit	collins		（从事特定活动时穿的）成套服装
+suitable	collins		合适的;适宜的;适当的
 summary	collins		总结;摘要;概括
 summary	collins		总的来说;归纳起来
 summary	collins		从速的;即决的;草草的
@@ -5652,6 +6952,9 @@ sunflower	collins		向日葵;葵花
 super	collins		顶好的;超级的;顶呱呱的
 super	collins		非常;格外;极
 super	collins		（用于名词前）表示“超级的”
+supplement	collins		增补;补充
+supplement	collins		营养片剂;补品
+supplement	collins		（杂志或报纸的）增刊，副刊
 supply	collins		供给;供应;提供
 supply	collins		（尤指大量的）补给，补给品，日用物资
 supply	collins		供应量;供给量;储备
@@ -5672,20 +6975,38 @@ suspect	collins		猜想;觉得
 suspect	collins		怀疑;疑心
 sustainable	collins		（自然资源）可持续的，不破坏环境的
 sustainable	collins		（计划、方法、体制）可持续的，持续性的
+swallow	collins		吞下;咽下
+swallow	collins		（常因为紧张或恐惧而）做吞咽动作，咽口水
+swallow	collins		完全相信;信以为真
 sweaty	collins		满是汗的;汗淋淋的
 sweaty	collins		热得（或累得）让人出汗的
 swing	collins		（使）摆动;（使）摇摆;（使）摇荡
 swing	collins		（使）成弧线运动;（使）转动;（使）转弯
 swing	collins		（使）急转弯;（使）突然转向
+switch	collins		（电路的）开关，闸，转换器
+switch	collins		转换;改变;转变
+switch	collins		同 switch
+switch on	collins		打开,开启（电灯等）
 symbol	collins		象征;代表
 symbol	collins		象征物;标志
 symbol	collins		符号;代号;记号
+sympathy	collins		同情心;同情
+sympathy	collins		（对观点、看法的）同意,支持
+sympathy	collins		支持
 system	collins		体系;制度;体制;组织
 system	collins		（计算机、警报器等的）系统
 system	collins		（水管或电线等的）系统
+tablet	collins		药片;片剂
+tablet	collins		（黏土、石头制成的）牌，匾，碑
+tackle	collins		（果断或高效地）应对，处理，解决（难题或任务）
+tackle	collins		（曲棍球、足球等比赛中）抢断，阻截，铲断;（英式、美式橄榄球比赛中）擒抱摔倒
+tackle	collins		（坦率地）与…交谈，与…交涉
 tactile	collins		（与人说话时）爱碰别人的，有肢体接触的
 tactile	collins		（织物等）手感好的
 tactile	collins		（经验、感觉）触觉的，通过触觉获得的
+take over	collins		接收，接管（公司）
+take over	collins		（武力）占领，接管，控制
+take over	collins		接替;接任;接手
 tale	collins		（常包含魔法或惊险内容的）传说，故事
 tale	collins		（对真人真事精彩的或夸张的）描述，讲述
 tale	collins		大难不死;逃过劫难;幸免于难
@@ -5693,6 +7014,9 @@ talent	collins		天资;天赋
 target	collins		靶子;目标;对象
 target	collins		目标;目的
 target	collins		攻击;批评;以…为攻击目标
+tax	collins		税;税款
+tax	collins		对（人、公司或货物）征税
+tax	collins		使用尽，耗尽（力气、耐心、资源等）
 teamwork	collins		配合;合作;协作
 tear	collins		眼泪;泪水;泪珠
 tear	collins		哭泣
@@ -5703,9 +7027,14 @@ technique	collins		技巧;方法;工艺
 technique	collins		（艺术、体育等方面的）技艺，技法，技能
 teenager	collins		青少年，十几岁的人（指从 13 到 19 岁）
 temporary	collins		暂时的;临时的;短暂的
+tempt	collins		引诱;诱惑;吸引
+tempt	collins		怂恿;利诱;诱惑
+tempt	collins		说晦气话，玩过火，冒险（使好运结束）
 tend	collins		往往会；经常就
 tend	collins		倾向于，容易表现出（某种特性）
 tend	collins		个人认为;个人觉得
+tendency	collins		（令人焦虑或不快的）习惯，经常性行为，倾向
+tendency	collins		（性格中不良的）倾向，偏好
 tender	collins		温柔的;慈爱的;体贴的;柔软的
 tender	collins		（年龄）幼小的，无知的
 tender	collins		（肉等食品）软的，嫩的，易咀嚼的
@@ -5715,6 +7044,7 @@ tension	collins		（势力、观点、影响之间的）冲突，分歧
 terrace	collins		排屋（指相互连接、式样相似的房屋）
 terrace	collins		（房屋外的）草坪，平台
 terrace	collins		梯田;阶地
+terrifying	collins		吓人的;令人害怕的
 territory	collins		领土;领地
 territory	collins		属地，地区，托管地（指被别国控制的国家或地区）
 territory	collins		（知识）领域;（经验）范围
@@ -5726,6 +7056,7 @@ theory	collins		观点;见解
 theory	collins		（实践科目、技能的）理论基础
 therefore	collins		所以;因此;因而
 thermometer	collins		温度计;体温表;寒暑表
+thief	collins		小偷;窃贼
 thistle	collins		蓟（叶片带刺、开紫色花的野生植物）
 threat	collins		构成威胁的人（或事物）;祸根
 threat	collins		威胁;恐吓
@@ -5736,6 +7067,8 @@ threaten	collins		（坏事）可能发生，将要发生
 thrill	collins		（突然而强烈的）激动，狂喜，恐惧
 thrill	collins		（使）狂喜;（使）激动;（使）极度兴奋
 thrill	collins		惊险刺激
+thrive	collins		欣欣向荣;茁壮成长;兴旺发达
+thrive	collins		（尤指在别人觉得困难的时候）以…为乐，可以出色应对
 throat	collins		咽喉;喉咙;嗓子
 throat	collins		喉部;颈前部
 throat	collins		清嗓子
@@ -5752,6 +7085,7 @@ tibetan	collins		藏语
 tip	collins		末梢;尖端;顶端
 tip	collins		（使）倾斜;（使）斜侧
 tip	collins		倾倒;倒出
+tiresome	collins		讨厌的;烦人的;令人厌倦的
 title	collins		题目;标题;名称
 title	collins		为…加上题目（或标题）
 title	collins		（书刊等的）一种，一本
@@ -5762,14 +7096,20 @@ tofu	collins		豆腐
 token	collins		象征性的;装点门面的
 token	collins		礼券;代金券;购物卡
 token	collins		美国英语用
+toothpaste	collins		牙膏
 topic	collins		题目;话题；论题
 tortoise	collins		陆龟;（乌）龟
 tournament	collins		锦标赛
+towel	collins		美国英语用
+towel	collins		毛巾
+towel	collins		用毛巾擦（干）
 track	collins		小道;小径
 track	collins		跑道;赛道
 track	collins		铁轨;轨道
 tradition	collins		传统;传说
 tradition	collins		承袭…风格的;具有…特点的
+tragic	collins		悲惨的;可悲的;可叹的
+tragic	collins		悲剧的
 transfer	collins		动词读作 /træns'fɜː/。名词读作 /'trænsfɜː/
 transfer	collins		（使）转移;（使）迁移
 transfer	collins		（使）转移，传播，移交
@@ -5778,6 +7118,9 @@ transform	collins		改善;使改观;使改头换面
 transport	collins		名词读作/'trænspɔːt/。动词读作 /træns'pɔːt/
 transport	collins		交通工具;运输工具
 transport	collins		美国英语通常用
+trap	collins		（捕鸟兽的）陷阱，罗网，夹子，捕捉器
+trap	collins		设陷阱捕捉
+trap	collins		圈套;诡计;骗局
 treatment	collins		治疗;疗法;疗程
 treatment	collins		对待；待遇
 treatment	collins		处理;治理;护理
@@ -5787,6 +7130,9 @@ triathlon	collins		三项全能运动;铁人三项赛
 trick	collins		诡计;花招;骗局
 trick	collins		欺骗;哄骗
 trick	collins		把戏;绝技
+trunk	collins		树干
+trunk	collins		旅行箱;衣箱
+trunk	collins		象鼻
 tsunami	collins		（通常由地震引起的）海啸
 tube	collins		管子;管;管状物
 tube	collins		（内盛膏状物等的）管状容器
@@ -5802,6 +7148,9 @@ turn out	collins		原来是;结果发现
 turn up	collins		（常指出其不意地或经长久等待后）出现，到来，露面
 turn up	collins		找出;发现;注意到;出现
 turn up	collins		开大，调高（收音机、暖气等）
+twin	collins		双胞胎之一;孪生儿之一
+twin	collins		成对的;成双的
+twin	collins		相似的;相关的
 twist	collins		扭;拧;搓;捻
 twist	collins		（使）（尤指身体部位）弯曲变形;（使）扭曲
 twist	collins		扭动，转动（身体部位）
@@ -5824,12 +7173,17 @@ unfamiliar	collins		不熟知的；不了解的
 unfold	collins		展现；呈现；逐渐明朗
 unfold	collins		（故事）展开；讲述
 unfold	collins		展开；打开；伸展
+union	collins		工会
+union	collins		联合；合并
+union	collins		联盟；联合体
 unique	collins		唯一的；独一无二的
 unique	collins		独特的；无与伦比的
 unique	collins		独有的；特有的
 universe	collins		宇宙
 universe	collins		经验领域
 universe	collins		全天下，宇宙万物中（最）
+unmanned	collins		无人驾驶的；无人操纵的
+unmanned	collins		无人（工作）的
 unusual	collins		不寻常的；不常见的；罕见的
 unusual	collins		异于常人的；与众不同的；不同凡响的
 update	collins		动词读作/ʌp'deɪt/，名词读作/'ʌpdeɪt/
@@ -5842,25 +7196,35 @@ ups and downs	collins		起伏; 兴衰
 upset	collins		动词和形容词读作/ʌp'set/，名词读作/'ʌpset/
 upset	collins		心烦的；苦恼的；沮丧的
 upset	collins		使心烦意乱；使生气；使心情不好
+urban	collins		城市的；城镇的；都市的
 urge	collins		敦促；力劝
 urge	collins		推；拉；催促
 urge	collins		竭力主张；强烈要求
 valley	collins		山谷;（尤指）溪谷
+van	collins		（厢式）中小型货车;运货车
+van	collins		（火车的）货车车厢，邮政车厢
+van	collins		美国英语用
 vapour	collins		美国英语用
 vapour	collins		水汽;蒸汽;潮气
+variation	collins		（同一事物略微的）变化形式
+variation	collins		（等级或数量的）变化，变动，变更
+varied	collins		多种多样的;形形色色的
 variety	collins		变化;多样化
 variety	collins		各式各样;多种多样
 variety	collins		品种;种类
 various	collins		各种各样的;不同种类的
 various	collins		迥异的;千差万别的
 vase	collins		花瓶;（装饰用的）瓶
+vast	collins		巨大的;广大的;广阔的
 vegetarian	collins		吃素的;素食的
 vegetarian	collins		吃素者;素食者;素食主义者
 vegetarian	collins		无肉的;素的
+vegetation	collins		植被;植物;草木
 vehicle	collins		车辆;交通工具;运输工具
 vehicle	collins		（实现目的的）工具，手段,媒介
 version	collins		变化形式;变体;版本
 version	collins		（某人对某事件区别于他人的）描述，说法
+vertebrate	collins		脊椎动物
 via	collins		经由;经过
 via	collins		通过;凭借;靠
 victorian	collins		（英国）维多利亚（女王）时代的
@@ -5872,24 +7236,42 @@ view	collins		考虑;看待
 virtual	collins		几乎的;实际上的;事实上的
 virtual	collins		虚拟的;模拟的
 virtual reality	collins		虚拟现实
+virtue	collins		善行;正直的品性;良好的习惯
+virtue	collins		美德;德行
+virtue	collins		优点;长处
+virus	collins		病毒
 visa	collins		（护照的）签证
 visible	collins		可见的;看得见的
 visible	collins		明显的;引人注目的;能认出的
 visible	collins		有形的;商品的
+vision	collins		想象;展望
+vision	collins		想象;幻想
+vision	collins		幻觉;幻象
+visual	collins		视觉的;视力的;可见的
+visual	collins		视觉材料（指用于展示或说明的图画、表格、影片等）
+vital	collins		必要的;至关重要的;必不可少的
+vital	collins		充满活力的;生气勃勃的
 vivid	collins		（记忆、描述等）生动的,逼真的,清晰的
 vivid	collins		（色彩）明亮的,鲜艳的
 volcano	collins		火山
 volunteer	collins		志愿者;义务工作者;义工
 volunteer	collins		自告奋勇者;主动做事者
 volunteer	collins		自告奋勇;主动要求
+vomit	collins		吐;呕吐
+vomit	collins		呕吐物
 vote	collins		选票;票
 vote	collins		投票;表决
 vote	collins		投票总数;选票总数
+wage	collins		工资;工钱
+wage	collins		开展，发动（运动或战争）
 waist	collins		腰;腰部
 waist	collins		（衣服的）腰部，腰身
 wander	collins		漫步;闲逛;游荡
 wander	collins		迷路;迷失方向
 wander	collins		走神;开小差
+ward	collins		病房;病室
+ward	collins		区;行政区;选区
+ward	collins		被监护人
 warning	collins		（口头或书面的）警告，警示
 warning	collins		预告;预兆
 warning	collins		警告的;告诫的
@@ -5924,6 +7306,10 @@ wind up	collins		最终沦落到；最终落得；（以…）告终
 wine	collins		葡萄酒;果蔬酒
 wine	collins		深红色;紫红色;酒红色
 wine	collins		大吃大喝；盛宴款待
+wipe	collins		拭;擦;揩
+wipe	collins		擦去;擦掉
+wipe	collins		（一次性）湿巾
+wipe out	collins		摧毁;毁灭;使灭绝
 wire	collins		金属丝;金属线
 wire	collins		电线;导线;电缆
 wire	collins		在…里装电线;给…布线
@@ -5962,6 +7348,13 @@ absolutely	oxford_bilingual		完全没有
 absorbed	oxford_bilingual		全神贯注
 absorbed	oxford_bilingual		专心致志
 abstract	oxford_bilingual		纯理论的
+accessible	oxford_bilingual		可到达
+accessible	oxford_bilingual		可接近的
+accessible	oxford_bilingual		可使用
+accessible	oxford_bilingual		可使用的
+accessible	oxford_bilingual		容易理解
+accessible	oxford_bilingual		容易理解的
+accessible	oxford_bilingual		易懂的
 accommodation	oxford_bilingual		办公处
 accommodation	oxford_bilingual		停留处
 account	oxford_bilingual		老主顾
@@ -5977,6 +7370,7 @@ actually	oxford_bilingual		说实在的
 actually	oxford_bilingual		真实地
 adapt	oxford_bilingual		使适合
 adapt	oxford_bilingual		使适应
+adaptation	oxford_bilingual		改写本
 addict	oxford_bilingual		瘾君子
 addition	oxford_bilingual		扩建部分
 addition	oxford_bilingual		添加物
@@ -5988,6 +7382,11 @@ adult	oxford_bilingual		成熟的
 advance	oxford_bilingual		先头部队
 advance	oxford_bilingual		向前移动
 advance	oxford_bilingual		预付款
+advanced	oxford_bilingual		高等的
+advanced	oxford_bilingual		高级的
+advanced	oxford_bilingual		后期的
+advanced	oxford_bilingual		晚期的
+advanced	oxford_bilingual		先进的
 adventure	oxford_bilingual		大胆开拓
 advertise	oxford_bilingual		做广告
 advertisement	oxford_bilingual		广告活动
@@ -6007,10 +7406,15 @@ alarm	oxford_bilingual		使担心
 alarm	oxford_bilingual		使害怕
 alarm	oxford_bilingual		使惊恐
 alcohol	oxford_bilingual		含酒精饮料
+alongside	oxford_bilingual		与…同时
+alongside	oxford_bilingual		与…一起
+alongside	oxford_bilingual		在…旁边
 along with	oxford_bilingual		除…以外
+altogether	oxford_bilingual		总而言之
 amazing	oxford_bilingual		令人大为惊奇的
 amid	oxford_bilingual		在…过程中
 amid	oxford_bilingual		在…中
+amount to	oxford_bilingual		相当于
 amusement	oxford_bilingual		娱乐活动
 amusement park	oxford_bilingual		游乐场
 amusing	oxford_bilingual		好笑的
@@ -6031,16 +7435,23 @@ appealing	oxford_bilingual		有感染力
 appealing	oxford_bilingual		有感染力的
 appealing	oxford_bilingual		有吸引力
 appealing	oxford_bilingual		有吸引力的
+appetite	oxford_bilingual		强烈欲望
 applicant	oxford_bilingual		申请人
 apply	oxford_bilingual		勤奋工作
+appreciate	oxford_bilingual		意识到
 appreciative	oxford_bilingual		感激的
 approach	oxford_bilingual		着手处理
+appropriate	oxford_bilingual		合适的
+appropriate	oxford_bilingual		恰当的
 around the corner	oxford_bilingual		在附近
 association	oxford_bilingual		因果关系
 assure	oxford_bilingual		使确信
 astonish	oxford_bilingual		大为惊奇
+astronaut	oxford_bilingual		航天员
+astronaut	oxford_bilingual		宇航员
 astronomer	oxford_bilingual		天文学家
 as well as	oxford_bilingual		除…之外
+at a glance	oxford_bilingual		看一眼
 athlete	oxford_bilingual		运动员
 atmosphere	oxford_bilingual		大气层
 attach	oxford_bilingual		和…在一起
@@ -6121,6 +7532,9 @@ be up to	oxford_bilingual		是…的职责
 be up to	oxford_bilingual		由…决定
 beyond	oxford_bilingual		除…之外
 beyond	oxford_bilingual		在另一边
+bin	oxford_bilingual		垃圾箱
+biological	oxford_bilingual		生物的
+biological	oxford_bilingual		生物学
 bite	oxford_bilingual		产生不良影响
 bite	oxford_bilingual		感染力
 bite	oxford_bilingual		影响力
@@ -6134,11 +7548,16 @@ bitterly	oxford_bilingual		伤心地
 black pudding	oxford_bilingual		黑香肠
 blanket	oxford_bilingual		综合的
 blanket	oxford_bilingual		总括的
+blaze	oxford_bilingual		大肆宣扬
+blaze	oxford_bilingual		熊熊燃烧
 blessing	oxford_bilingual		上帝的恩宠
 blizzard	oxford_bilingual		暴风雪
+bond	oxford_bilingual		按揭贷款
+bond	oxford_bilingual		保释金
 boot	oxford_bilingual		行李厢
 border	oxford_bilingual		给…镶边
 bounce	oxford_bilingual		颠簸行进
+boundary	oxford_bilingual		分界线
 branch	oxford_bilingual		分支机构
 branch	oxford_bilingual		政府部门
 break down	oxford_bilingual		把…分类
@@ -6200,6 +7619,8 @@ carbon	oxford_bilingual		复写纸
 carry on	oxford_bilingual		继续做
 carry on	oxford_bilingual		坚持干
 carry on	oxford_bilingual		有不正当的男女关系
+cast	oxford_bilingual		造谣中伤
+cast	oxford_bilingual		铸造品
 certificate	oxford_bilingual		证明书
 chain	oxford_bilingual		连锁商店
 chain	oxford_bilingual		一连串
@@ -6221,7 +7642,9 @@ charge	oxford_bilingual		使充满
 charge	oxford_bilingual		炸药量
 charity	oxford_bilingual		慈善机构
 charm	oxford_bilingual		吸引力
+check out	oxford_bilingual		结账离开
 chemist	oxford_bilingual		药剂师
+chew	oxford_bilingual		口香糖
 chief	oxford_bilingual		首席的
 chief	oxford_bilingual		首要的
 chief	oxford_bilingual		主要的
@@ -6231,6 +7654,13 @@ chief	oxford_bilingual		最重要
 chief	oxford_bilingual		最重要的
 cigar	oxford_bilingual		雪茄烟
 cinematic	oxford_bilingual		电影的
+civil	oxford_bilingual		国家的
+civil	oxford_bilingual		客气的
+civil	oxford_bilingual		平民的
+civil	oxford_bilingual		有礼貌
+civil	oxford_bilingual		有礼貌的
+civil	oxford_bilingual		政府的
+civilian	oxford_bilingual		老百姓
 claim	oxford_bilingual		所有权
 claim	oxford_bilingual		引起注意
 classic	oxford_bilingual		传统的
@@ -6240,18 +7670,28 @@ classic	oxford_bilingual		古朴的
 classic	oxford_bilingual		有代表性的
 classic	oxford_bilingual		最优秀的
 click	oxford_bilingual		豁然开朗
+clinic	oxford_bilingual		讲习班
+close at hand	oxford_bilingual		在附近
+collaborate	oxford_bilingual		勾结敌人
+collapse	oxford_bilingual		可折叠
 collection	oxford_bilingual		收藏品
 collection	oxford_bilingual		一群人
 come across	oxford_bilingual		被理解
 come across	oxford_bilingual		给人以…印象
 comfort	oxford_bilingual		令人感到安慰的人
+comic	oxford_bilingual		滑稽的
 comment	oxford_bilingual		表达意见
+commit	oxford_bilingual		表达意见
+commit	oxford_bilingual		作出决定
 committee	oxford_bilingual		委员会
+communist	oxford_bilingual		共产主义者
 compass	oxford_bilingual		两脚规
+compete	oxford_bilingual		参加比赛
 competition	oxford_bilingual		竞争者
 complain	oxford_bilingual		发牢骚
 complicated	oxford_bilingual		复杂的
 complicated	oxford_bilingual		难懂的
+component	oxford_bilingual		组成部分
 compose	oxford_bilingual		使平静
 compose	oxford_bilingual		使镇静
 composer	oxford_bilingual		创作者
@@ -6269,6 +7709,8 @@ concerned	oxford_bilingual		关注的
 concerned	oxford_bilingual		忧虑的
 conclude	oxford_bilingual		推断出
 conduct	oxford_bilingual		经营方式
+confederate	oxford_bilingual		联盟的
+confederate	oxford_bilingual		南部邦联
 confident	oxford_bilingual		肯定的
 confident	oxford_bilingual		确信的
 confident	oxford_bilingual		有把握
@@ -6281,11 +7723,17 @@ confusing	oxford_bilingual		不清楚
 confusing	oxford_bilingual		不清楚的
 confusing	oxford_bilingual		难以理解
 confusing	oxford_bilingual		难以理解的
+consequence	oxford_bilingual		重要性
+considerate	oxford_bilingual		考虑周到
+considerate	oxford_bilingual		考虑周到的
+considerate	oxford_bilingual		体贴的
+consist of	oxford_bilingual		由…组成
 construction	oxford_bilingual		构筑物
 construction	oxford_bilingual		建造物
 construction	oxford_bilingual		制成物
 consume	oxford_bilingual		使充满
 consumer	oxford_bilingual		消费者
+consumption	oxford_bilingual		消耗量
 contact	oxford_bilingual		人际关系
 contemporary	oxford_bilingual		当代的
 contemporary	oxford_bilingual		同辈人
@@ -6304,6 +7752,8 @@ convenient	oxford_bilingual		方便的
 convenient	oxford_bilingual		附近的
 convenient	oxford_bilingual		容易到达的
 convenient	oxford_bilingual		实用的
+convincing	oxford_bilingual		令人信服的
+convincing	oxford_bilingual		有说服力的
 core	oxford_bilingual		骨干的
 core	oxford_bilingual		基本的
 core	oxford_bilingual		一小群人
@@ -6328,6 +7778,7 @@ creamy	oxford_bilingual		奶油色
 creamy	oxford_bilingual		奶油色的
 credit	oxford_bilingual		把…归于
 credit card	oxford_bilingual		信用卡
+crime	oxford_bilingual		不法行为
 criminal	oxford_bilingual		不道德
 criminal	oxford_bilingual		不道德的
 criminal	oxford_bilingual		犯罪的
@@ -6337,6 +7788,8 @@ crop	oxford_bilingual		一群人
 crowd	oxford_bilingual		老百姓
 crowd	oxford_bilingual		一帮人
 crowd	oxford_bilingual		一伙人
+crucial	oxford_bilingual		关键性的
+crucial	oxford_bilingual		至关重要的
 cruel	oxford_bilingual		残暴的
 cruel	oxford_bilingual		残酷的
 cruel	oxford_bilingual		残忍的
@@ -6350,10 +7803,12 @@ curtain	oxford_bilingual		覆盖物
 custom	oxford_bilingual		惯常行为
 day after day	oxford_bilingual		日复一日
 day after day	oxford_bilingual		一天又一天
+deadline	oxford_bilingual		截止日期
 debate	oxford_bilingual		仔细考虑
 decoration	oxford_bilingual		装饰风格
 decoration	oxford_bilingual		装饰品
 decoration	oxford_bilingual		装饰图案
+decrease	oxford_bilingual		减少量
 defeat	oxford_bilingual		使困惑
 defeat	oxford_bilingual		使失败
 definitely	oxford_bilingual		没问题
@@ -6397,6 +7852,7 @@ demonstrate	oxford_bilingual		游行示威
 depend on	oxford_bilingual		取决于
 depend on	oxford_bilingual		受…的影响
 depend on	oxford_bilingual		由…决定
+deposit	oxford_bilingual		沉积物
 depth	oxford_bilingual		洞察力
 depth	oxford_bilingual		最深处
 descend upon	oxford_bilingual		大批来访
@@ -6426,6 +7882,7 @@ disgrace	oxford_bilingual		使丢脸
 disgrace	oxford_bilingual		使蒙受耻辱
 disgrace	oxford_bilingual		使失势
 disqualify	oxford_bilingual		不适合
+dissolve	oxford_bilingual		禁不住
 distant	oxford_bilingual		不同的
 distant	oxford_bilingual		不相似的
 distant	oxford_bilingual		不友好
@@ -6454,10 +7911,13 @@ distinct	oxford_bilingual		确实的
 distinct	oxford_bilingual		有区别
 distinct	oxford_bilingual		有区别的
 distinguish	oxford_bilingual		成为…的特征
+distract	oxford_bilingual		使分心
+district	oxford_bilingual		行政区
 disturb	oxford_bilingual		使不安
 disturb	oxford_bilingual		使烦恼
 disturb	oxford_bilingual		使焦虑
 dive	oxford_bilingual		突然下降
+division	oxford_bilingual		分界线
 do the trick	oxford_bilingual		达到目的
 do the trick	oxford_bilingual		起作用
 drag	oxford_bilingual		绊脚石
@@ -6478,9 +7938,22 @@ dramatic	oxford_bilingual		戏剧性
 dramatic	oxford_bilingual		戏剧艺术
 dramatic	oxford_bilingual		引人注目的
 dread	oxford_bilingual		非常害怕
+drop by	oxford_bilingual		顺便访问
+drop by	oxford_bilingual		顺便进入
+drop in	oxford_bilingual		顺便访问
+drop in	oxford_bilingual		顺便进入
+dusty	oxford_bilingual		灰暗的
+dusty	oxford_bilingual		无光泽的
 dutch	oxford_bilingual		荷兰人
+ecology	oxford_bilingual		生态学
+economic	oxford_bilingual		经济的
+economic	oxford_bilingual		经济学
+economic	oxford_bilingual		可赚钱的
+economic	oxford_bilingual		有利可图的
 economy	oxford_bilingual		经济情况
 edge	oxford_bilingual		有…边的
+educator	oxford_bilingual		教育家
+educator	oxford_bilingual		教育学家
 effect	oxford_bilingual		使发生
 effect	oxford_bilingual		所有物
 effective	oxford_bilingual		起作用
@@ -6511,6 +7984,13 @@ embarrassed	oxford_bilingual		窘迫的
 embrace	oxford_bilingual		欣然接受
 embroidery	oxford_bilingual		刺绣品
 emotion	oxford_bilingual		强烈的感情
+emotional	oxford_bilingual		感情的
+emotional	oxford_bilingual		激动人心的
+emotional	oxford_bilingual		激起感情的
+emotional	oxford_bilingual		情感的
+emotional	oxford_bilingual		情绪激动的
+emotional	oxford_bilingual		有感染力
+emotional	oxford_bilingual		有感染力的
 emotive	oxford_bilingual		激动人心的
 emotive	oxford_bilingual		激起感情的
 emotive	oxford_bilingual		有感染力
@@ -6549,6 +8029,8 @@ epic	oxford_bilingual		令人愉快
 epic	oxford_bilingual		令人愉快的
 epic	oxford_bilingual		漫长而艰难的
 epic	oxford_bilingual		壮丽的
+equip	oxford_bilingual		有能力
+equip	oxford_bilingual		有所准备
 erupt	oxford_bilingual		突然出现
 erupt	oxford_bilingual		突然发生
 escape	oxford_bilingual		被忽视
@@ -6567,6 +8049,7 @@ establish	oxford_bilingual		获得接受
 event	oxford_bilingual		比赛项目
 event	oxford_bilingual		发生的事情
 event	oxford_bilingual		重要事情
+every last	oxford_bilingual		每一个
 evolve	oxford_bilingual		逐步发展
 evolve	oxford_bilingual		逐渐形成
 exaggerated	oxford_bilingual		故作姿态
@@ -6578,14 +8061,24 @@ exaggerated	oxford_bilingual		言过其实
 exaggerated	oxford_bilingual		言过其实的
 exhibition	oxford_bilingual		奖学金
 exhibition	oxford_bilingual		展览品
+expand	oxford_bilingual		详细阐明
 expert	oxford_bilingual		经验丰富
 expert	oxford_bilingual		内行的
 expert	oxford_bilingual		熟练的
+explode	oxford_bilingual		突然爆发
+explode	oxford_bilingual		突然发出巨响
+explode	oxford_bilingual		突然发生
 explore	oxford_bilingual		调查研究
 explosive	oxford_bilingual		暴躁的
+expose	oxford_bilingual		使面临
+expose	oxford_bilingual		使遭受
 extend	oxford_bilingual		竭尽全力
 extend	oxford_bilingual		使达到
 extend	oxford_bilingual		适用于
+exterior	oxford_bilingual		户外的
+exterior	oxford_bilingual		外表的
+exterior	oxford_bilingual		外部的
+exterior	oxford_bilingual		外面的
 extra	oxford_bilingual		额外的
 extra	oxford_bilingual		额外的事物
 extra	oxford_bilingual		附加的
@@ -6648,9 +8141,19 @@ fence	oxford_bilingual		障碍物
 fiction	oxford_bilingual		虚构的事
 fictional	oxford_bilingual		小说的
 fictional	oxford_bilingual		虚构的
+fierce	oxford_bilingual		恶劣的
+fierce	oxford_bilingual		狂暴的
+fierce	oxford_bilingual		狂热的
+fierce	oxford_bilingual		猛烈的
+fierce	oxford_bilingual		强烈的
+fierce	oxford_bilingual		凶残的
+fierce	oxford_bilingual		凶猛的
 figure out	oxford_bilingual		弄明白
 figure out	oxford_bilingual		弄清楚
 file	oxford_bilingual		文件夹
+firefighter	oxford_bilingual		消防队员
+fit in with	oxford_bilingual		合得来
+fixture	oxford_bilingual		体育活动
 flash	oxford_bilingual		昂贵的
 flash	oxford_bilingual		穿着奢华的
 flash	oxford_bilingual		庞大的
@@ -6685,6 +8188,7 @@ float	oxford_bilingual		首次公开发行
 float	oxford_bilingual		自由浮动
 flood	oxford_bilingual		大量涌入
 flood	oxford_bilingual		蜂拥而出
+flourish	oxford_bilingual		茁壮成长
 fly a kite	oxford_bilingual		别插手
 fly a kite	oxford_bilingual		别烦人
 focus	oxford_bilingual		中心点
@@ -6721,11 +8225,17 @@ forward	oxford_bilingual		未来的
 forward	oxford_bilingual		无礼的
 forward	oxford_bilingual		向前的
 forward	oxford_bilingual		在船头
+fossil	oxford_bilingual		老古董
+fossil	oxford_bilingual		老顽固
 foundation	oxford_bilingual		基本原理
+fox	oxford_bilingual		把…难住
+fox	oxford_bilingual		使迷惑
+fox	oxford_bilingual		使上当
 frank	oxford_bilingual		坦率的
 frank	oxford_bilingual		直率的
 frequent	oxford_bilingual		频繁的
 frightened	oxford_bilingual		害怕的
+fuel	oxford_bilingual		给加油
 function	oxford_bilingual		起作用
 function	oxford_bilingual		社交聚会
 function	oxford_bilingual		子例程
@@ -6733,6 +8243,9 @@ further	oxford_bilingual		附加的
 further	oxford_bilingual		更多的
 further	oxford_bilingual		进一步
 gallery	oxford_bilingual		顶层楼座
+garbage	oxford_bilingual		垃圾场
+garbage	oxford_bilingual		垃圾桶
+garbage	oxford_bilingual		垃圾箱
 gas	oxford_bilingual		天然气
 gas	oxford_bilingual		吞下的气
 gas	oxford_bilingual		有趣的人
@@ -6763,6 +8276,8 @@ genuine	oxford_bilingual		可信赖的
 genuine	oxford_bilingual		名副其实
 genuine	oxford_bilingual		名副其实的
 genuine	oxford_bilingual		真诚的
+gesture	oxford_bilingual		用动作示意
+gesture	oxford_bilingual		做手势
 get across	oxford_bilingual		把…讲清楚
 get across	oxford_bilingual		被传达
 get across	oxford_bilingual		被理解
@@ -6789,6 +8304,9 @@ graceful	oxford_bilingual		得体的
 graceful	oxford_bilingual		雅致的
 graceful	oxford_bilingual		优美的
 graceful	oxford_bilingual		优雅的
+gradual	oxford_bilingual		平缓的
+gradual	oxford_bilingual		逐步的
+gradual	oxford_bilingual		逐渐的
 gradually	oxford_bilingual		逐步地
 gradually	oxford_bilingual		逐渐地
 graduate	oxford_bilingual		毕业生
@@ -6808,6 +8326,9 @@ grateful	oxford_bilingual		感激的
 gravity	oxford_bilingual		地球引力
 gravity	oxford_bilingual		严重性
 gravy	oxford_bilingual		意外之财
+greedy	oxford_bilingual		贪吃的
+greedy	oxford_bilingual		贪婪的
+greedy	oxford_bilingual		贪心的
 greek	oxford_bilingual		古希腊人
 greek	oxford_bilingual		女生联谊会会员
 greek	oxford_bilingual		希腊人
@@ -6822,10 +8343,18 @@ guideline	oxford_bilingual		指导原则
 guy	oxford_bilingual		小伙子
 gym	oxford_bilingual		体育馆
 gym	oxford_bilingual		体育活动
+habitat	oxford_bilingual		栖息地
+habitat	oxford_bilingual		生活环境
+halfway	oxford_bilingual		过得去
+halfway	oxford_bilingual		过得去的
+halfway	oxford_bilingual		在中途
+harmonious	oxford_bilingual		和谐的
+headphones	oxford_bilingual		头戴式受话器
 hesitate	oxford_bilingual		迟疑不决
 highway	oxford_bilingual		公用通道
 highway	oxford_bilingual		交通要道
 hike	oxford_bilingual		徒步旅行
+hiker	oxford_bilingual		徒步旅行者
 honey	oxford_bilingual		可爱的人
 honey	oxford_bilingual		亲爱的
 honour	oxford_bilingual		法官大人
@@ -6840,6 +8369,16 @@ horrible	oxford_bilingual		十分讨厌
 horrible	oxford_bilingual		十分讨厌的
 horrible	oxford_bilingual		讨厌的
 host	oxford_bilingual		节目主持人
+hostile	oxford_bilingual		不利的
+hostile	oxford_bilingual		不受欢迎
+hostile	oxford_bilingual		不受欢迎的
+hostile	oxford_bilingual		敌对的
+hostile	oxford_bilingual		敌意的
+hostile	oxford_bilingual		强烈反对
+humble	oxford_bilingual		卑微的
+humble	oxford_bilingual		不大的
+humble	oxford_bilingual		低下的
+humble	oxford_bilingual		谦逊的
 ideal	oxford_bilingual		不切实际的
 ideal	oxford_bilingual		完美的
 ideal	oxford_bilingual		想象的
@@ -6849,6 +8388,7 @@ ignore	oxford_bilingual		不予理睬
 illuminate	oxford_bilingual		容光焕发
 immediately	oxford_bilingual		一…就
 immediately	oxford_bilingual		直接地
+immunity	oxford_bilingual		受保护
 impact	oxford_bilingual		巨大影响
 impact	oxford_bilingual		有影响
 impact	oxford_bilingual		有作用
@@ -6861,6 +8401,8 @@ impressive	oxford_bilingual		令人赞叹的
 in addition	oxford_bilingual		除…以外
 in broad daylight	oxford_bilingual		光天化日
 in case	oxford_bilingual		以防万一
+incident	oxford_bilingual		发生的事情
+in consequence	oxford_bilingual		作为…的结果
 incredible	oxford_bilingual		不能相信的
 incredible	oxford_bilingual		极大的
 incredible	oxford_bilingual		极好的
@@ -6902,6 +8444,8 @@ individual	oxford_bilingual		与众不同的人
 inequality	oxford_bilingual		不平等
 inequality	oxford_bilingual		不平衡
 in favour of	oxford_bilingual		为获得
+infectious	oxford_bilingual		传染性的
+infectious	oxford_bilingual		感染的
 informal	oxford_bilingual		不拘礼节
 informal	oxford_bilingual		非正式的
 informal	oxford_bilingual		口语体
@@ -6911,7 +8455,9 @@ informal	oxford_bilingual		友好随便
 initial	oxford_bilingual		第一的
 initial	oxford_bilingual		开始的
 initial	oxford_bilingual		最初的
+initiative	oxford_bilingual		自发性
 injure	oxford_bilingual		使受伤
+in memory of	oxford_bilingual		作为对某人的纪念
 inner	oxford_bilingual		里面的
 inner	oxford_bilingual		内部的
 inner	oxford_bilingual		内心的
@@ -6940,6 +8486,10 @@ inspiring	oxford_bilingual		启发灵感的
 installation	oxford_bilingual		就职仪式
 institution	oxford_bilingual		慈善机构
 institution	oxford_bilingual		风俗习惯
+integral	oxford_bilingual		必需的
+integral	oxford_bilingual		不可或缺的
+integral	oxford_bilingual		完备的
+integral	oxford_bilingual		完整的
 intelligent	oxford_bilingual		聪明的
 intelligent	oxford_bilingual		悟性强的
 intelligent	oxford_bilingual		有才智
@@ -6960,10 +8510,22 @@ internal	oxford_bilingual		内部的
 internal	oxford_bilingual		内心的
 internal	oxford_bilingual		自身的
 in turn	oxford_bilingual		相应地
+in vain	oxford_bilingual		徒劳无益
+in vain	oxford_bilingual		枉费心机
+invasion	oxford_bilingual		武装入侵
+jar	oxford_bilingual		不和谐
+jar	oxford_bilingual		不协调
+jar	oxford_bilingual		相冲突
+jar	oxford_bilingual		一杯啤酒
 jaw	oxford_bilingual		喋喋不休
 jaw	oxford_bilingual		唠唠叨叨
 jewish	oxford_bilingual		犹太教
 jewish	oxford_bilingual		犹太人
+joint	oxford_bilingual		大麻烟卷
+joint	oxford_bilingual		共同的
+joint	oxford_bilingual		联合的
+journalist	oxford_bilingual		新闻工作者
+journalist	oxford_bilingual		新闻记者
 judge	oxford_bilingual		裁判员
 judge	oxford_bilingual		担任裁判
 judge	oxford_bilingual		鉴定人
@@ -6973,6 +8535,7 @@ junior	oxford_bilingual		青少年
 junior	oxford_bilingual		青少年的
 junior	oxford_bilingual		小学生
 justify	oxford_bilingual		为…辩解
+kebab	oxford_bilingual		烤肉串
 keep an open mind	oxford_bilingual		不怀成见
 keep an open mind	oxford_bilingual		思想开明
 keep an open mind	oxford_bilingual		愿意聆听意见
@@ -6982,16 +8545,23 @@ keep in touch	oxford_bilingual		有联系
 keep on	oxford_bilingual		纠缠不休
 keep on	oxford_bilingual		老是困扰
 keep on	oxford_bilingual		老是唠叨
+kit	oxford_bilingual		成套工具
 label	oxford_bilingual		把…称为
 landmark	oxford_bilingual		里程碑
 lap	oxford_bilingual		舔着喝
 latter	oxford_bilingual		后面的
 latter	oxford_bilingual		最近的
 laureate	oxford_bilingual		获奖者
+leadership	oxford_bilingual		领导班子
+leadership	oxford_bilingual		领导层
 league	oxford_bilingual		联合会
+legal	oxford_bilingual		法律的
+legal	oxford_bilingual		合法的
 legend	oxford_bilingual		传奇故事
 let down	oxford_bilingual		使失望
 let off steam	oxford_bilingual		宣泄感情
+licence	oxford_bilingual		许可证
+lifelong	oxford_bilingual		终身的
 lifestyle	oxford_bilingual		生活方式
 lightning	oxford_bilingual		飞快的
 lightning	oxford_bilingual		闪电般
@@ -7000,6 +8570,10 @@ likely	oxford_bilingual		可能的
 likely	oxford_bilingual		有希望
 likely	oxford_bilingual		有希望的
 likely	oxford_bilingual		预料的
+likewise	oxford_bilingual		类似地
+likewise	oxford_bilingual		同样地
+likewise	oxford_bilingual		我也是
+likewise	oxford_bilingual		我有同感
 limited	oxford_bilingual		受限制
 limited	oxford_bilingual		有限的
 limitless	oxford_bilingual		无限制的
@@ -7062,11 +8636,19 @@ master	oxford_bilingual		有技能的
 master	oxford_bilingual		最大的
 master	oxford_bilingual		最重要
 master	oxford_bilingual		最重要的
+masterpiece	oxford_bilingual		代表作
 material	oxford_bilingual		必要的
 material	oxford_bilingual		客观存在的
 material	oxford_bilingual		实际的
 material	oxford_bilingual		物质的
 material	oxford_bilingual		重要的
+mature	oxford_bilingual		不再年轻
+mature	oxford_bilingual		成年的
+mature	oxford_bilingual		成熟的
+mature	oxford_bilingual		技艺精湛的
+mature	oxford_bilingual		明白事理
+mature	oxford_bilingual		明白事理的
+mature	oxford_bilingual		有判断力
 medieval	oxford_bilingual		中世纪
 memory	oxford_bilingual		记忆力
 mental	oxford_bilingual		精神病治疗
@@ -7078,16 +8660,33 @@ mere	oxford_bilingual		仅仅的
 mere	oxford_bilingual		只不过
 mighty	oxford_bilingual		非凡的
 mighty	oxford_bilingual		巨大的
+migratory	oxford_bilingual		迁徙的
+migratory	oxford_bilingual		迁移的
+milestone	oxford_bilingual		里程碑
+milestone	oxford_bilingual		转折点
 military	oxford_bilingual		军事的
+minimum	oxford_bilingual		最低的
+minimum	oxford_bilingual		最低限度
+minimum	oxford_bilingual		最低限度的
+minimum	oxford_bilingual		最少量
+minimum	oxford_bilingual		最小的
 minor	oxford_bilingual		次要的
 minor	oxford_bilingual		较小的
 minor	oxford_bilingual		轻微的
 minor	oxford_bilingual		未成年人
+minority	oxford_bilingual		少数民族
+minority	oxford_bilingual		少数人
+minority	oxford_bilingual		未成年
 mischievous	oxford_bilingual		恶意的
 mischievous	oxford_bilingual		顽皮的
 mischievous	oxford_bilingual		招惹是非
 mission	oxford_bilingual		代表团
 mission	oxford_bilingual		军事行动
+miss out	oxford_bilingual		不包括…在内
+miss out	oxford_bilingual		错失获利的机会
+moderator	oxford_bilingual		管理员
+moderator	oxford_bilingual		调解人
+moderator	oxford_bilingual		调停人
 mood	oxford_bilingual		坏脾气
 mostly	oxford_bilingual		一般地
 mostly	oxford_bilingual		主要地
@@ -7098,6 +8697,17 @@ move on	oxford_bilingual		让离开
 muddy	oxford_bilingual		暗淡的
 muddy	oxford_bilingual		灰暗的
 muddy	oxford_bilingual		浑浊的
+multiply	oxford_bilingual		迅速增加
+mutual	oxford_bilingual		彼此的
+mutual	oxford_bilingual		共同的
+mutual	oxford_bilingual		共有的
+mutual	oxford_bilingual		相互的
+mysterious	oxford_bilingual		故弄玄虚
+mysterious	oxford_bilingual		故弄玄虚的
+mysterious	oxford_bilingual		诡秘的
+mysterious	oxford_bilingual		陌生的
+mysterious	oxford_bilingual		奇怪的
+mysterious	oxford_bilingual		神秘的
 mystery	oxford_bilingual		不可思议
 mystery	oxford_bilingual		神秘的人
 mystery	oxford_bilingual		神秘的事物
@@ -7121,6 +8731,9 @@ neat	oxford_bilingual		有条理
 neat	oxford_bilingual		有条理的
 neat	oxford_bilingual		整洁的
 neat	oxford_bilingual		整齐的
+necessity	oxford_bilingual		必然性
+necessity	oxford_bilingual		必需的事物
+necessity	oxford_bilingual		必需品
 needle	oxford_bilingual		编织针
 negative	oxford_bilingual		否定词
 negative	oxford_bilingual		否定的
@@ -7142,6 +8755,9 @@ net	oxford_bilingual		网状物
 net	oxford_bilingual		最后的
 net	oxford_bilingual		最终的
 nevertheless	oxford_bilingual		尽管如此
+newcomer	oxford_bilingual		新来者
+no doubt	oxford_bilingual		很可能
+no doubt	oxford_bilingual		确实地
 normal	oxford_bilingual		典型的
 normal	oxford_bilingual		精神正常
 normal	oxford_bilingual		一般的
@@ -7151,6 +8767,10 @@ novel	oxford_bilingual		新颖的
 novel	oxford_bilingual		与众不同
 novel	oxford_bilingual		与众不同的
 novel	oxford_bilingual		珍奇的
+nuclear	oxford_bilingual		核武器
+nuclear	oxford_bilingual		原子核
+nuclear	oxford_bilingual		原子能
+nuclear	oxford_bilingual		原子能的
 observe	oxford_bilingual		注意到
 obviously	oxford_bilingual		不言而喻
 obviously	oxford_bilingual		明显地
@@ -7173,6 +8793,11 @@ odd	oxford_bilingual		奇形怪状的
 official	oxford_bilingual		高级职员
 official	oxford_bilingual		公开的
 official	oxford_bilingual		正式的
+on behalf of	oxford_bilingual		代表某人
+on behalf of	oxford_bilingual		为帮助某人
+on behalf of	oxford_bilingual		为了某人
+on behalf of	oxford_bilingual		因为某人
+once and for all	oxford_bilingual		彻底地
 opera	oxford_bilingual		歌剧院
 operator	oxford_bilingual		经营者
 operator	oxford_bilingual		投机取巧者
@@ -7182,8 +8807,11 @@ opposing	oxford_bilingual		对抗的
 opposing	oxford_bilingual		对立的
 opposing	oxford_bilingual		极不相同的
 opposing	oxford_bilingual		相反的
+optimistic	oxford_bilingual		乐观的
 option	oxford_bilingual		选择的自由
 option	oxford_bilingual		选择权
+orbit	oxford_bilingual		势力范围
+orbit	oxford_bilingual		影响范围
 orchestra	oxford_bilingual		管弦乐队
 orchestra	oxford_bilingual		正厅前排座位
 ordinary	oxford_bilingual		平常的
@@ -7192,6 +8820,11 @@ ordinary	oxford_bilingual		平凡的
 ordinary	oxford_bilingual		平庸的
 ordinary	oxford_bilingual		普通的
 ordinary	oxford_bilingual		一般的
+organic	oxford_bilingual		绿色的
+organic	oxford_bilingual		生物的
+organic	oxford_bilingual		统一的
+organic	oxford_bilingual		逐渐的
+organic	oxford_bilingual		自然的
 organism	oxford_bilingual		微生物
 organization	oxford_bilingual		组织工作
 original	oxford_bilingual		不同寻常的人
@@ -7199,11 +8832,14 @@ original	oxford_bilingual		独创的
 original	oxford_bilingual		原来的
 original	oxford_bilingual		真迹的
 original	oxford_bilingual		最早的
+outbreak	oxford_bilingual		突然发生
 outline	oxford_bilingual		轮廓线
 overnight	oxford_bilingual		很快的
 overnight	oxford_bilingual		突然的
 overseas	oxford_bilingual		外国的
 overseas	oxford_bilingual		在国外
+owe	oxford_bilingual		归功于
+owe	oxford_bilingual		起源于
 pace	oxford_bilingual		快节奏
 pace	oxford_bilingual		确定速度
 pace	oxford_bilingual		迅速出现
@@ -7221,6 +8857,8 @@ passive	oxford_bilingual		消极的
 path	oxford_bilingual		行动计划
 patience	oxford_bilingual		单人纸牌游戏
 patience	oxford_bilingual		忍耐力
+pave the way	oxford_bilingual		创造条件
+pave the way	oxford_bilingual		铺平道路
 pay off	oxford_bilingual		达到目的
 permanent	oxford_bilingual		永恒的
 permanent	oxford_bilingual		永久的
@@ -7233,6 +8871,7 @@ persevere	oxford_bilingual		孜孜以求
 personality	oxford_bilingual		风云人物
 persuade	oxford_bilingual		使相信
 persuade	oxford_bilingual		使信服
+pest	oxford_bilingual		讨厌的人
 pesticide	oxford_bilingual		杀虫剂
 phenomenon	oxford_bilingual		非凡的人
 phenomenon	oxford_bilingual		杰出的人
@@ -7280,6 +8919,8 @@ poison	oxford_bilingual		使恶化
 polar	oxford_bilingual		截然对立
 polar	oxford_bilingual		完全相反
 polar	oxford_bilingual		完全相反的
+politics	oxford_bilingual		政治局势
+politics	oxford_bilingual		政治事务
 position	oxford_bilingual		恰当位置
 position	oxford_bilingual		使处于
 positive	oxford_bilingual		积极的
@@ -7324,6 +8965,11 @@ pressure	oxford_bilingual		迫不得已
 pressure	oxford_bilingual		使迫不得已
 previous	oxford_bilingual		先前的
 previous	oxford_bilingual		以往的
+prey	oxford_bilingual		受害者
+prey	oxford_bilingual		受骗者
+primeval	oxford_bilingual		出于原始天性的
+primeval	oxford_bilingual		原始的
+primeval	oxford_bilingual		远古的
 primitive	oxford_bilingual		出于原始天性的
 primitive	oxford_bilingual		简陋的
 primitive	oxford_bilingual		落后的
@@ -7345,6 +8991,7 @@ professional	oxford_bilingual		职业运动员
 professional	oxford_bilingual		专门人才
 professional	oxford_bilingual		专业的
 professional	oxford_bilingual		专业人员
+profile	oxford_bilingual		扼要介绍
 proof	oxford_bilingual		防…的
 proof	oxford_bilingual		抗…的
 proof	oxford_bilingual		使防水
@@ -7352,6 +8999,7 @@ property	oxford_bilingual		不动产
 property	oxford_bilingual		房地产
 property	oxford_bilingual		所有物
 psychologist	oxford_bilingual		心理学家
+put aside	oxford_bilingual		不理睬
 put down	oxford_bilingual		出洋相
 put on	oxford_bilingual		使运行
 put on	oxford_bilingual		下赌注
@@ -7369,12 +9017,25 @@ ranking	oxford_bilingual		地位高的
 ranking	oxford_bilingual		高级的
 ranking	oxford_bilingual		最高级
 ranking	oxford_bilingual		最高级的
+rare	oxford_bilingual		稀罕的
+rare	oxford_bilingual		稀少的
+rare	oxford_bilingual		珍贵的
+rat	oxford_bilingual		讨厌的人
 rate	oxford_bilingual		配得上
 rather	oxford_bilingual		有点儿
 rather	oxford_bilingual		在某种程度上
+react	oxford_bilingual		作出反应
 reaction	oxford_bilingual		副作用
+realistic	oxford_bilingual		逼真的
+realistic	oxford_bilingual		明智的
+realistic	oxford_bilingual		恰如其分
+realistic	oxford_bilingual		实际的
+realistic	oxford_bilingual		实事求是的
+realistic	oxford_bilingual		现实的
+realistic	oxford_bilingual		栩栩如生的
 reality	oxford_bilingual		实际情况
 recipe	oxford_bilingual		烹饪法
+recital	oxford_bilingual		逐一列举
 recommend	oxford_bilingual		使受欢迎
 recommend	oxford_bilingual		受欢迎
 recover	oxford_bilingual		恢复常态
@@ -7426,6 +9087,7 @@ reliable	oxford_bilingual		可信赖
 reliable	oxford_bilingual		可信赖的
 relief	oxford_bilingual		光彩夺目
 relief	oxford_bilingual		救济金
+relieve	oxford_bilingual		使有趣
 remark	oxford_bilingual		引人注目
 remarkable	oxford_bilingual		非凡的
 remarkable	oxford_bilingual		奇异的
@@ -7460,6 +9122,8 @@ responsible	oxford_bilingual		应受责备
 responsible	oxford_bilingual		有责任
 responsible	oxford_bilingual		责任重大的
 restore	oxford_bilingual		使复原
+rewarding	oxford_bilingual		有益的
+rewarding	oxford_bilingual		值得做的
 roar	oxford_bilingual		放声大笑
 roar	oxford_bilingual		呼啸而行
 roar	oxford_bilingual		呼啸声
@@ -7470,6 +9134,15 @@ roast	oxford_bilingual		严厉批评
 romantic	oxford_bilingual		不切实际的
 romantic	oxford_bilingual		浪漫主义
 romantic	oxford_bilingual		美妙的
+routine	oxford_bilingual		常规的
+routine	oxford_bilingual		乏味的
+routine	oxford_bilingual		例行公事
+routine	oxford_bilingual		例行公事的
+routine	oxford_bilingual		平常的
+routine	oxford_bilingual		平淡的
+routine	oxford_bilingual		日常的
+routine	oxford_bilingual		一套动作
+routine	oxford_bilingual		正常的
 royal	oxford_bilingual		高贵的
 royal	oxford_bilingual		国王的
 royal	oxford_bilingual		皇家的
@@ -7491,6 +9164,8 @@ rude	oxford_bilingual		猥亵的
 rude	oxford_bilingual		无礼的
 rude	oxford_bilingual		下流的
 rude	oxford_bilingual		原始的
+saleswoman	oxford_bilingual		售货员
+saleswoman	oxford_bilingual		推销员
 salty	oxford_bilingual		逗笑的
 salty	oxford_bilingual		含盐的
 salty	oxford_bilingual		有趣的
@@ -7509,6 +9184,22 @@ sculpture	oxford_bilingual		雕刻品
 sculpture	oxford_bilingual		雕刻术
 seal	oxford_bilingual		成定局
 seal	oxford_bilingual		密封垫
+secondary	oxford_bilingual		次要的
+secondary	oxford_bilingual		从属的
+secondary	oxford_bilingual		辅助的
+secondary	oxford_bilingual		中等教育
+secondary	oxford_bilingual		中学的
+secure	oxford_bilingual		安全的
+secure	oxford_bilingual		安心的
+secure	oxford_bilingual		坚固的
+secure	oxford_bilingual		可靠的
+secure	oxford_bilingual		牢固的
+secure	oxford_bilingual		稳固的
+secure	oxford_bilingual		稳妥的
+secure	oxford_bilingual		有把握
+secure	oxford_bilingual		有把握的
+security	oxford_bilingual		保护措施
+security	oxford_bilingual		抵押品
 seed	oxford_bilingual		确定为种子选手
 seize	oxford_bilingual		突然侵袭
 select	oxford_bilingual		精选的
@@ -7530,6 +9221,8 @@ sensitive	oxford_bilingual		易被惹恼
 sensitive	oxford_bilingual		易生气
 sensitive	oxford_bilingual		易生气的
 series	oxford_bilingual		一系列
+session	oxford_bilingual		演奏会
+session	oxford_bilingual		一段时间
 setting	oxford_bilingual		一套餐具
 settle	oxford_bilingual		安静下来
 settle	oxford_bilingual		安排好
@@ -7624,10 +9317,31 @@ slim	oxford_bilingual		微薄的
 slim	oxford_bilingual		纤细的
 snack	oxford_bilingual		小菜一碟
 soccer	oxford_bilingual		足球运动
+socialist	oxford_bilingual		社会主义者
+solid	oxford_bilingual		不间断
+solid	oxford_bilingual		不间断的
+solid	oxford_bilingual		单色的
+solid	oxford_bilingual		固体的
+solid	oxford_bilingual		坚固的
+solid	oxford_bilingual		坚实的
+solid	oxford_bilingual		坚硬的
+solid	oxford_bilingual		结实的
+solid	oxford_bilingual		可靠的
+solid	oxford_bilingual		可信赖
+solid	oxford_bilingual		可信赖的
+solid	oxford_bilingual		牢固的
+solid	oxford_bilingual		立方的
+solid	oxford_bilingual		立体的
+solid	oxford_bilingual		连续的
+solid	oxford_bilingual		无空隙的
+solid	oxford_bilingual		相当不错的
+solid	oxford_bilingual		一致的
+solid	oxford_bilingual		整整的
 solution	oxford_bilingual		处理手段
 solution	oxford_bilingual		解决办法
 sort	oxford_bilingual		把…分类
 sort	oxford_bilingual		妥善处理
+soul	oxford_bilingual		精神世界
 sour	oxford_bilingual		没好气
 sour	oxford_bilingual		没好气的
 sour	oxford_bilingual		闷闷不乐
@@ -7636,6 +9350,8 @@ sour	oxford_bilingual		阴郁的
 source	oxford_bilingual		发源地
 souvenir	oxford_bilingual		纪念品
 souvenir	oxford_bilingual		纪念物
+spacecraft	oxford_bilingual		航天器
+spacecraft	oxford_bilingual		宇宙飞船
 specific	oxford_bilingual		独特的
 specific	oxford_bilingual		具体的
 specific	oxford_bilingual		明确的
@@ -7644,6 +9360,9 @@ specific	oxford_bilingual		特有的
 spicy	oxford_bilingual		刺激的
 spicy	oxford_bilingual		耸人听闻
 spicy	oxford_bilingual		耸人听闻的
+spit	oxford_bilingual		烤肉扦
+spit	oxford_bilingual		噼啪作响
+spit	oxford_bilingual		下小雨
 splendid	oxford_bilingual		非常好
 splendid	oxford_bilingual		非常好的
 splendid	oxford_bilingual		豪华的
@@ -7666,6 +9385,19 @@ stage	oxford_bilingual		使发生
 stare	oxford_bilingual		盯着看
 staunch	oxford_bilingual		坚定的
 staunch	oxford_bilingual		忠实的
+steady	oxford_bilingual		沉稳的
+steady	oxford_bilingual		持续的
+steady	oxford_bilingual		持续地
+steady	oxford_bilingual		恒定的
+steady	oxford_bilingual		可靠的
+steady	oxford_bilingual		平稳的
+steady	oxford_bilingual		使冷静
+steady	oxford_bilingual		使平静
+steady	oxford_bilingual		稳步的
+steady	oxford_bilingual		稳定的
+steady	oxford_bilingual		稳定下来
+steady	oxford_bilingual		稳固的
+steady	oxford_bilingual		注意点
 steely	oxford_bilingual		冷冰冰
 steely	oxford_bilingual		冷冰冰的
 steely	oxford_bilingual		强硬的
@@ -7707,20 +9439,42 @@ stuff	oxford_bilingual		把…塞进
 stuff	oxford_bilingual		吃得过饱
 stuff	oxford_bilingual		基本特征
 stuff	oxford_bilingual		玩意儿
+stunning	oxford_bilingual		给人以深刻印象
+stunning	oxford_bilingual		绝妙的
+stunning	oxford_bilingual		令人震惊
+stunning	oxford_bilingual		令人震惊的
 style	oxford_bilingual		风格的
 submarine	oxford_bilingual		海底的
 submarine	oxford_bilingual		水下的
 subscribe	oxford_bilingual		定期捐款
+substantial	oxford_bilingual		大量的
+substantial	oxford_bilingual		结实的
+substantial	oxford_bilingual		牢固的
+substantial	oxford_bilingual		重大的
+subtle	oxford_bilingual		不明显的
+subtle	oxford_bilingual		机智的
+subtle	oxford_bilingual		狡猾的
+subtle	oxford_bilingual		敏锐的
+subtle	oxford_bilingual		巧妙的
+subtle	oxford_bilingual		头脑灵活的
+subtle	oxford_bilingual		微妙的
 suffer	oxford_bilingual		受折磨
 sufficient	oxford_bilingual		充足的
 sufficient	oxford_bilingual		足够的
 suit	oxford_bilingual		满足需要
 suit	oxford_bilingual		有利于
+suitable	oxford_bilingual		合适的
+suitable	oxford_bilingual		适当的
+suitable	oxford_bilingual		适宜的
+suitable	oxford_bilingual		适用的
 summary	oxford_bilingual		概括的
 super	oxford_bilingual		超级的
 super	oxford_bilingual		顶呱呱的
 super	oxford_bilingual		顶好的
 super	oxford_bilingual		管理人
+supplement	oxford_bilingual		额外费用
+supplement	oxford_bilingual		附加费
+supplement	oxford_bilingual		添加物
 surgery	oxford_bilingual		门诊处
 surgery	oxford_bilingual		外科手术
 survive	oxford_bilingual		继续存在
@@ -7730,18 +9484,32 @@ suspect	oxford_bilingual		不可信的
 suspect	oxford_bilingual		不信任
 suspect	oxford_bilingual		靠不住的
 suspect	oxford_bilingual		可疑的
+swallow	oxford_bilingual		默默忍受
+swallow	oxford_bilingual		信以为真
 swing	oxford_bilingual		朝…打去
 swing	oxford_bilingual		令人开心
 swing	oxford_bilingual		突然转身
 swing	oxford_bilingual		突然转向
 swing	oxford_bilingual		有强劲的节奏
+switch	oxford_bilingual		转换器
+switch	oxford_bilingual		转辙器
+switch on	oxford_bilingual		关/开
+sympathy	oxford_bilingual		意气相投
+sympathy	oxford_bilingual		志同道合
+tablet	oxford_bilingual		便笺本
+tablet	oxford_bilingual		拍纸簿
+tablet	oxford_bilingual		平板电脑
+tackle	oxford_bilingual		阻截队员
 tactile	oxford_bilingual		触觉的
+take over	oxford_bilingual		取而代之
+take over	oxford_bilingual		占上风
 talent	oxford_bilingual		性感的人
 tangled	oxford_bilingual		缠结的
 tangled	oxford_bilingual		复杂的
 tangled	oxford_bilingual		混乱的
 tangled	oxford_bilingual		紊乱的
 target	oxford_bilingual		把…对准
+tax	oxford_bilingual		受压力
 teamwork	oxford_bilingual		协同工作
 teenager	oxford_bilingual		青少年
 temporary	oxford_bilingual		短暂的
@@ -7763,6 +9531,9 @@ threat	oxford_bilingual		不祥之兆
 thrill	oxford_bilingual		非常激动
 thrill	oxford_bilingual		非常兴奋
 thrill	oxford_bilingual		兴奋感
+thrive	oxford_bilingual		蓬勃发展
+thrive	oxford_bilingual		兴旺发达
+thrive	oxford_bilingual		茁壮成长
 throughout	oxford_bilingual		自始至终
 throw light on	oxford_bilingual		较容易理解
 throw light on	oxford_bilingual		使较容易理解
@@ -7770,6 +9541,10 @@ thunder	oxford_bilingual		快速移动
 thunder	oxford_bilingual		使快速移动
 tip	oxford_bilingual		垃圾场
 tip	oxford_bilingual		内幕消息
+tiresome	oxford_bilingual		烦人的
+tiresome	oxford_bilingual		令人厌烦
+tiresome	oxford_bilingual		令人厌烦的
+tiresome	oxford_bilingual		讨厌的
 title	oxford_bilingual		所有权
 title	oxford_bilingual		所有权凭证
 toast	oxford_bilingual		为…干杯
@@ -7779,9 +9554,19 @@ token	oxford_bilingual		装点门面
 token	oxford_bilingual		装样子
 tournament	oxford_bilingual		锦标赛
 tournament	oxford_bilingual		骑马比武
+tragic	oxford_bilingual		悲惨的
+tragic	oxford_bilingual		悲痛的
+tragic	oxford_bilingual		可悲的
 transform	oxford_bilingual		使改观
 transport	oxford_bilingual		交通运输系统
 transport	oxford_bilingual		运输工具
+trap	oxford_bilingual		捕捉器
+trap	oxford_bilingual		设陷阱捕捉
+trap	oxford_bilingual		使上当
+trap	oxford_bilingual		使陷入困境
+trap	oxford_bilingual		陷入困境
+trunk	oxford_bilingual		大箱子
+trunk	oxford_bilingual		行李厢
 tube	oxford_bilingual		电视机
 tube	oxford_bilingual		鼓室通气管
 tube	oxford_bilingual		管状物
@@ -7792,6 +9577,11 @@ tunnel	oxford_bilingual		洞穴通道
 turkey	oxford_bilingual		土耳其
 turn out	oxford_bilingual		结果是
 turn up	oxford_bilingual		偶然出现
+twin	oxford_bilingual		成对的
+twin	oxford_bilingual		成双的
+twin	oxford_bilingual		紧密结合
+twin	oxford_bilingual		使紧密结合
+twin	oxford_bilingual		双重的
 twist	oxford_bilingual		扭曲变形
 twist	oxford_bilingual		使弯曲
 typical	oxford_bilingual		不出所料
@@ -7815,6 +9605,9 @@ unfamiliar	oxford_bilingual		不认识的
 unfamiliar	oxford_bilingual		不熟悉
 unfamiliar	oxford_bilingual		不熟悉的
 unfamiliar	oxford_bilingual		陌生的
+union	oxford_bilingual		俱乐部
+union	oxford_bilingual		联合会
+union	oxford_bilingual		美利坚合众国
 unique	oxford_bilingual		独具的
 unique	oxford_bilingual		独特的
 unique	oxford_bilingual		独一无二
@@ -7822,6 +9615,8 @@ unique	oxford_bilingual		罕见的
 unique	oxford_bilingual		特有的
 unique	oxford_bilingual		唯一的
 universe	oxford_bilingual		天地万物
+unmanned	oxford_bilingual		无人操作
+unmanned	oxford_bilingual		自控的
 unusual	oxford_bilingual		不寻常
 unusual	oxford_bilingual		不寻常的
 unusual	oxford_bilingual		独特的
@@ -7844,12 +9639,24 @@ upset	oxford_bilingual		使倾覆
 upset	oxford_bilingual		使生气
 upset	oxford_bilingual		使心烦意乱
 upset	oxford_bilingual		心烦意乱
+urban	oxford_bilingual		城市的
+urban	oxford_bilingual		城镇的
 urge	oxford_bilingual		强烈的欲望
+varied	oxford_bilingual		变化的
+varied	oxford_bilingual		不同的
+varied	oxford_bilingual		多变的
+varied	oxford_bilingual		各种各样
+varied	oxford_bilingual		各种各样的
+varied	oxford_bilingual		形形色色的
 variety	oxford_bilingual		不同种类
 variety	oxford_bilingual		多样化
 various	oxford_bilingual		各种不同的
 various	oxford_bilingual		各种各样
 various	oxford_bilingual		各种各样的
+vast	oxford_bilingual		大量的
+vast	oxford_bilingual		巨大的
+vast	oxford_bilingual		辽阔的
+vast	oxford_bilingual		庞大的
 version	oxford_bilingual		改写本
 view	oxford_bilingual		把…视为
 virtual	oxford_bilingual		很接近
@@ -7862,6 +9669,17 @@ virtual	oxford_bilingual		虚拟的
 visible	oxford_bilingual		看得见
 visible	oxford_bilingual		看得见的
 visible	oxford_bilingual		明显的
+vision	oxford_bilingual		想象力
+visual	oxford_bilingual		视觉的
+visual	oxford_bilingual		视力的
+vital	oxford_bilingual		必不可少
+vital	oxford_bilingual		必不可少的
+vital	oxford_bilingual		充满生机
+vital	oxford_bilingual		充满生机的
+vital	oxford_bilingual		热情洋溢的
+vital	oxford_bilingual		生命的
+vital	oxford_bilingual		生气勃勃
+vital	oxford_bilingual		生气勃勃的
 vivid	oxford_bilingual		逼真的
 vivid	oxford_bilingual		丰富的
 vivid	oxford_bilingual		强烈的
@@ -7870,6 +9688,7 @@ vivid	oxford_bilingual		生动的
 vivid	oxford_bilingual		鲜明的
 vivid	oxford_bilingual		鲜艳的
 vivid	oxford_bilingual		耀眼的
+vomit	oxford_bilingual		呕吐物
 vote	oxford_bilingual		投票权
 vote	oxford_bilingual		投票总数
 vote	oxford_bilingual		选举权
@@ -7893,6 +9712,9 @@ wind up	oxford_bilingual		以…告终
 wine	oxford_bilingual		葡萄酒
 wine	oxford_bilingual		深红色
 wine	oxford_bilingual		紫红色
+wipe out	oxford_bilingual		疲惫不堪
+wipe out	oxford_bilingual		全部摧毁
+wipe out	oxford_bilingual		使疲惫不堪
 wire	oxford_bilingual		金属丝
 wire	oxford_bilingual		铁丝网
 within	oxford_bilingual		在…里
@@ -7918,148 +9740,3 @@ worthy	oxford_bilingual		值得注意的
 worthy	oxford_bilingual		值得尊敬的
 wrinkled	oxford_bilingual		有皱纹的
 zone	oxford_bilingual		气候带
-下班	oxford_bilingual		营业时间结束，下班（全写为 close of business）
-下班	oxford_bilingual		（经允许）
-下班	oxford_bilingual		停止某事；中断某事；（尤指）
-不仅…而且	oxford_bilingual		不仅…而且…；…和…都
-不仅…而且	oxford_bilingual		不仅…而且…
-与…有关	oxford_bilingual		与…有关的
-与…有关	oxford_bilingual		与…有关
-与…有关	oxford_bilingual		与…有关；…的
-专注于	oxford_bilingual		专注于，全力投入（有一定难度的事）
-业余活动	oxford_bilingual		消遣；业余活动
-临时住所	oxford_bilingual		临时住所；暂住公寓
-为了做某事	oxford_bilingual		为了做某事；以便做某事
-习惯于	oxford_bilingual		习惯于；适应
-习惯于	oxford_bilingual		习惯于
-乱七八糟	oxford_bilingual		乱七八糟的；杂乱无章的；颠三倒四的
-乱七八糟	oxford_bilingual		混乱的；没有次序的；乱七八糟的
-乱七八糟	oxford_bilingual		混乱；乱七八糟
-人类	oxford_bilingual		人的；人类的
-人类	oxford_bilingual		人类；（特定历史时期的）
-人类	oxford_bilingual		（统称）
-以…为例	oxford_bilingual		以…为例；将…作为例证
-佯装没有看见而不理会某人	oxford_bilingual		佯装没有看见而不理会某人
-使罢工	oxford_bilingual		使罢工
-值得	oxford_bilingual		值得（费周折）
-值得	oxford_bilingual		值得的；应得的
-值得	oxford_bilingual		值得，配得上（某种对待）
-值得注意	oxford_bilingual		值得尊敬的；值得注意的；值得敬仰的
-值得注意	oxford_bilingual		值得注意的；显著的；重要的
-充分利用	oxford_bilingual		充分利用；最大限度地利用
-充分利用	oxford_bilingual		【商业】
-充分利用	oxford_bilingual		使最优化；充分利用
-充满信心	oxford_bilingual		充满信心的；乐观的
-入睡	oxford_bilingual		睡；睡觉；入睡
-入睡	oxford_bilingual		入睡；（在不常睡觉的地方）
-入睡	oxford_bilingual		入睡；睡着
-全力以赴	oxford_bilingual		决心要做的；全力以赴的
-全力以赴	oxford_bilingual		全力以赴的
-全力以赴	oxford_bilingual		执着；献身；全力以赴
-全身心投入	oxford_bilingual		〔兴趣〕
-受到威胁	oxford_bilingual		处于危险境地；受到威胁
-另外	oxford_bilingual		另外；其他
-另外	oxford_bilingual		另外；还有；再者；而且
-另外	oxford_bilingual		另外的；不同的
-各种各样的	oxford_bilingual		各种不同的；各种各样的
-各种各样的	oxford_bilingual		奇形怪状的；各种各样的
-各种各样的	oxford_bilingual		各种各样的；形形色色的；不相同的
-和…一样	oxford_bilingual		（指事情以同样的方式发生）
-和…一样	oxford_bilingual		（非正式口语，代替 as）
-善意的谎言	oxford_bilingual		（尤指为避免伤害他人感情的）
-喜爱	oxford_bilingual		喜爱；（对…）
-喜爱	oxford_bilingual		喜爱（尤指长期喜爱的事物）
-喜爱	oxford_bilingual		喜爱；对…痴迷
-在某人看来	oxford_bilingual		从某人的观点来看；在某人看来
-在某种程度上	oxford_bilingual		（常用于表示轻微的批评、失望或惊讶）
-在某种程度上	oxford_bilingual		在某种程度上
-在某种程度上	oxford_bilingual		部分地；在某种程度上
-大量的	oxford_bilingual		大的；大规模的；大量的
-大量的	oxford_bilingual		大量的；众多的
-害怕	oxford_bilingual		害怕，畏惧（可能受伤害、受苦）
-害怕	oxford_bilingual		（使）
-害怕	oxford_bilingual		害怕；恐惧；畏惧；担心
-对…发表评论	oxford_bilingual		写评论；对…发表评论；评判
-导致	oxford_bilingual		引起；导致；唤起
-导致	oxford_bilingual		引发的；导致的
-导致	oxford_bilingual		导致；结果为
-就…而言	oxford_bilingual		考虑到；就…而言；鉴于
-就…而言	oxford_bilingual		就…而言
-就…而言	oxford_bilingual		谈及；就…而言；在…方面
-尽情地	oxford_bilingual		尽情地；关怀地；劲头十足地
-尽情地	oxford_bilingual		尽情地；心满意足
-常识	oxford_bilingual		智力；理性；常识
-常识	oxford_bilingual		一般知识；常识
-常识	oxford_bilingual		常识；众所周知
-应该做某事	oxford_bilingual		（做某事）
-微量的	oxford_bilingual		极小的；微小的；微量的
-微量的	oxford_bilingual		微量的；很少的；一丁点儿的
-微量的	oxford_bilingual		极小的；微量的
-总共	oxford_bilingual		总共；全部
-总共	oxford_bilingual		（表示总数或总额）
-总共	oxford_bilingual		全部；一切；总共
-把…变成	oxford_bilingual		把…变成
-把…看作	oxford_bilingual		（尤指错误地）
-把…看作	oxford_bilingual		认为…是；把…看作
-把…看作	oxford_bilingual		把…看作（或分类、归类）
-抱怨	oxford_bilingual		唠叨的；抱怨的；诉苦的
-抱怨	oxford_bilingual		抱怨的；显得恼怒的
-抱怨	oxford_bilingual		不满的原因；抱怨；埋怨；投诉；控告
-挣钱	oxford_bilingual		挣钱；赚钱
-挣钱	oxford_bilingual		挣得；赚得；挣钱
-挤满	oxford_bilingual		拥满；挤满；充满；弥漫
-挤满	oxford_bilingual		装紧的；密集的；挤满的
-挤满	oxford_bilingual		充满的；挤满的
-探究	oxford_bilingual		探索的；探究的；探测的；勘探的
-探究	oxford_bilingual		探询的；探究的
-探究	oxford_bilingual		探究；研究；探测
-提高技能	oxford_bilingual		【商业】
-最好	oxford_bilingual		最好的；最适当的
-最好	oxford_bilingual		最好的；最出色的；最优秀的
-最好	oxford_bilingual		头号的；最重要的；最好的
-有备无患	oxford_bilingual		预警即预备；有备无患
-有备无患	oxford_bilingual		有备无患；未雨绸缪
-热衷于	oxford_bilingual		热衷于…；狂热
-热衷于	oxford_bilingual		渴望；热切；热衷于
-热衷于	oxford_bilingual		投身于；热衷于；积极从事
-爱上	oxford_bilingual		迷恋的；爱上的
-爱上	oxford_bilingual		使…爱上（或倾心于）
-爱上	oxford_bilingual		喜欢上，爱上（常指没有明显原因）
-生…的气	oxford_bilingual		（强烈地）
-生死攸关的事	oxford_bilingual		生死攸关的事；成败的关键
-由…组成	oxford_bilingual		由…组成（或构成）
-由…组成	oxford_bilingual		（用于表示性质、组成或涵盖）
-由…组成	oxford_bilingual		由…组成
-空气调节系统	oxford_bilingual		空气调节系统
-类似于	oxford_bilingual		类似于；相当于
-类似于	oxford_bilingual		类似于（提及的方式或东西）
-终点线	oxford_bilingual		（体育比赛跑道的）
-终点线	oxford_bilingual		（赛跑场地的）
-继续	oxford_bilingual		继续的；连续的
-继续	oxford_bilingual		继续的；向前的
-继续	oxford_bilingual		继续；连续；持续
-考虑到	oxford_bilingual		记着；想着；考虑到
-考虑到	oxford_bilingual		考虑到；既然
-考虑到	oxford_bilingual		考虑到；就…而言；鉴于
-记住	oxford_bilingual		记住；背熟；熟记
-记住	oxford_bilingual		记住；把…牢记在心
-记住	oxford_bilingual		注意到；记住；受到注意
-说实话	oxford_bilingual		说实话（全写为 to be honest，用于电邮和短信）
-说实话	oxford_bilingual		老天爷作证；说实话
-说谎	oxford_bilingual		说谎的；不说实话的
-说谎	oxford_bilingual		虚假；说谎
-说谎	oxford_bilingual		说谎；撒谎；编造谎言
-适应	oxford_bilingual		习惯于；适应
-适应	oxford_bilingual		适应的；有适应能力的
-适应	oxford_bilingual		熟悉；适应；习惯
-逼近	oxford_bilingual		显得突出；逼近
-逼近	oxford_bilingual		逼近（正在向前的人或物）
-集中时间做某事	oxford_bilingual		集中时间做某事
-领先	oxford_bilingual		（赛跑或比赛中）
-领先	oxford_bilingual		（赛跑或比赛）
-领先	oxford_bilingual		占优势；领先
-飞走	oxford_bilingual		〔鸟、昆虫等〕
-首选	oxford_bilingual		最可能的；首选的；最适宜的
-高度赞扬	oxford_bilingual		表扬；褒扬；高度赞扬
-高度赞扬	oxford_bilingual		高度赞扬
-高度赞扬	oxford_bilingual		高度赞扬；极力推荐

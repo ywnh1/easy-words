@@ -212,12 +212,16 @@ def read_tsv(path: Path) -> list[list[str]]:
 def load_phrase_zh() -> dict[str, tuple[str, str]]:
     """扩充短语的中文释义。
 
-    扫 data/phrases/zh-*.tsv，所以加一本新书只要多放一个文件，
-    不用改这里。文件名排序决定覆盖顺序：后读到的覆盖先读到的，
+    扫 data/phrases/zh/ 下的全部 TSV，所以加一本新书只要多放一个文件。
+    文件名排序决定覆盖顺序：后读到的覆盖先读到的，
     命名时把「更权威」的排在后面（zh-own < zh-selective-2 < zh-oxford）。
+
+    注意释义文件放在 zh/ 子目录里，不要跟短语表平级：
+    短语表是「unit\tphrase\tnote」，释义文件是「phrase\tzh\tsource」，
+    混在同一层会让 extract_examples.py 之类的 glob("*.tsv") 误读。
     """
     out: dict[str, tuple[str, str]] = {}
-    for p in sorted((ROOT / "data/phrases").glob("zh-*.tsv")):
+    for p in sorted((ROOT / "data/phrases/zh").glob("*.tsv")):
         for row in read_tsv(p):
             if len(row) < 2:
                 continue
@@ -368,10 +372,11 @@ def main() -> int:
                 if not phrase:
                     continue
                 zh, zh_source = phrase_zh.get(phrase.lower(), ("", ""))
-                # 同书同单元已有完全同义的词条就不再重复录入；
-                # 义项确实不同的（如 wind up 上发条 / 以…告终）保留下来补充
-                known = existing.get((int(unit), phrase.lower()), [])
-                if zh and any(same_sense(zh, k) for k in known):
+                # 教材词表已经收录这个词，就整条跳过 —— 教材释义更权威，
+                # 再插一条会让查询层把两条释义用「；」拼起来：
+                # 「switch on」会变成「（用开关）开，打开；关／开（电灯、机器等）」。
+                # 早先只跳过「释义几乎相同」的，措辞稍异就漏网，导致 21 条重名。
+                if (int(unit), phrase.lower()) in existing:
                     continue
                 cur = con.execute(
                     "INSERT OR IGNORE INTO entries(book_id,unit_no,seq,page,word,word_lower,"
