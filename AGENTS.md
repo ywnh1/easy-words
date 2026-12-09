@@ -294,23 +294,24 @@ pnpm preview:verify  # = node scripts/verify_preview.mjs
 | 选择性必修第一册 | 266 | 58 |
 | 选择性必修第二册 | 343 | 75 |
 
-## 发布流程（手动）
+## 发布流程（打 tag 自动发版）
 
-CI 只负责构建与上传 artifact，**不自动发 release** ——
-tag 触发过自动发版，结果和手动 release 撞车、附件重复，已去掉 tag 监听。
-
-发版步骤：
+推一个 `v*` tag 即可，CI 会自动构建两端并创建 release：
 
 ```sh
-# 1. 从 CI 产物或本地构建拿到 apk / exe / msi
-# 2. 打 tag（用 API 更稳，git push 在本机会被 TLS 中断）
 SHA=$(git rev-parse HEAD)
 gh api repos/ywnh1/easy-words/git/refs -X POST \
-  -f ref="refs/tags/v0.1.0" -f sha="$SHA"
-# 3. 建 release 并上传
-gh release create v0.1.0 <文件...> --title "Easy Words 0.1.0" \
-  --notes-file notes.md --verify-tag
+  -f ref="refs/tags/v0.2.2" -f sha="$SHA"
 ```
+
+（用 API 打 tag 是因为本机 `git push` 常被 TLS 中断。）
+
+workflow 里四个 job：`check` → `windows` / `android` → `release`。
+**只有 `release` job 碰 release**，两个构建 job 只上传 artifact ——
+早先让 tauri-action 自己发版，两个 job 会各建一次、附件撞名。
+`release` 有幂等处理：release 已存在时改为 `upload --clobber`，重跑不会红。
+
+手动发版仍然可行（`gh release create <文件...>`），但不要和 tag 流程混用。
 
 APK 用项目内 `keystore/easywords.jks` 签名（SHA-256
 `9A:D0:D1:7E:...:D1:1F`），后续版本可覆盖安装。发版前可用
