@@ -192,8 +192,13 @@ python3 scripts/extract_senses.py   # 抽中文释义（约 5 分钟）
 python3 scripts/make_fonts.py       # 生成 PDF 用的字体子集
 ```
 
-**加一本新书**：在 `build_db.py` 的 `BOOKS` 加一条 + 放一个 `data/books/<id>.tsv`，
-再跑一次 `build_db.py`。schema 与查询代码都不用动。
+**加一本新书**：schema 与查询代码都不用动，但流水线是多步的，漏一步不报错、
+只是内容静默变空。完整步骤见 Skill `add-textbook`
+（`.codewhale/skills/add-textbook/SKILL.md`）——转录、符号判定、单元分界、
+词典释义、例句、字体子集、去重、验证都在里面。
+
+简版：`build_db.py` 的 `BOOKS` 加一条 → 放 TSV → `build_db.py` →
+`extract_examples.py` → `extract_senses.py` → `build_db.py` → `make_fonts.py` → `cargo test`。
 
 ## 容易踩的坑（都踩过）
 

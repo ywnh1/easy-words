@@ -9,3 +9,4 @@ src-tauri/resources/*.tmp
 .DS_Store
 sample.pdf
 dist-preview/
+.codewhale/state/
